@@ -1,0 +1,16 @@
+UTC: 2026-12-27T16:49:42.841673+00:00
+Command: /home/tan/anaconda3/envs/tcmb/bin/python -m unittest discover -s deneyler/tests -v
+test_each_sentence_scored_once_and_csv_matches_predictions (test_degerlendir.DegerlendirmeTests.test_each_sentence_scored_once_and_csv_matches_predictions) ... ok
+test_empty_and_invalid_test_labels_rejected (test_degerlendir.DegerlendirmeTests.test_empty_and_invalid_test_labels_rejected) ... ok
+test_existing_test_split_has_no_training_overlap (test_degerlendir.DegerlendirmeTests.test_existing_test_split_has_no_training_overlap) ... ok
+test_known_accuracy_and_four_class_macro_f1 (test_degerlendir.DegerlendirmeTests.test_known_accuracy_and_four_class_macro_f1) ... ok
+test_bf16_weights_preserved_and_cache_disabled (test_inference.InferenceTests.test_bf16_weights_preserved_and_cache_disabled) ... /home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/cuda/__init__.py:1174: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.025s
+
+OK
+
+Exit code: 0

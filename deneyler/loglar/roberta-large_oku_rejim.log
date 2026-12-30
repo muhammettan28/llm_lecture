@@ -1,0 +1,57 @@
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 20747.77it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: FacebookAI/roberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  epoch 1: doğrulama macro-F1 0.2360 (9 sn)
+  epoch 2: doğrulama macro-F1 0.2262 (19 sn)
+  epoch 3: doğrulama macro-F1 0.2280 (28 sn)
+  epoch 4: doğrulama macro-F1 0.3788 (37 sn)
+  epoch 5: doğrulama macro-F1 0.4231 (46 sn)
+  epoch 6: doğrulama macro-F1 0.4028 (55 sn)
+  epoch 7: doğrulama macro-F1 0.4599 (64 sn)
+  epoch 8: doğrulama macro-F1 0.4897 (73 sn)
+  epoch 9: doğrulama macro-F1 0.5241 (82 sn)
+  epoch 10: doğrulama macro-F1 0.4840 (92 sn)
+{
+ "test": {
+  "macro_f1": 0.48700030205722544,
+  "weighted_f1": 0.6502147390664009,
+  "macro_f1_3sinif": 0.6493337360763006,
+  "dogruluk": 0.6674311926605505,
+  "n": 436
+ },
+ "dogrulama": {
+  "macro_f1": 0.5241199478487615,
+  "weighted_f1": 0.7017941410621776,
+  "macro_f1_3sinif": 0.6988265971316819,
+  "dogruluk": 0.7079646017699115,
+  "n": 113
+ },
+ "test_R2": {
+  "macro_f1": 0.49562227668845316,
+  "weighted_f1": 0.6849673202614379,
+  "macro_f1_3sinif": 0.6608297022512709,
+  "dogruluk": 0.689873417721519,
+  "n": 158
+ },
+ "test_R3": {
+  "macro_f1": 0.4820028795392737,
+  "weighted_f1": 0.6308657761041206,
+  "macro_f1_3sinif": 0.6426705060523649,
+  "dogruluk": 0.6546762589928058,
+  "n": 278
+ }
+}

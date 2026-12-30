@@ -1,0 +1,11 @@
+UTC: 2026-12-27T16:49:51.704476+00:00
+Command: /tmp/llm_lecture_verify_venv/bin/python scripts/download_models.py --models gemma4b gemma12b qwen8b bge roberta --dry-run
+gemma4b: google/gemma-3-4b-it @ 093f9f388b31de276ce2de164bdc2081324b9767
+Accept the Gemma license on Hugging Face and run hf auth login first.
+gemma12b: google/gemma-3-12b-it @ 96b6f1eccf38110c56df3a15bffe176da04bfd80
+Accept the Gemma license on Hugging Face and run hf auth login first.
+qwen8b: Qwen/Qwen3-8B @ b968826d9c46dd6066d109eabc6255188de91218
+bge: BAAI/bge-base-en-v1.5 @ a5beb1e3e68b9ab74eb54cfd186867f64f240e1a
+roberta: FacebookAI/roberta-large @ 722cf37b1afa9454edce342e7895e588b6ff1d59
+
+Exit code: 0

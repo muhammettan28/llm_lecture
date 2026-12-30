@@ -1,0 +1,12 @@
+UTC: 2026-12-27T16:49:37.637372+00:00
+Command: /tmp/llm_lecture_verify_venv/bin/python -u run.py verify
+Command: run.py verify
+Log: /tmp/llm_lecture_submission/outputs/logs/20261227T164938402185Z_verify.log
+k0: training=641, validation=159, test=200; no meeting overlap
+k1: training=638, validation=163, test=199; no meeting overlap
+k2: training=636, validation=160, test=204; no meeting overlap
+k3: training=641, validation=162, test=197; no meeting overlap
+k4: training=637, validation=163, test=200; no meeting overlap
+Verified 936 archived files; 1,000 unique labeled sentences; five grouped folds.
+
+Exit code: 0

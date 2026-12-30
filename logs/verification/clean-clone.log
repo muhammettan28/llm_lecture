@@ -1,0 +1,198 @@
+UTC: 2026-12-27T16:51:53.054965+00:00
+Temporary local clone; no model caches, credentials, adapters, or original conda packages shared.
+
+$ bash scripts/setup_python.sh --replay-only
+Collecting cloudpickle==3.1.2 (from -r requirements-replay.txt (line 2))
+  Downloading cloudpickle-3.1.2-py3-none-any.whl.metadata (7.1 kB)
+Collecting joblib==1.6.0 (from -r requirements-replay.txt (line 3))
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting narwhals==2.26.0 (from -r requirements-replay.txt (line 4))
+  Downloading narwhals-2.26.0-py3-none-any.whl.metadata (15 kB)
+Collecting numpy==2.5.3 (from -r requirements-replay.txt (line 5))
+  Downloading numpy-2.5.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pandas==3.0.6 (from -r requirements-replay.txt (line 6))
+  Downloading pandas-3.0.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (79 kB)
+Collecting pyarrow==25.0.1 (from -r requirements-replay.txt (line 7))
+  Downloading pyarrow-25.0.1-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+Collecting python-dateutil==2.9.0.post0 (from -r requirements-replay.txt (line 8))
+  Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting scikit-learn==1.9.1 (from -r requirements-replay.txt (line 9))
+  Downloading scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+Collecting scipy==1.18.1 (from -r requirements-replay.txt (line 10))
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting six==1.17.0 (from -r requirements-replay.txt (line 11))
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting threadpoolctl==3.7.0 (from -r requirements-replay.txt (line 12))
+  Downloading threadpoolctl-3.7.0-py3-none-any.whl.metadata (24 kB)
+Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading narwhals-2.26.0-py3-none-any.whl (474 kB)
+Downloading numpy-2.5.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.7/16.7 MB 11.7 MB/s eta 0:00:00
+Downloading pandas-3.0.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (10.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.8/10.8 MB 11.7 MB/s eta 0:00:00
+Downloading pyarrow-25.0.1-cp312-cp312-manylinux_2_28_x86_64.whl (50.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50.1/50.1 MB 11.7 MB/s eta 0:00:00
+Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Downloading scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.2/9.2 MB 11.7 MB/s eta 0:00:00
+Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 11.3 MB/s eta 0:00:00
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading threadpoolctl-3.7.0-py3-none-any.whl (26 kB)
+Installing collected packages: threadpoolctl, six, pyarrow, numpy, narwhals, cloudpickle, scipy, python-dateutil, joblib, scikit-learn, pandas
+Successfully installed cloudpickle-3.1.2 joblib-1.6.0 narwhals-2.26.0 numpy-2.5.3 pandas-3.0.6 pyarrow-25.0.1 python-dateutil-2.9.0.post0 scikit-learn-1.9.1 scipy-1.18.1 six-1.17.0 threadpoolctl-3.7.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: /tmp/llm_lecture_clean_clone/.venv/bin/python -m pip install --upgrade pip
+Next: source .venv/bin/activate
+Exit code: 0
+
+$ .venv/bin/python -m pip check
+No broken requirements found.
+Exit code: 0
+
+$ .venv/bin/python -m pip freeze
+cloudpickle==3.1.2
+joblib==1.6.0
+narwhals==2.26.0
+numpy==2.5.3
+pandas==3.0.6
+pyarrow==25.0.1
+python-dateutil==2.9.0.post0
+scikit-learn==1.9.1
+scipy==1.18.1
+six==1.17.0
+threadpoolctl==3.7.0
+Exit code: 0
+
+$ .venv/bin/python run.py verify
+Command: run.py verify
+Log: /tmp/llm_lecture_clean_clone/outputs/logs/20261227T165215214632Z_verify.log
+k0: training=641, validation=159, test=200; no meeting overlap
+k1: training=638, validation=163, test=199; no meeting overlap
+k2: training=636, validation=160, test=204; no meeting overlap
+k3: training=641, validation=162, test=197; no meeting overlap
+k4: training=637, validation=163, test=200; no meeting overlap
+Verified 936 archived files; 1,000 unique labeled sentences; five grouped folds.
+Exit code: 0
+
+$ .venv/bin/python run.py replay --quiet
+Command: run.py replay --quiet
+Log: /tmp/llm_lecture_clean_clone/outputs/logs/20261227T165216130797Z_replay.log
+
+Gemma 3 4B — archived k0 / None predictions (no new inference)
+
+Samples: 200 | correct: 151 | invalid: 0
+accuracy           0.755000
+macro_precision    0.722975
+macro_recall       0.633174
+macro_f1           0.658240
+weighted_f1        0.744204
+
+Class          Precision  Recall     F1         Support
+hawkish        0.7961     0.9011     0.8454     91
+dovish         0.7069     0.7885     0.7455     52
+neutral        0.7222     0.5098     0.5977     51
+irrelevant     0.6667     0.3333     0.4444     6
+
+Confusion matrix: rows=true, columns=predicted
+            hawkish  dovish  neutral  irrelevant
+hawkish          82       4        5           0
+dovish            6      41        5           0
+neutral          14      10       26           1
+irrelevant        1       3        0           2
+Saved: /tmp/llm_lecture_clean_clone/outputs/replay/gemma-3-4b-it
+
+Gemma 3 12B — archived k0 / None predictions (no new inference)
+
+Samples: 200 | correct: 154 | invalid: 0
+accuracy           0.770000
+macro_precision    0.686648
+macro_recall       0.699634
+macro_f1           0.692359
+weighted_f1        0.771313
+
+Class          Precision  Recall     F1         Support
+hawkish        0.8242     0.8242     0.8242     91
+dovish         0.8400     0.8077     0.8235     52
+neutral        0.6538     0.6667     0.6602     51
+irrelevant     0.4286     0.5000     0.4615     6
+
+Confusion matrix: rows=true, columns=predicted
+            hawkish  dovish  neutral  irrelevant
+hawkish          75       3       12           1
+dovish            4      42        6           0
+neutral          11       3       34           3
+irrelevant        1       2        0           3
+Saved: /tmp/llm_lecture_clean_clone/outputs/replay/gemma-3-12b-it
+Exit code: 0
+
+$ .venv/bin/python run.py prepare
+Command: run.py prepare
+Log: /tmp/llm_lecture_clean_clone/outputs/logs/20261227T165216996306Z_prepare.log
+$ /tmp/llm_lecture_clean_clone/.venv/bin/python -u /tmp/llm_lecture_clean_clone/deneyler/src/veri_hazirla.py
+Korpus: 105 toplantı, 9795 cümle (WCB Tablo 7: 105 toplantı, 9.801 cümle); tarih kaynağı: {'metin': 95, 'yayin-7': 10}
+Eşleşme: {'birebir': 993, 'esnek': 7}
+Birden çok toplantıda geçen (kalıp) cümle: 86
+Etiketli: 1000 cümle, 101 toplantı; önceki cümlesi boş: 11, sonraki cümlesi boş: 2
+Rejim × duruş:
+ durus  dovish  hawkish  irrelevant  neutral   All
+rejim                                            
+R1        171      232           8      153   564
+R2         32       83           1       42   158
+R3         58      137          21       62   278
+All       261      452          30      257  1000
+$ /tmp/llm_lecture_clean_clone/.venv/bin/python -u /tmp/llm_lecture_clean_clone/deneyler/src/bolunme.py
+Katlar (test):
+durus  dovish  hawkish  irrelevant  neutral   All
+kat                                              
+0          52       91           6       51   200
+1          53       89           7       50   199
+2          52       93           5       54   204
+3          52       89           6       50   197
+4          52       90           6       52   200
+All       261      452          30      257  1000
+
+Rol dağılımı:
+           rol_k0  rol_k1  rol_k2  rol_k3  rol_k4  rol_rejim
+egitim        641     638     636     641     637        451
+test          200     199     204     197     200        436
+dogrulama     159     163     160     162     163        113
+
+Sızıntı (test cümlesi | eğitimle aynı toplantıdan | eğitim cümlesine doğrudan komşu):
+  rol_k0       (200, np.int64(0), 0)
+  rol_k1       (199, np.int64(0), 0)
+  rol_k2       (204, np.int64(0), 0)
+  rol_k3       (197, np.int64(0), 0)
+  rol_k4       (200, np.int64(0), 0)
+  rol_rejim    (436, np.int64(0), 0)
+  wcb_id       (0, np.int64(0), 0)
+  wcb_5768     (150, np.int64(150), 25)
+  wcb_78516    (150, np.int64(150), 21)
+  wcb_944601   (150, np.int64(150), 25)
+Rebuilt sentence matching, labels, context, and grouped splits match the archived data.
+Retrieve/Generate features remain available in the archived context files. See docs/REPRODUCIBILITY.md to regenerate them.
+Exit code: 0
+
+$ .venv/bin/python -m unittest discover -s tests -v
+test_research_models_resolve_immutable_commits (test_submission.ArchiveTests.test_research_models_resolve_immutable_commits) ... ok
+test_saved_predictions_match_the_same_held_out_examples (test_submission.ArchiveTests.test_saved_predictions_match_the_same_held_out_examples) ... ok
+test_all_four_classes_contribute_even_if_absent (test_submission.MetricsTests.test_all_four_classes_contribute_even_if_absent) ... ok
+test_bad_inputs_fail (test_submission.MetricsTests.test_bad_inputs_fail) ... ok
+test_invalid_answer_is_an_error_and_remains_visible (test_submission.MetricsTests.test_invalid_answer_is_an_error_and_remains_visible) ... ok
+test_perfect_four_class_prediction (test_submission.MetricsTests.test_perfect_four_class_prediction) ... ok
+test_no_gold_label_sent_to_model_and_seed_is_fixed (test_submission.OllamaBoundaryTests.test_no_gold_label_sent_to_model_and_seed_is_fixed) ... ok
+test_read_context_and_raw_invalid_answer_preserved (test_submission.OllamaBoundaryTests.test_read_context_and_raw_invalid_answer_preserved) ... ok
+test_strict_label_parsing (test_submission.OllamaBoundaryTests.test_strict_label_parsing) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.050s
+
+OK
+Exit code: 0
+
+$ git status --porcelain
+Exit code: 0
+
+PASS: clean local clone, pinned setup, integrity, metric replay, reconstruction, portable tests, and clean Git status.

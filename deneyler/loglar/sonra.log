@@ -1,0 +1,80 @@
+[çekirdek kuyruk bitti 05:14]
+[atla] gemma-3-4b-it yok k0
+[atla] gemma-3-4b-it oku k0
+[atla] gemma-3-4b-it getir k0
+[atla] gemma-3-4b-it uret k0
+[atla] gemma-3-4b-it yok k1
+[atla] gemma-3-4b-it oku k1
+[atla] gemma-3-4b-it getir k1
+[atla] gemma-3-4b-it uret k1
+[atla] gemma-3-4b-it yok k2
+[atla] gemma-3-4b-it oku k2
+[atla] gemma-3-4b-it getir k2
+[atla] gemma-3-4b-it uret k2
+[atla] gemma-3-4b-it yok k3
+[atla] gemma-3-4b-it oku k3
+[atla] gemma-3-4b-it getir k3
+[atla] gemma-3-4b-it uret k3
+[atla] gemma-3-4b-it yok k4
+[atla] gemma-3-4b-it oku k4
+[atla] gemma-3-4b-it getir k4
+[atla] gemma-3-4b-it uret k4
+[atla] gemma-3-4b-it yok rejim
+[atla] gemma-3-4b-it oku rejim
+[atla] gemma-3-4b-it getir rejim
+[atla] gemma-3-4b-it yok wcb_5768
+[atla] gemma-3-4b-it yok wcb_78516
+[atla] gemma-3-4b-it yok wcb_944601
+[atla] gemma-3-4b-it oku wcb_5768
+[atla] gemma-3-4b-it oku wcb_78516
+[atla] gemma-3-4b-it oku wcb_944601
+[atla] roberta-large yok k0
+[atla] roberta-large yok k1
+[atla] roberta-large yok k2
+[atla] roberta-large yok k3
+[atla] roberta-large yok k4
+[atla] roberta-large yok rejim
+[atla] roberta-large oku k0
+[atla] roberta-large oku k1
+[atla] roberta-large oku k2
+[atla] roberta-large oku k3
+[atla] roberta-large oku k4
+[atla] roberta-large oku rejim
+[atla] gemma-3-4b-it yok rejim_zs
+[atla] gemma-3-4b-it oku rejim_zs
+[atla] gemma-3-4b-it getir rejim_zs
+[atla] gemma-3-4b-it uret rejim_zs
+[atla] gemma-3-12b-it yok rejim_zs
+[atla] gemma-3-12b-it oku rejim_zs
+[atla] gemma-3-12b-it getir rejim_zs
+[atla] gemma-3-12b-it uret rejim_zs
+[başla 05:14] stres k0
+[bitti 05:38] stres k0
+[başla 05:38] stres k1
+[bitti 06:02] stres k1
+[başla 06:02] stres k2
+[bitti 06:26] stres k2
+[başla 06:26] stres k3
+[bitti 06:49] stres k3
+[başla 06:49] stres k4
+[bitti 07:12] stres k4
+[analiz 07:12] sonuclar/SONUCLAR.md
+[başla 07:12] qwen3-14b yok rejim_zs
+[bitti 07:21] "macro_f1": 0.356851028446302
+[başla 07:21] qwen3-14b oku rejim_zs
+[bitti 07:33] "macro_f1": 0.36741877317262056
+[başla 07:33] qwen3-14b getir rejim_zs
+[HATA] deneyler/loglar/qwen3-14b_getir_rejim_zs.log
+[başla 07:34] qwen3-14b uret rejim_zs
+[bitti 07:44] "macro_f1": 0.350631185099453
+[analiz 07:44] sonuclar/SONUCLAR.md
+[başla 07:44] gemma-3-12b-it yok k0
+[bitti 08:23] "macro_f1": 0.7051955397543632
+[başla 08:23] gemma-3-12b-it oku k0
+[bitti 09:22] "macro_f1": 0.6730804209795807
+[başla 09:22] qwen3-14b yok k0
+[HATA] deneyler/loglar/qwen3-14b_yok_k0.log
+[başla 09:22] qwen3-14b oku k0
+[HATA] deneyler/loglar/qwen3-14b_oku_k0.log
+[analiz 09:23] sonuclar/SONUCLAR.md
+[sonra.sh bitti 09:23] kontrol noktası: katlar 0 tamam

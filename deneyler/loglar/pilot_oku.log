@@ -1,0 +1,36 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<09:07,  1.61it/s]Loading weights:   1%|          | 5/883 [00:00<01:40,  8.76it/s]Loading weights:   3%|▎         | 26/883 [00:00<00:16, 50.85it/s]Loading weights:   5%|▍         | 42/883 [00:00<00:11, 72.33it/s]Loading weights:   6%|▋         | 56/883 [00:01<00:09, 84.94it/s]Loading weights:   8%|▊         | 70/883 [00:01<00:08, 94.70it/s]Loading weights:  10%|█         | 91/883 [00:01<00:06, 123.22it/s]Loading weights:  12%|█▏        | 107/883 [00:01<00:06, 126.64it/s]Loading weights:  14%|█▍        | 122/883 [00:01<00:06, 119.82it/s]Loading weights:  16%|█▌        | 143/883 [00:01<00:05, 141.37it/s]Loading weights:  18%|█▊        | 159/883 [00:01<00:05, 139.75it/s]Loading weights:  20%|█▉        | 174/883 [00:01<00:05, 129.05it/s]Loading weights:  22%|██▏       | 195/883 [00:02<00:04, 148.13it/s]Loading weights:  24%|██▍       | 211/883 [00:02<00:04, 143.93it/s]Loading weights:  26%|██▌       | 226/883 [00:02<00:05, 130.93it/s]Loading weights:  28%|██▊       | 247/883 [00:02<00:04, 149.17it/s]Loading weights:  30%|██▉       | 263/883 [00:02<00:04, 145.51it/s]Loading weights:  31%|███▏      | 278/883 [00:02<00:04, 132.70it/s]Loading weights:  34%|███▎      | 297/883 [00:02<00:03, 147.26it/s]Loading weights:  36%|███▌      | 315/883 [00:02<00:03, 146.81it/s]Loading weights:  37%|███▋      | 331/883 [00:02<00:04, 137.07it/s]Loading weights:  40%|███▉      | 349/883 [00:03<00:03, 147.82it/s]Loading weights:  41%|████▏     | 365/883 [00:03<00:03, 151.07it/s]Loading weights:  43%|████▎     | 381/883 [00:03<00:03, 136.25it/s]Loading weights:  45%|████▍     | 396/883 [00:03<00:03, 134.10it/s]Loading weights:  49%|████▉     | 432/883 [00:03<00:02, 192.72it/s]Loading weights:  71%|███████   | 626/883 [00:03<00:00, 667.81it/s]Loading weights: 100%|██████████| 883/883 [00:03<00:00, 236.33it/s]
+oku/k0: rol {'egitim': 641, 'test': 200, 'dogrulama': 159}, istem token medyan 219 max 379
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 1: kayıp 0.5401  doğrulama macro-F1 0.3505  (252 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/peft/utils/other.py:1508: UserWarning: Unable to fetch remote file due to the following error [Errno -3] Temporary failure in name resolution - silently ignoring the lookup for the file config.json in google/gemma-3-4b-it.
+  warnings.warn(
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in google/gemma-3-4b-it - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 2: kayıp 0.2108  doğrulama macro-F1 0.5478  (513 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 3: kayıp 0.1011  doğrulama macro-F1 0.7304  (763 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 4: kayıp 0.0197  doğrulama macro-F1 0.7644  (1016 sn)
+  en iyi epoch: 4
+{
+ "test": {
+  "macro_f1": 0.6394735731171901,
+  "weighted_f1": 0.7157451874366767,
+  "macro_f1_3sinif": 0.7044832826747721,
+  "dogruluk": 0.72,
+  "n": 200
+ },
+ "dogrulama": {
+  "macro_f1": 0.7644134034979106,
+  "weighted_f1": 0.7966116323809653,
+  "macro_f1_3sinif": 0.7811226332353094,
+  "dogruluk": 0.7987421383647799,
+  "n": 159
+ }
+}

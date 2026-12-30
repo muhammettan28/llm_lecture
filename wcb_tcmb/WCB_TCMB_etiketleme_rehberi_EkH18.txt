@@ -1,0 +1,174 @@
+Kaynak: Shah vd. (2025), arXiv 2505.17048v2, Ek H.18 "Central Bank of Turkey", s. 178-181 (Tablo 83-85). pdftotext ile çıkarıldı, 2026-12-08.
+Not: Etiketçi çiftleri arası uyum (aynı ek): duruş %54,2, zamansallık %88,2, kesinlik %89,5.
+
+
+      • Frequency: At least eight times a year according to a pre-announced schedule.
+      • Regular Reports: The CBRT publishes a Monthly Price Developments Report following
+        inflation data releases and a Financial Stability Report analyzing the financial system.
+      • Non decision-making meetings: The committee holds discussions on economic develop-
+        ments and policy options outside of formal decision-making sessions.
+
+Manual Annotation
+Annotators
+
+      • Veer Guda
+      • Tarun Mandapati
+      • Tamas Mester
+      • Alexander Wang
+
+Annotation Agreement The agreement percentage among the pairs of annotators for different labels.
+
+      • Stance Detection Agreement: 54.2%
+      • Temporal Classification Agreement: 88.2%
+      • Uncertainty Estimation Agreement: 89.5%
+
+Annotation Guide
+Our annotation guide is inspired by the work of Shah et al. [2023]. We modify their annotation guide
+further, keeping in mind the changing global macroeconomic dynamics. Also, we have two additional
+categories (Forward Looking or Not Forward Looking and Certain or Uncertain) of labels
+other than monetary policy stance.
+
+
+                                                178
+The annotation guide for monetary policy stance is summarized in Table 83. It is built by dividing
+each target sentence into 6 defined categories: Economic Status, Currency Exchange Rate (Turkish
+Lira/TRY), Inflation Rates, Interest Rates, Government Debt & Fiscal Policy, and Foreign Trade
+Balance.
+
+      • Economic Status: Represents the overall condition of the Turkish economy, including
+        inflation, unemployment, and growth trends.
+      • Currency Exchange Rate (Turkish Lira - TRY): Fluctuations in the value of the Turkish lira
+        relative to other currencies, influencing trade and inflation.
+      • Inflation Rates: Measures the rate of price increases for goods and services in Turkey,
+        impacting purchasing power and policy decisions.
+      • Interest Rates: The CBRT’s benchmark policy rate, affecting borrowing costs, investment,
+        and overall economic activity.
+      • Government Debt & Fiscal Policy: Represents Turkey’s government borrowing levels and
+        fiscal management, influencing monetary policy choices.
+      • Foreign Trade Balance: Measures Turkey’s exports and imports, with trade surpluses or
+        deficits impacting currency strength and policy decisions.
+
+Examples:
+
+      • “Thus, the unemployment rate declined by 0.4 points compared to previous month and
+        realized as 9.6%.”
+        Hawkish: The sentence reports a decline in unemployment, potentially justifying a more
+        hawkish approach to curb inflation.
+      • “Thus, the rise in automobile prices amounted to 34.01% in the first six months of 2023.”
+        Hawkish: This sentence highlights a significant increase in automobile prices, suggesting
+        potential inflationary pressures that may prompt a tighter monetary policy stance.
+      • “The committee has therefore decided to keep the interest rates at current levels.”
+        Neutral: The sentence simply states that interest rates will remain unchanged, reflecting no
+        immediate bias toward tightening or easing policy.
+      • “Annual inflation remained flat in rents, but decreased in other subgroups.”
+        Dovish: With inflation showing stability in rents and declines elsewhere, the overall price
+        pressure appears subdued, which may support expansionary monetary policy.
+      • “In sum, economic activity is expected to recede in the third quarter.”
+        Dovish: This forward Looking forecast of a slowdown in economic activity points to the
+        possibility of an easing monetary stance to promote economic growth.
+      • “Impact analyses of the CBRT’s regulations are conducted for all components of the frame-
+        work by assessing their impact on inflation, interest rates, exchange rates, reserves, expecta-
+        tions, securities, and financial stability with a holistic approach.”
+        Irrelevant: The sentence focuses on a comprehensive evaluation process of regulatory
+        impacts without providing any specific insight into monetary policy stance.
+
+
+
+
+                                                179
+                       Table 83: Central Bank of Turkey Annotation Guide
+
+ Category       Dovish                 Hawkish                 Neutral               Irrelevant
+ Economic       When inflation is      When inflation is       When economic         Sentence is not rel-
+ Status         decreasing, unem-      increasing, unem-       indicators remain     evant to monetary
+                ployment is ris-       ployment is low,        stable.               policy.
+                ing, or economic       and     economic
+                growth is weak.        growth is strong.
+ Currency       When the lira          When the lira           When the ex-          Sentence is not rel-
+ Exchange       depreciates signifi-   appreciates, reduc-     change        rate    evant to monetary
+ Rate           cantly, increasing     ing import costs        remains stable.       policy.
+ (Turkish       import        costs    and signaling po-
+ Lira/TRY)      and inflationary       tential monetary
+                pressure.              tightening.
+ Inflation      When inflation         When inflation is       When inflation re-    Sentence is not rel-
+ Rate           is slowing down,       rising, requiring       mains within the      evant to monetary
+                suggesting room        tighter monetary        target range.         policy.
+                for rate cuts.         policy.
+ Money          Low money sup-         High        money       N/A.                  Sentence is not rel-
+ Supply         ply, any increase      supply, demand                                evant to monetary
+                in M2, demand for      for goods increase,                           policy.
+                loans is higher.       demand for loans
+                                       decrease.
+ Government When government            When debt de-           When debt levels      Sentence is not rel-
+ Debt       debt increases sig-        creases, indicating     remain stable.        evant to monetary
+            nificantly, prompt-        fiscal discipline                             policy.
+            ing expectations           and       allowing
+            of monetary stimu-         tighter monetary
+            lus to manage bor-         policy.
+            rowing costs.
+ Foreign        When the trade         When the trade          When the trade        Sentence is not rel-
+ Trade          deficit widens, in-    deficit narrows         balance remains       evant to monetary
+ Balance        dicating higher im-    or a surplus is         relatively  un-       policy.
+                ports than exports,    recorded, strength-     changed.
+                potentially justify-   ening the lira
+                ing a weaker lira      and allowing for
+                and looser mone-       tighter policy.
+                tary policy.
+ Key            When the senti-        When sentiment          Use      of    neu-   Sentence is not rel-
+ Words and      ment is growth         is restrictive, indi-   tral terms, e.g.,     evant to monetary
+ Phrases        oriented,    e.g.,     cating a focus on       "mixed," "moder-      policy.
+                "accommoda-            "price stability"       ate," "reaffirmed."
+                tive," "maximum        and      "sustained
+                employment,"           growth."
+                "price stability,"
+                "heightened con-
+                sumption," "low
+                inflation."
+
+
+The annotation guide for whether the sentence has Forward Looking information or not is summa-
+rized in the Table 84 and whether the committee is talking about the sentence with Certainty attest
+to it or not in Table 85.
+
+
+
+
+                                                  180
+Table 84: Central Bank of Turkey Annotation Guide to identify whether a sentence has forward-
+looking information or not.
+
+ Label                           Description                       Example
+ Forward Looking                 Statements describing antici-     “The CBRT expects inflation
+                                 pated economic developments,      to moderate in the second half
+                                 monetary policy actions, or fi-   of the year as the impact of re-
+                                 nancial trends. Often includes    cent monetary tightening mea-
+                                 phrases like “expected,” “pro-    sures takes hold.”
+                                 jected,” or “forecasted.”
+ Not Forward Looking             Statements referring to past or   “Inflation in the previous quar-
+                                 current economic trends, mon-     ter rose to 70.3%, largely
+                                 etary decisions, or historical    driven by food and energy
+                                 data points.                      price hikes.”
+
+
+
+
+Table 85: Central Bank of Turkey Annotation Guide to identify whether a sentence echoes certainty
+or not.
+
+ Label                           Description                       Example
+ Certain                         The sentence expresses a firm, “The CBRT has decided to
+                                 definitive decision or expec- raise the policy rate from
+                                 tation about monetary policy, 42.5% to 45% to counter in-
+                                 economic trends, or financial flationary pressures.”
+                                 markets. Often avoids specu-
+                                 lative language.
+ Uncertain                       The sentence reflects potential   “The Monetary Policy Com-
+                                 risks, varying opinions, or un-   mittee noted that further rate
+                                 certainties about future mone-    hikes might be necessary if in-
+                                 tary policy or economic con-      flation does not show signs of
+                                 ditions, using words such as      stabilizing.”
+                                 “may,” “could,” or “might.”
+
+
+
+

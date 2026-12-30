@@ -1,0 +1,7 @@
+UTC: 2026-12-27T16:49:50.790499+00:00
+Command: /tmp/llm_lecture_verify_venv/bin/python run.py train --model 12b --condition read --fold 1 --seed 2 --dry-run
+Command: run.py train --model 12b --condition read --fold 1 --seed 2 --dry-run
+Log: /tmp/llm_lecture_submission/outputs/logs/20261227T164951602422Z_train.log
+$ /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/deneyler/src/egit_qlora.py --model google/gemma-3-12b-it --kosul oku --ayar k1 --tohum 2 --etiket tohum2
+
+Exit code: 0

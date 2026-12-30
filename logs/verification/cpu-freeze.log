@@ -1,0 +1,17 @@
+UTC: 2026-12-27T16:49:37.499368+00:00
+Command: /tmp/llm_lecture_verify_venv/bin/python -m pip freeze
+WARNING: The directory '/home/tan/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+cloudpickle==3.1.2
+joblib==1.6.0
+narwhals==2.26.0
+numpy==2.5.3
+pandas==3.0.6
+pyarrow==25.0.1
+python-dateutil==2.9.0.post0
+scikit-learn==1.9.1
+scipy==1.18.1
+six==1.17.0
+threadpoolctl==3.7.0
+tzdata==2026.6
+
+Exit code: 0

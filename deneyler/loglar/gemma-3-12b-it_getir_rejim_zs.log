@@ -1,0 +1,32 @@
+Loading weights:   0%|          | 0/1065 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1065 [00:00<03:01,  5.86it/s]Loading weights:   2%|▏         | 18/1065 [00:00<00:13, 76.82it/s]Loading weights:   5%|▍         | 53/1065 [00:00<00:05, 181.26it/s]Loading weights:   8%|▊         | 81/1065 [00:00<00:04, 212.15it/s]Loading weights:  10%|█         | 108/1065 [00:00<00:04, 223.53it/s]Loading weights:  13%|█▎        | 134/1065 [00:00<00:03, 233.54it/s]Loading weights:  15%|█▍        | 159/1065 [00:00<00:04, 224.14it/s]Loading weights:  17%|█▋        | 185/1065 [00:00<00:03, 233.26it/s]Loading weights:  20%|█▉        | 212/1065 [00:01<00:03, 230.84it/s]Loading weights:  22%|██▏       | 236/1065 [00:01<00:03, 224.90it/s]Loading weights:  25%|██▍       | 263/1065 [00:01<00:03, 232.99it/s]Loading weights:  27%|██▋       | 287/1065 [00:01<00:03, 222.60it/s]Loading weights:  29%|██▉       | 313/1065 [00:01<00:03, 232.60it/s]Loading weights:  32%|███▏      | 337/1065 [00:01<00:03, 231.22it/s]Loading weights:  34%|███▍      | 362/1065 [00:01<00:03, 232.82it/s]Loading weights:  36%|███▌      | 386/1065 [00:01<00:02, 233.64it/s]Loading weights:  39%|███▉      | 417/1065 [00:01<00:02, 255.67it/s]Loading weights:  42%|████▏     | 445/1065 [00:02<00:02, 254.01it/s]Loading weights:  44%|████▍     | 471/1065 [00:02<00:03, 167.65it/s]Loading weights:  46%|████▌     | 492/1065 [00:02<00:03, 144.17it/s]Loading weights:  48%|████▊     | 510/1065 [00:02<00:03, 147.04it/s]Loading weights:  49%|████▉     | 527/1065 [00:02<00:04, 125.14it/s]Loading weights:  52%|█████▏    | 549/1065 [00:02<00:03, 140.55it/s]Loading weights:  53%|█████▎    | 565/1065 [00:03<00:05, 86.26it/s] Loading weights:  54%|█████▍    | 578/1065 [00:03<00:06, 71.87it/s]Loading weights:  55%|█████▌    | 590/1065 [00:03<00:06, 76.99it/s]Loading weights:  58%|█████▊    | 616/1065 [00:03<00:04, 107.32it/s]Loading weights:  75%|███████▌  | 799/1065 [00:03<00:00, 435.69it/s]Loading weights:  85%|████████▍ | 903/1065 [00:04<00:00, 533.08it/s]Loading weights:  91%|█████████ | 970/1065 [00:04<00:00, 445.95it/s]Loading weights:  96%|█████████▋| 1027/1065 [00:04<00:00, 350.65it/s]Loading weights: 100%|██████████| 1065/1065 [00:04<00:00, 220.44it/s]
+getir/rejim: rol {'egitim': 451, 'test': 436, 'dogrulama': 113}, istem token medyan 260 max 696
+{
+ "test": {
+  "macro_f1": 0.4204506834055702,
+  "weighted_f1": 0.464233449142067,
+  "macro_f1_3sinif": 0.4465658234881287,
+  "dogruluk": 0.4541284403669725,
+  "n": 436
+ },
+ "dogrulama": {
+  "macro_f1": 0.5054675151451051,
+  "weighted_f1": 0.5591549971761931,
+  "macro_f1_3sinif": 0.562845575749029,
+  "dogruluk": 0.5486725663716814,
+  "n": 113
+ },
+ "test_R2": {
+  "macro_f1": 0.347891363022942,
+  "weighted_f1": 0.4139317378158151,
+  "macro_f1_3sinif": 0.41257309941520465,
+  "dogruluk": 0.4050632911392405,
+  "n": 158
+ },
+ "test_R3": {
+  "macro_f1": 0.44527963129496845,
+  "weighted_f1": 0.49276488682164643,
+  "macro_f1_3sinif": 0.46672204807583095,
+  "dogruluk": 0.48201438848920863,
+  "n": 278
+ }
+}

@@ -1,0 +1,43 @@
+Loading weights:   0%|          | 0/389 [00:00<?, ?it/s]Loading weights: 100%|██████████| 389/389 [00:00<00:00, 24529.94it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: FacebookAI/roberta-large
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.dense.bias      | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  epoch 1: doğrulama macro-F1 0.1538 (13 sn)
+  epoch 2: doğrulama macro-F1 0.1538 (26 sn)
+  epoch 3: doğrulama macro-F1 0.3955 (39 sn)
+  epoch 4: doğrulama macro-F1 0.4596 (52 sn)
+  epoch 5: doğrulama macro-F1 0.5885 (65 sn)
+  epoch 6: doğrulama macro-F1 0.6558 (78 sn)
+  epoch 7: doğrulama macro-F1 0.6389 (91 sn)
+  epoch 8: doğrulama macro-F1 0.5882 (104 sn)
+  epoch 9: doğrulama macro-F1 0.5946 (117 sn)
+  epoch 10: doğrulama macro-F1 0.6335 (130 sn)
+{
+ "test": {
+  "macro_f1": 0.5777100615089442,
+  "weighted_f1": 0.764580495709441,
+  "macro_f1_3sinif": 0.7702800820119257,
+  "dogruluk": 0.7766497461928934,
+  "n": 197
+ },
+ "dogrulama": {
+  "macro_f1": 0.6557539682539684,
+  "weighted_f1": 0.7619782480893592,
+  "macro_f1_3sinif": 0.7632275132275134,
+  "dogruluk": 0.7654320987654321,
+  "n": 162
+ }
+}

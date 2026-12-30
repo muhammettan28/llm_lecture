@@ -1,0 +1,32 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<01:40,  8.79it/s]Loading weights:   5%|▍         | 43/883 [00:00<00:03, 232.64it/s]Loading weights:  12%|█▏        | 108/883 [00:00<00:01, 411.44it/s]Loading weights:  20%|█▉        | 173/883 [00:00<00:01, 499.42it/s]Loading weights:  27%|██▋       | 238/883 [00:00<00:01, 548.60it/s]Loading weights:  34%|███▍      | 303/883 [00:00<00:01, 578.89it/s]Loading weights:  42%|████▏     | 368/883 [00:00<00:00, 597.89it/s]Loading weights:  49%|████▉     | 433/883 [00:00<00:00, 612.18it/s]Loading weights:  83%|████████▎ | 729/883 [00:00<00:00, 1335.17it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 904.94it/s] 
+oku/rejim: rol {'egitim': 451, 'test': 436, 'dogrulama': 113}, istem token medyan 219 max 379
+{
+ "test": {
+  "macro_f1": 0.4160290023924831,
+  "weighted_f1": 0.5085961864940497,
+  "macro_f1_3sinif": 0.4256730784587947,
+  "dogruluk": 0.5642201834862385,
+  "n": 436
+ },
+ "dogrulama": {
+  "macro_f1": 0.39774756763961083,
+  "weighted_f1": 0.5451936039743395,
+  "macro_f1_3sinif": 0.5303300901861477,
+  "dogruluk": 0.584070796460177,
+  "n": 113
+ },
+ "test_R2": {
+  "macro_f1": 0.2640119462419114,
+  "weighted_f1": 0.44824933369457687,
+  "macro_f1_3sinif": 0.3520159283225485,
+  "dogruluk": 0.5,
+  "n": 158
+ },
+ "test_R3": {
+  "macro_f1": 0.4600937709633362,
+  "weighted_f1": 0.5439363437799472,
+  "macro_f1_3sinif": 0.4706012184273054,
+  "dogruluk": 0.6007194244604317,
+  "n": 278
+ }
+}

@@ -1,0 +1,48 @@
+UTC: 2026-12-27T16:49:39.433606+00:00
+Command: /tmp/llm_lecture_verify_venv/bin/python -u run.py prepare
+Command: run.py prepare
+Log: /tmp/llm_lecture_submission/outputs/logs/20261227T164940180684Z_prepare.log
+$ /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/deneyler/src/veri_hazirla.py
+Korpus: 105 toplantı, 9795 cümle (WCB Tablo 7: 105 toplantı, 9.801 cümle); tarih kaynağı: {'metin': 95, 'yayin-7': 10}
+Eşleşme: {'birebir': 993, 'esnek': 7}
+Birden çok toplantıda geçen (kalıp) cümle: 86
+Etiketli: 1000 cümle, 101 toplantı; önceki cümlesi boş: 11, sonraki cümlesi boş: 2
+Rejim × duruş:
+ durus  dovish  hawkish  irrelevant  neutral   All
+rejim                                            
+R1        171      232           8      153   564
+R2         32       83           1       42   158
+R3         58      137          21       62   278
+All       261      452          30      257  1000
+$ /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/deneyler/src/bolunme.py
+Katlar (test):
+durus  dovish  hawkish  irrelevant  neutral   All
+kat                                              
+0          52       91           6       51   200
+1          53       89           7       50   199
+2          52       93           5       54   204
+3          52       89           6       50   197
+4          52       90           6       52   200
+All       261      452          30      257  1000
+
+Rol dağılımı:
+           rol_k0  rol_k1  rol_k2  rol_k3  rol_k4  rol_rejim
+egitim        641     638     636     641     637        451
+test          200     199     204     197     200        436
+dogrulama     159     163     160     162     163        113
+
+Sızıntı (test cümlesi | eğitimle aynı toplantıdan | eğitim cümlesine doğrudan komşu):
+  rol_k0       (200, np.int64(0), 0)
+  rol_k1       (199, np.int64(0), 0)
+  rol_k2       (204, np.int64(0), 0)
+  rol_k3       (197, np.int64(0), 0)
+  rol_k4       (200, np.int64(0), 0)
+  rol_rejim    (436, np.int64(0), 0)
+  wcb_id       (0, np.int64(0), 0)
+  wcb_5768     (150, np.int64(150), 25)
+  wcb_78516    (150, np.int64(150), 21)
+  wcb_944601   (150, np.int64(150), 25)
+Rebuilt sentence matching, labels, context, and grouped splits match the archived data.
+Retrieve/Generate features remain available in the archived context files. See docs/REPRODUCIBILITY.md to regenerate them.
+
+Exit code: 0

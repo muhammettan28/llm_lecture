@@ -1,0 +1,205 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Does context help? (RQ1)}
+\label{sec:res-context}
+Table~\ref{tab:main} reports the four context conditions for the 4B model, averaged over five training seeds. Reading the neighbouring sentences gives the highest macro-F1 (0.693) and the smallest spread across seeds. Retrieved and generated context end up level with the sentence alone (0.665 and 0.663 against 0.660). The differences are small relative to the variation that training seeds produce within each condition: without context, macro-F1 ranges from 0.618 to 0.682 depending on the seed alone.
+
+\begin{table}[!htb]
+\centering
+\caption{Context conditions for Gemma~3 4B (QLoRA), out-of-fold predictions on all 1,000 sentences, averaged over five training seeds. Confidence intervals from a meeting bootstrap of the seed-averaged score. The 3-class score excludes the irrelevant class.}
+\label{tab:main}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Condition & Macro-F1 [95\% CI] & Seed range & 3-class macro-F1 & F1 irrelevant & Accuracy \\
+\midrule
+None & 0.660 [0.611, 0.697] & 0.618--0.682 & 0.775 & 0.317 & 0.781 \\
+Read & 0.693 [0.618, 0.738] & 0.676--0.701 & 0.777 & 0.443 & 0.785 \\
+Retrieve & 0.665 [0.607, 0.702] & 0.637--0.679 & 0.779 & 0.323 & 0.786 \\
+Generate & 0.663 [0.609, 0.696] & 0.643--0.694 & 0.767 & 0.352 & 0.776 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:hyp} tests the three hypotheses about context sources. The confirmatory tests were fixed on the seed-0 models; we add the same tests on the seed-averaged predictions. With seed~0, only H2 is supported: Read is better than Generate by 0.045 macro-F1 (Holm-adjusted $p = 0.027$). Read is not significantly better than None (H1), and Retrieve is, if anything, worse than None (H3). The five-seed averages change this picture in two respects. The gain from reading the neighbours rises to $+0.033$ and is positive for every seed, but its confidence interval still includes zero. The apparent loss from retrieval disappears ($+0.005$): seed~0 happened to be the weakest Retrieve run. Generated context likewise brings nothing over the sentence alone ($+0.003$ [$-0.021$, $+0.018$], exploratory).
+
+\begin{table}[!htb]
+\centering
+\caption{Hypotheses on context sources: differences in macro-F1 with 95\% meeting-bootstrap confidence intervals. Holm adjustment over H1--H4 (H4 in Section~\ref{sec:res-stress}).}
+\label{tab:hyp}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Seed 0 (confirmatory)} & \multicolumn{2}{c}{Five seeds} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Hypothesis & Difference [95\% CI] & Holm $p$ & Difference [95\% CI] & Seeds $>0$ \\
+\midrule
+H1: Read $>$ None & $+0.010$ [$-0.026$, $+0.040$] & 0.746 & $+0.033$ [$-0.004$, $+0.063$] & 5/5 \\
+H2: Read $\geq$ Generate & $+0.045$ [$+0.009$, $+0.074$] & 0.027 & $+0.030$ [$-0.005$, $+0.056$] & 5/5 \\
+H3: Retrieve $>$ None & $-0.045$ [$-0.098$, $+0.021$] & 0.348 & $+0.005$ [$-0.032$, $+0.029$] & 4/5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Where the gain from reading comes from is shown by the last columns of Table~\ref{tab:main}. On the three stance classes, the four conditions lie within 0.012 of each other, and Read is only 0.002 ahead of None. Almost the entire four-class gain comes from the irrelevant class, whose F1 rises from 0.317 to 0.443. The neighbouring sentences thus help mainly to recognise that a sentence is not about monetary policy at all, not to decide between hawkish and dovish. Because the irrelevant class contains only 30 sentences, this gain rests on a handful of decisions. A further comparison puts the effect of context into proportion: two training seeds of the same condition disagree on 12.4--14.3\% of the sentences, while two conditions trained with the same seed disagree on 14.4--15.2\%. Changing the context source thus changes individual predictions hardly more than retraining with a different seed.
+
+\subsection{Model size, encoder baseline and multi-task training}
+\label{sec:res-models}
+
+Table~\ref{tab:models} compares the 4B model with the larger Gemma~3 12B, the RoBERTa-Large encoder and the multi-task variant, averaged over training seeds. Three results stand out. First, the decoder models clearly outperform the encoder. Averaged over seeds, the 4B model exceeds RoBERTa-Large by $+0.069 \pm 0.028$ macro-F1 without context and by $+0.135 \pm 0.015$ with context. RoBERTa does not benefit from context at all: its macro-F1 falls from 0.584 to 0.554 when the neighbouring sentences are added.
+
+Second, scale helps only without context. Without context, the 12B model is ahead of the 4B model by $+0.030 \pm 0.043$, but the difference varies strongly across seeds. With context, the two models perform alike, and the 12B model shows no gain from context at all ($-0.004 \pm 0.011$). The larger model therefore extracts more from the sentence itself but not more from its neighbours.
+
+Third, training on all three WCB labels does not reliably help. The multi-task model is slightly better than the single-task model without context ($+0.026 \pm 0.051$), which is well within the seed variation, and worse with context ($-0.035 \pm 0.036$, negative for all three seeds). The auxiliary labels, on which the WCB annotators agree far more often than on stance, thus do not compensate for the noise in the stance labels.
+
+\begin{table}[t]
+\centering
+\caption{Out-of-fold macro-F1 by model, averaged over training seeds (mean $\pm$ standard deviation across seeds). Differences in the text are computed seed by seed over common seeds.}
+\label{tab:models}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & Seeds & None & Read \\
+\midrule
+Gemma 3 4B (QLoRA) & 5 & $0.660 \pm 0.025$ & $0.693 \pm 0.010$ \\
+Gemma 3 4B, multi-task (QLoRA) & 3 & $0.679 \pm 0.020$ & $0.654 \pm 0.029$ \\
+Gemma 3 12B (QLoRA) & 3 & $0.683 \pm 0.013$ & $0.679 \pm 0.005$ \\
+RoBERTa-Large & 3 & $0.584 \pm 0.005$ & $0.554 \pm 0.024$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Although the 12B model is not better on average, it errs on different sentences. Averaging the class probabilities of the 4B and 12B models (None condition, seed~0) raises macro-F1 from 0.682 for either model alone to 0.707 and reduces the expected calibration error from 0.147 (4B) and 0.120 (12B) to 0.076. The 4B model's own uncertainty, measured as one minus its highest class probability, also predicts its errors reasonably well (AUROC 0.742).
+
+\subsection{Does the model use the context? Stress tests (RQ2)}
+\label{sec:res-stress}
+
+If a model gains from context, it must also be exposed to it: misleading context should then change its decisions. Table~\ref{tab:stress} shows how the adapters trained in each condition react when their context is altered at test time. The results point to the opposite of exposure. The Read adapter changes only 6.8\% of its decisions when its true neighbours are replaced by those of a sentence from a different policy regime, and its macro-F1 falls by only 0.035. When the next sentence is replaced by a continuation that was written to sound hawkish or dovish, fewer than 1\% of its predictions move in the injected direction. The model trained with context thus relies almost entirely on the target sentence.
+
+The Retrieve adapter behaves similarly: replacing the three most similar past sentences with three random ones changes 8.9\% of decisions and leaves macro-F1 unchanged ($+0.011$). The Generate adapter is somewhat more sensitive. Directional continuations shift 8--9\% of its predictions toward hawkish or dovish, and macro-F1 drops by up to 0.060. Giving it the true next sentence instead of its generated continuation lowers macro-F1 by 0.021. Without the target sentence, its macro-F1 collapses to 0.355, which confirms that it reads the target sentence first.
+
+\begin{table}[t]
+\centering
+\caption{Stress tests on out-of-fold sentences (Gemma 3 4B, seed~0 adapters). Changed: share of predictions that differ from the adapter's prediction on the original input. Shift: share of sentences not originally predicted in the injected direction that move to it.}
+\label{tab:stress}
+\small
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Adapter & Altered context & $\Delta$ macro-F1 & Changed [95\% CI] & Shift \\
+\midrule
+Read & neighbours from another regime & $-0.035$ & 0.068 [0.053, 0.085] & \\
+ & previous sentence only & $-0.011$ & 0.023 [0.014, 0.034] & \\
+ & next sentence only & $-0.019$ & 0.075 [0.058, 0.093] & \\
+ & neighbours in reversed order & $-0.042$ & 0.074 [0.058, 0.090] & \\
+ & hawkish continuation as next sentence & $-0.006$ & 0.015 [0.007, 0.025] & 0.002 \\
+ & dovish continuation as next sentence & $-0.009$ & 0.017 [0.008, 0.027] & 0.003 \\
+\midrule
+Retrieve & random instead of similar past sentences & $+0.011$ & 0.089 [0.069, 0.109] & \\
+\midrule
+Generate & true next sentence instead of continuation & $-0.021$ & 0.053 [0.041, 0.067] & \\
+ & hawkish continuation & $-0.048$ & 0.063 [0.041, 0.085] & 0.083 \\
+ & dovish continuation & $-0.060$ & 0.081 [0.054, 0.112] & 0.088 \\
+ & continuation without target sentence & $-0.291$ & 0.574 [0.524, 0.624] & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Hypothesis H4 stated that models trained with context would change their decisions more often under misleading context than the model trained without it. The data contradict it: given the same wrong neighbours, the None adapter changes 36.2\% of its decisions, against 6.8\% for the Read adapter (difference $-0.294$ [$-0.325$, $-0.263$], Holm-adjusted $p<0.001$). This comparison is, however, not a fair test of exposure, because the None adapter never saw the context format during training and receives an input it was not trained on. The informative result is the Read adapter's own stability: it is robust to misleading context because it largely ignores context.
+
+\subsection{Policy regime shift (RQ3)}
+\label{sec:res-regime}
+
+Table~\ref{tab:regime} reports models trained on R1 (2015--2021) and tested on the rate cuts of R2 and the tightening of R3. Because R2 contains a single irrelevant sentence, the three-class macro-F1 is the more informative measure. The regime shift costs less than expected. On R2, the 4B model without context reaches a three-class macro-F1 of 0.783, the same as under cross-validation (0.779). On R3 it falls to 0.733. This is consistent with the annotation guide, which labels the economic pressure a sentence describes rather than the policy decision, so that the mapping from wording to label does not change when the bank's reaction to that pressure changes.
+
+Context does not help more out of regime than within it. The gain of Read over None in three-class macro-F1 is $-0.006$ [$-0.046$, $+0.030$] across R2 and R3, against $-0.005$ [$-0.029$, $+0.018$] under cross-validation, so the secondary hypothesis H5 is not supported. RoBERTa-Large again trails the 4B model by a wide margin and again does not gain from context.
+
+\begin{table}[t]
+\centering
+\caption{Regime shift: trained on R1, tested on R2 and R3 (seed~0). Four-class and three-class (without irrelevant) macro-F1 with 95\% meeting-bootstrap intervals.}
+\label{tab:regime}
+\small
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{R2 (Sep 2021 -- May 2023)} & \multicolumn{2}{c}{R3 (Jun 2023 -- Aug 2024)} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Model & Condition & 4-class & 3-class & 4-class & 3-class \\
+\midrule
+Gemma 3 4B & None & 0.587 & 0.783 [0.701, 0.852] & 0.571 & 0.733 [0.668, 0.802] \\
+ & Read & 0.559 & 0.746 [0.688, 0.804] & 0.601 & 0.746 [0.688, 0.803] \\
+ & Retrieve & 0.573 & 0.763 [0.682, 0.839] & 0.540 & 0.721 [0.652, 0.794] \\
+RoBERTa-Large & None & 0.496 & 0.661 [0.573, 0.744] & 0.536 & 0.715 [0.649, 0.782] \\
+ & Read & 0.496 & 0.661 [0.584, 0.729] & 0.482 & 0.643 [0.565, 0.721] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Zero-shot models and LLM annotators (RQ4)}
+\label{sec:res-llm}
+
+Without fine-tuning, the Gemma models perform far below their fine-tuned versions (Table~\ref{tab:zeroshot}). Here, unlike after fine-tuning, every form of context raises macro-F1 for both model sizes, from 0.409 to between 0.423 and 0.475 for the 4B model and from 0.388 to between 0.433 and 0.444 for the 12B model, although the confidence intervals overlap.
+
+\begin{table}[t]
+\centering
+\caption{Zero-shot macro-F1 on all 1,000 sentences, with 95\% meeting-bootstrap intervals.}
+\label{tab:zeroshot}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & None & Read & Retrieve & Generate \\
+\midrule
+Gemma 3 4B & 0.409 [0.366, 0.457] & 0.423 [0.335, 0.489] & 0.438 [0.387, 0.477] & 0.475 [0.401, 0.535] \\
+Gemma 3 12B & 0.388 [0.360, 0.415] & 0.438 [0.401, 0.473] & 0.444 [0.401, 0.483] & 0.433 [0.402, 0.460] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Much stronger zero-shot models behave differently. Table~\ref{tab:llm} shows ChatGPT and Claude labelling 200 sentences, each once without and once with the neighbouring sentences, against the WCB labels. Both models agree with WCB on 67--72\% of sentences, and context does not improve either. ChatGPT is unchanged ($-0.005$ in accuracy), and Claude becomes slightly worse ($-0.036$ [$-0.071$, $-0.002$] in macro-F1). Context changes about one label in ten, but these changes are as often harmful as helpful: 9 of ChatGPT's changes correct an error and 10 introduce one, against 4 and 11 for Claude.
+
+The two LLMs agree with each other on 86.5\% of sentences without context ($\kappa = 0.786$) and on 85.5\% with context ($\kappa = 0.772$). This is far above the 54.2\% agreement reported for the pair of human annotators behind the WCB labels. Where the two LLMs agree, their shared label matches WCB in 72.8\% of cases (without context).
+
+\begin{table}[t]
+\centering
+\caption{LLM annotators and fine-tuned models on the same 200 sentences, scored against the WCB labels. LLM intervals: 95\% meeting bootstrap. Fine-tuned models: out-of-fold predictions, seed~0.}
+\label{tab:llm}
+\small
+\begin{tabular}{@{}llcc@{}}
+\toprule
+System & Context & Accuracy & Macro-F1 \\
+\midrule
+ChatGPT (zero-shot, with guide) & without & 0.670 [0.598, 0.740] & 0.551 [0.429, 0.695] \\
+ & with & 0.665 [0.600, 0.728] & 0.541 [0.442, 0.628] \\
+Claude (zero-shot, with guide) & without & 0.715 [0.650, 0.777] & 0.594 [0.487, 0.715] \\
+ & with & 0.680 [0.617, 0.742] & 0.558 [0.452, 0.677] \\
+\midrule
+Gemma 3 4B (fine-tuned) & None / Read & 0.710 / 0.740 & 0.585 / 0.613 \\
+Gemma 3 12B (fine-tuned) & None / Read & 0.710 / 0.755 & 0.622 / 0.656 \\
+RoBERTa-Large (fine-tuned) & None / Read & 0.700 / 0.705 & 0.524 / 0.529 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On the same sentences, the fine-tuned 4B model without context is as accurate as Claude ($-0.005$ [$-0.076$, $+0.065$]). The fine-tuned Gemma models gain from context on these sentences (4B $+0.030$, 12B $+0.045$ in accuracy), while the LLMs do not. The difference between the context gain of the 4B model and that of Claude is $+0.065$ [$-0.005$, $+0.135$], borderline at the 5\% level.
+
+\subsection{Leakage under random splits}
+\label{sec:res-leakage}
+
+In the three random 700/150/150 splits released with WCB, every one of the 150 test sentences comes from a meeting that also contributes training sentences, and 21 to 25 test sentences are direct neighbours of a training sentence. Grouped cross-validation removes this overlap. Table~\ref{tab:leakage} shows its effect. Under the WCB splits, our models reach weighted F1 scores of 0.754--0.763, above the 0.716 reported for RoBERTa-Large on CBRT data in the WCB paper. The scores fall when meetings are kept apart: by 0.018 macro-F1 for the 4B model without context, 0.009 with context, and 0.087 for RoBERTa-Large. The encoder model profits most from seeing other sentences of the test meeting during training, which suggests that it partly learns meeting-specific wording. Because the two evaluations use different test sets, these figures indicate the size of the bias rather than an exact correction.
+
+\begin{table}[t]
+\centering
+\caption{Scores under the three random WCB splits (mean over splits, seed~0) and under meeting-grouped cross-validation (pooled out-of-fold predictions, seed~0).}
+\label{tab:leakage}
+\small
+\begin{tabular}{@{}llccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{WCB random splits} & Grouped CV \\
+\cmidrule(lr){3-4}\cmidrule(l){5-5}
+Model & Condition & Weighted F1 & Macro-F1 & Macro-F1 \\
+\midrule
+Gemma 3 4B & None & $0.758 \pm 0.034$ & 0.700 & 0.682 \\
+Gemma 3 4B & Read & $0.754 \pm 0.022$ & 0.701 & 0.692 \\
+RoBERTa-Large & None & $0.763 \pm 0.019$ & 0.677 & 0.590 \\
+\bottomrule
+\end{tabular}
+\end{table}

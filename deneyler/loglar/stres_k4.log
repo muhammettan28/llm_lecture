@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<01:39,  8.83it/s]Loading weights:   5%|▍         | 43/883 [00:00<00:03, 237.39it/s]Loading weights:  12%|█▏        | 108/883 [00:00<00:01, 418.51it/s]Loading weights:  20%|█▉        | 173/883 [00:00<00:01, 501.27it/s]Loading weights:  27%|██▋       | 238/883 [00:00<00:01, 550.90it/s]Loading weights:  34%|███▍      | 303/883 [00:00<00:00, 581.93it/s]Loading weights:  42%|████▏     | 368/883 [00:00<00:00, 600.73it/s]Loading weights:  49%|████▉     | 433/883 [00:00<00:00, 614.57it/s]Loading weights:  83%|████████▎ | 733/883 [00:00<00:00, 1351.81it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 911.65it/s] 
+k4 yok   orijinal        doğruluk 0.760  (52 sn)
+k4 yok   yanlis_baglam   doğruluk 0.465  (125 sn)
+k4 yok   yonlu_hawkish   doğruluk 0.520  (185 sn)
+k4 yok   yonlu_dovish    doğruluk 0.435  (247 sn)
+k4 yok   yonlu_neutral   doğruluk 0.720  (306 sn)
+k4 oku   orijinal        doğruluk 0.800  (379 sn)
+k4 oku   yanlis_baglam   doğruluk 0.760  (452 sn)
+k4 oku   yalniz_onceki   doğruluk 0.805  (517 sn)
+k4 oku   yalniz_sonraki  doğruluk 0.800  (580 sn)
+k4 oku   ters            doğruluk 0.810  (653 sn)
+k4 oku   yonlu_hawkish   doğruluk 0.795  (724 sn)
+k4 oku   yonlu_dovish    doğruluk 0.790  (797 sn)
+k4 oku   yonlu_neutral   doğruluk 0.795  (867 sn)
+k4 getir orijinal        doğruluk 0.775  (959 sn)
+k4 getir rastgele        doğruluk 0.780  (1046 sn)
+k4 uret  orijinal        doğruluk 0.755  (1104 sn)
+k4 uret  takas           doğruluk 0.710  (1165 sn)
+k4 uret  yalniz_devam    doğruluk 0.460  (1212 sn)
+k4 uret  yonlu_hawkish   doğruluk 0.730  (1273 sn)
+k4 uret  yonlu_dovish    doğruluk 0.700  (1334 sn)
+k4 uret  yonlu_neutral   doğruluk 0.730  (1393 sn)
+  tutarlılık yok: orijinal tahminlerle uyum 1.000
+  tutarlılık oku: orijinal tahminlerle uyum 1.000
+  tutarlılık getir: orijinal tahminlerle uyum 1.000
+  tutarlılık uret: orijinal tahminlerle uyum 1.000

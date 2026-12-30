@@ -1,0 +1,18 @@
+UTC: 2026-12-27T16:49:41.900369+00:00
+Command: /tmp/llm_lecture_verify_venv/bin/python -m unittest discover -s tests -v
+test_research_models_resolve_immutable_commits (test_submission.ArchiveTests.test_research_models_resolve_immutable_commits) ... ok
+test_saved_predictions_match_the_same_held_out_examples (test_submission.ArchiveTests.test_saved_predictions_match_the_same_held_out_examples) ... ok
+test_all_four_classes_contribute_even_if_absent (test_submission.MetricsTests.test_all_four_classes_contribute_even_if_absent) ... ok
+test_bad_inputs_fail (test_submission.MetricsTests.test_bad_inputs_fail) ... ok
+test_invalid_answer_is_an_error_and_remains_visible (test_submission.MetricsTests.test_invalid_answer_is_an_error_and_remains_visible) ... ok
+test_perfect_four_class_prediction (test_submission.MetricsTests.test_perfect_four_class_prediction) ... ok
+test_no_gold_label_sent_to_model_and_seed_is_fixed (test_submission.OllamaBoundaryTests.test_no_gold_label_sent_to_model_and_seed_is_fixed) ... ok
+test_read_context_and_raw_invalid_answer_preserved (test_submission.OllamaBoundaryTests.test_read_context_and_raw_invalid_answer_preserved) ... ok
+test_strict_label_parsing (test_submission.OllamaBoundaryTests.test_strict_label_parsing) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.051s
+
+OK
+
+Exit code: 0

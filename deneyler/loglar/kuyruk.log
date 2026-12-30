@@ -1,0 +1,98 @@
+[başla 17:42] gemma-3-4b-it yok k0
+[bitti 17:58] "macro_f1": 0.6550465797875125
+[başla 17:58] gemma-3-4b-it oku k0
+[bitti 18:21] "macro_f1": 0.6760947150777659
+[başla 18:21] gemma-3-4b-it getir k0
+[bitti 18:51] "macro_f1": 0.6785190423804285
+[başla 18:51] gemma-3-4b-it uret k0
+[bitti 19:09] "macro_f1": 0.6351432567384614
+[başla 19:09] gemma-3-4b-it yok k1
+[bitti 19:25] "macro_f1": 0.7200627492394726
+[başla 19:25] gemma-3-4b-it oku k1
+[bitti 19:48] "macro_f1": 0.7286106750392465
+[başla 19:48] gemma-3-4b-it getir k1
+[bitti 20:18] "macro_f1": 0.5677527631481344
+[başla 20:18] gemma-3-4b-it uret k1
+[bitti 20:36] "macro_f1": 0.7074863131117625
+[başla 20:36] gemma-3-4b-it yok k2
+[bitti 20:52] "macro_f1": 0.6011523925355879
+[başla 20:52] gemma-3-4b-it oku k2
+[bitti 21:15] "macro_f1": 0.5983010533469248
+[başla 21:15] gemma-3-4b-it getir k2
+[bitti 21:46] "macro_f1": 0.6196421193968188
+[başla 21:46] gemma-3-4b-it uret k2
+[bitti 22:03] "macro_f1": 0.5335091991341991
+[başla 22:03] gemma-3-4b-it yok k3
+[bitti 22:19] "macro_f1": 0.6827163624070318
+[başla 22:19] gemma-3-4b-it oku k3
+[bitti 22:42] "macro_f1": 0.650764221158958
+[başla 22:42] gemma-3-4b-it getir k3
+[bitti 23:13] "macro_f1": 0.605739497521252
+[başla 23:13] gemma-3-4b-it uret k3
+[bitti 23:31] "macro_f1": 0.6685053529608564
+[başla 23:31] gemma-3-4b-it yok k4
+[bitti 23:48] "macro_f1": 0.6935013507624422
+[başla 23:48] gemma-3-4b-it oku k4
+[bitti 00:12] "macro_f1": 0.7177036019327248
+[başla 00:12] gemma-3-4b-it getir k4
+[bitti 00:42] "macro_f1": 0.6452737070072541
+[başla 00:42] gemma-3-4b-it uret k4
+[bitti 01:01] "macro_f1": 0.6362746266146158
+[başla 01:01] gemma-3-4b-it yok rejim
+[bitti 01:13] "macro_f1": 0.5849853551097418
+[başla 01:13] gemma-3-4b-it oku rejim
+[bitti 01:31] "macro_f1": 0.59996750764526
+[başla 01:31] gemma-3-4b-it getir rejim
+[bitti 01:53] "macro_f1": 0.5524944176782837
+[başla 01:53] gemma-3-4b-it yok wcb_5768
+[bitti 02:10] "macro_f1": 0.7268225647393987
+[başla 02:10] gemma-3-4b-it yok wcb_78516
+[bitti 02:27] "macro_f1": 0.6370904422375011
+[başla 02:27] gemma-3-4b-it yok wcb_944601
+[bitti 02:44] "macro_f1": 0.7369387850094422
+[başla 02:44] gemma-3-4b-it oku wcb_5768
+[bitti 03:08] "macro_f1": 0.7394067659847197
+[başla 03:08] gemma-3-4b-it oku wcb_78516
+[bitti 03:33] "macro_f1": 0.623974449132677
+[başla 03:33] gemma-3-4b-it oku wcb_944601
+[bitti 03:57] "macro_f1": 0.7396290211291731
+[başla 03:57] roberta-large yok k0
+[bitti 03:59] "macro_f1": 0.6089190004168379
+[başla 03:59] roberta-large yok k1
+[bitti 04:01] "macro_f1": 0.5508191747572816
+[başla 04:01] roberta-large yok k2
+[bitti 04:02] "macro_f1": 0.5550639914492947
+[başla 04:02] roberta-large yok k3
+[bitti 04:04] "macro_f1": 0.6048722519310754
+[başla 04:04] roberta-large yok k4
+[bitti 04:06] "macro_f1": 0.6168114922130771
+[başla 04:06] roberta-large yok rejim
+[bitti 04:07] "macro_f1": 0.5213379964383033
+[başla 04:07] roberta-large oku k0
+[bitti 04:09] "macro_f1": 0.5588574546021354
+[başla 04:09] roberta-large oku k1
+[bitti 04:12] "macro_f1": 0.5504344087589689
+[başla 04:12] roberta-large oku k2
+[bitti 04:14] "macro_f1": 0.5443139933017755
+[başla 04:14] roberta-large oku k3
+[bitti 04:16] "macro_f1": 0.5777100615089442
+[başla 04:16] roberta-large oku k4
+[bitti 04:18] "macro_f1": 0.6215882198154203
+[başla 04:18] roberta-large oku rejim
+[bitti 04:20] "macro_f1": 0.48700030205722544
+[başla 04:20] gemma-3-4b-it yok rejim_zs
+[bitti 04:22] "macro_f1": 0.37911609016922454
+[başla 04:22] gemma-3-4b-it oku rejim_zs
+[bitti 04:26] "macro_f1": 0.4160290023924831
+[başla 04:26] gemma-3-4b-it getir rejim_zs
+[bitti 04:30] "macro_f1": 0.47959014126060745
+[başla 04:30] gemma-3-4b-it uret rejim_zs
+[bitti 04:33] "macro_f1": 0.4795737315733214
+[başla 04:33] gemma-3-12b-it yok rejim_zs
+[bitti 04:41] "macro_f1": 0.3757203929584369
+[başla 04:41] gemma-3-12b-it oku rejim_zs
+[bitti 04:52] "macro_f1": 0.4510409278302707
+[başla 04:52] gemma-3-12b-it getir rejim_zs
+[bitti 05:06] "macro_f1": 0.4204506834055702
+[başla 05:06] gemma-3-12b-it uret rejim_zs
+[bitti 05:14] "macro_f1": 0.4377321595167002

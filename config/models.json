@@ -1,0 +1,32 @@
+{
+  "gemma4b": {
+    "repository": "google/gemma-3-4b-it",
+    "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+    "role": "Main QLoRA classifier",
+    "gated": true
+  },
+  "gemma12b": {
+    "repository": "google/gemma-3-12b-it",
+    "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+    "role": "Larger QLoRA comparison",
+    "gated": true
+  },
+  "qwen8b": {
+    "repository": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "role": "Continuation generator",
+    "gated": false
+  },
+  "bge": {
+    "repository": "BAAI/bge-base-en-v1.5",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "role": "Retrieval and similarity embeddings",
+    "gated": false
+  },
+  "roberta": {
+    "repository": "FacebookAI/roberta-large",
+    "revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "role": "Encoder comparison",
+    "gated": false
+  }
+}

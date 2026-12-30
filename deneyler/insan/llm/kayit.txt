@@ -1,0 +1,5 @@
+dosya | tarih | site | model (arayüzdeki adı) | düşünme/reasoning | geçici sohbet | ek mesajlar | kod kullandı mı | not
+gpt_dosya1 | 10.12.2026 | ChatGPT | gpt-5 Sol | reasoning effort: high | evet | yok | yalnızca okuma/yazdırma (etiketleme kodla değil) |
+gpt_dosya3 | 10.12.2026 | ChatGPT | gpt-5 Sol | reasoning effort: high | evet | yok | yalnızca okuma/yazdırma (etiketleme kodla değil) |
+claude_dosya1 | 10.12.2026 | Claude | Opus 5.5 | reasoning: yüksek | evet (incognito) | yok | ? | ilk yapıştırma eksikti (A096'da kesik), yanıtın tamamı yeniden yapıştırıldı
+claude_dosya3 | 10.12.2026 | Claude | Opus 5.5 | reasoning: yüksek | evet (incognito) | yok | ? |

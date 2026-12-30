@@ -1,0 +1,126 @@
+[başla 13:14] gemma-3-12b-it yok k0 tohum2
+[bitti 13:53] "macro_f1": 0.6125397421552442
+[başla 13:53] gemma-3-12b-it oku k0 tohum2
+[bitti 14:52] "macro_f1": 0.5777927846470309
+[başla 14:52] gemma-3-12b-it yok k1 tohum2
+[bitti 15:32] "macro_f1": 0.7766044384465437
+[başla 15:32] gemma-3-12b-it oku k1 tohum2
+[bitti 16:31] "macro_f1": 0.7867621352088967
+[başla 16:31] gemma-3-12b-it yok k2 tohum2
+[bitti 17:11] "macro_f1": 0.5878932028897281
+[başla 17:11] gemma-3-12b-it oku k2 tohum2
+[bitti 18:09] "macro_f1": 0.6071144377353543
+[başla 18:09] gemma-3-12b-it yok k3 tohum2
+[bitti 18:48] "macro_f1": 0.5758493646205818
+[başla 18:48] gemma-3-12b-it oku k3 tohum2
+[bitti 19:46] "macro_f1": 0.5927945816559678
+[başla 19:46] gemma-3-12b-it yok k4 tohum2
+[bitti 20:26] "macro_f1": 0.6967183619327162
+[başla 20:26] gemma-3-12b-it oku k4 tohum2
+[bitti 21:24] "macro_f1": 0.6990486365486366
+[analiz 21:24]
+[devam2.sh bitti 21:24]
+[sonraki.sh başlıyor]
+[başla 21:24] gemma-3-4b-it yok k0 cokgorev
+[bitti 21:44] "macro_f1": 0.6252853006302164
+[başla 21:44] gemma-3-4b-it oku k0 cokgorev
+[bitti 22:11] "macro_f1": 0.6262969588550984
+[başla 22:11] gemma-3-4b-it yok k1 cokgorev
+[bitti 22:31] "macro_f1": 0.7106102968171933
+[başla 22:31] gemma-3-4b-it oku k1 cokgorev
+[bitti 22:59] "macro_f1": 0.7701272240576365
+[başla 22:59] gemma-3-4b-it yok k2 cokgorev
+[bitti 23:19] "macro_f1": 0.5913953399869142
+[başla 23:19] gemma-3-4b-it oku k2 cokgorev
+[bitti 23:46] "macro_f1": 0.5793385753931545
+[başla 23:46] gemma-3-4b-it yok k3 cokgorev
+[bitti 00:06] "macro_f1": 0.627504262574595
+[başla 00:06] gemma-3-4b-it oku k3 cokgorev
+[bitti 00:33] "macro_f1": 0.5888363972476122
+[başla 00:33] gemma-3-4b-it yok k4 cokgorev
+[bitti 00:53] "macro_f1": 0.6460357404561481
+[başla 00:53] gemma-3-4b-it oku k4 cokgorev
+[bitti 01:21] "macro_f1": 0.7189147601032847
+[başla 01:21] gemma-3-4b-it yok k0 cokgorev_tohum1
+[bitti 01:40] "macro_f1": 0.6718138428874136
+[başla 01:40] gemma-3-4b-it oku k0 cokgorev_tohum1
+[bitti 02:08] "macro_f1": 0.6306385147110953
+[başla 02:08] gemma-3-4b-it yok k1 cokgorev_tohum1
+[bitti 02:28] "macro_f1": 0.7422238342182162
+[başla 02:28] gemma-3-4b-it oku k1 cokgorev_tohum1
+[bitti 02:55] "macro_f1": 0.5753205128205128
+[başla 02:55] gemma-3-4b-it yok k2 cokgorev_tohum1
+[bitti 03:15] "macro_f1": 0.5991004685689915
+[başla 03:15] gemma-3-4b-it oku k2 cokgorev_tohum1
+[bitti 03:43] "macro_f1": 0.5855100561661671
+[başla 03:43] gemma-3-4b-it yok k3 cokgorev_tohum1
+[bitti 04:02] "macro_f1": 0.6149333766655833
+[başla 04:02] gemma-3-4b-it oku k3 cokgorev_tohum1
+[bitti 04:30] "macro_f1": 0.5904889799803786
+[başla 04:30] gemma-3-4b-it yok k4 cokgorev_tohum1
+[bitti 04:50] "macro_f1": 0.7277059386973179
+[başla 04:50] gemma-3-4b-it oku k4 cokgorev_tohum1
+[bitti 05:17] "macro_f1": 0.6893071000855432
+[başla 05:17] gemma-3-4b-it yok k0 cokgorev_tohum2
+[bitti 05:37] "macro_f1": 0.6815694340563451
+[başla 05:37] gemma-3-4b-it oku k0 cokgorev_tohum2
+[bitti 06:04] "macro_f1": 0.6304801841326434
+[başla 06:04] gemma-3-4b-it yok k1 cokgorev_tohum2
+[bitti 06:24] "macro_f1": 0.7150306215523606
+[başla 06:24] gemma-3-4b-it oku k1 cokgorev_tohum2
+[bitti 06:52] "macro_f1": 0.7189967170965188
+[başla 06:52] gemma-3-4b-it yok k2 cokgorev_tohum2
+[bitti 07:11] "macro_f1": 0.6625266344048143
+[başla 07:11] gemma-3-4b-it oku k2 cokgorev_tohum2
+[bitti 07:39] "macro_f1": 0.588469443017233
+[başla 07:39] gemma-3-4b-it yok k3 cokgorev_tohum2
+[bitti 07:59] "macro_f1": 0.6714297708543233
+[başla 07:59] gemma-3-4b-it oku k3 cokgorev_tohum2
+[bitti 08:26] "macro_f1": 0.5827020202020202
+[başla 08:26] gemma-3-4b-it yok k4 cokgorev_tohum2
+[bitti 08:46] "macro_f1": 0.6990332392405707
+[başla 08:46] gemma-3-4b-it oku k4 cokgorev_tohum2
+[bitti 09:14] "macro_f1": 0.686935446418205
+[analiz 09:14]
+[başla 09:14] gemma-3-4b-it getir k0 tohum3
+[bitti 09:46] "macro_f1": 0.6853181483370163
+[başla 09:46] gemma-3-4b-it uret k0 tohum3
+[bitti 10:04] "macro_f1": 0.6314936314134745
+[başla 10:04] gemma-3-4b-it getir k1 tohum3
+[bitti 10:35] "macro_f1": 0.726083380118544
+[başla 10:35] gemma-3-4b-it uret k1 tohum3
+[bitti 10:54] "macro_f1": 0.7695555785488185
+[başla 10:54] gemma-3-4b-it getir k2 tohum3
+[bitti 11:25] "macro_f1": 0.5765149136577709
+[başla 11:25] gemma-3-4b-it uret k2 tohum3
+[bitti 11:44] "macro_f1": 0.5799789872675611
+[başla 11:44] gemma-3-4b-it getir k3 tohum3
+[bitti 12:15] "macro_f1": 0.6047006082895687
+[başla 12:15] gemma-3-4b-it uret k3 tohum3
+[bitti 12:33] "macro_f1": 0.6910011759030332
+[başla 12:33] gemma-3-4b-it getir k4 tohum3
+[bitti 13:05] "macro_f1": 0.6727384236558548
+[başla 13:05] gemma-3-4b-it uret k4 tohum3
+[bitti 13:24] "macro_f1": 0.6901247019111849
+[başla 13:24] gemma-3-4b-it getir k0 tohum4
+[bitti 13:54] "macro_f1": 0.6346905335167775
+[başla 13:54] gemma-3-4b-it uret k0 tohum4
+[bitti 14:13] "macro_f1": 0.6601299807251713
+[başla 14:13] gemma-3-4b-it getir k1 tohum4
+[bitti 14:44] "macro_f1": 0.7790064247206835
+[başla 14:44] gemma-3-4b-it uret k1 tohum4
+[bitti 15:03] "macro_f1": 0.70775427678668
+[başla 15:03] gemma-3-4b-it getir k2 tohum4
+[bitti 15:35] "macro_f1": 0.5913183420791455
+[başla 15:35] gemma-3-4b-it uret k2 tohum4
+[bitti 15:53] "macro_f1": 0.6071252035853806
+[başla 15:53] gemma-3-4b-it getir k3 tohum4
+[bitti 16:25] "macro_f1": 0.5966565349544073
+[başla 16:25] gemma-3-4b-it uret k3 tohum4
+[bitti 16:43] "macro_f1": 0.59397265180296
+[başla 16:43] gemma-3-4b-it getir k4 tohum4
+[bitti 17:14] "macro_f1": 0.7056222617663296
+[başla 17:14] gemma-3-4b-it uret k4 tohum4
+[bitti 17:32] "macro_f1": 0.687215493252264
+[analiz 17:32]
+[sonraki.sh bitti 17:32] [UYARI] kuyrukta iş kalmadı, GPU boş

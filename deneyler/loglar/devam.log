@@ -1,0 +1,124 @@
+[başla 17:35] gemma-3-4b-it getir k0 tohum2
+[bitti 18:06] "macro_f1": 0.6775093951443661
+[başla 18:06] gemma-3-4b-it uret k0 tohum2
+[bitti 18:24] "macro_f1": 0.6756084593126479
+[başla 18:24] gemma-3-4b-it getir k1 tohum2
+[bitti 18:55] "macro_f1": 0.715557028869193
+[başla 18:55] gemma-3-4b-it uret k1 tohum2
+[bitti 19:14] "macro_f1": 0.6862999745352686
+[başla 19:14] gemma-3-4b-it getir k2 tohum2
+[bitti 19:44] "macro_f1": 0.5922757203567925
+[başla 19:44] gemma-3-4b-it uret k2 tohum2
+[bitti 20:03] "macro_f1": 0.5746020844741019
+[başla 20:03] gemma-3-4b-it getir k3 tohum2
+[bitti 20:33] "macro_f1": 0.6198547402819784
+[başla 20:33] gemma-3-4b-it uret k3 tohum2
+[bitti 20:52] "macro_f1": 0.6622917272124513
+[başla 20:52] gemma-3-4b-it getir k4 tohum2
+[bitti 21:23] "macro_f1": 0.6406932356084898
+[başla 21:23] gemma-3-4b-it uret k4 tohum2
+[bitti 21:41] "macro_f1": 0.6745987194475982
+[başla 21:41] roberta-large yok k0 tohum1
+[bitti 21:43] "macro_f1": 0.5266311259167401
+[başla 21:43] roberta-large oku k0 tohum1
+[bitti 21:45] "macro_f1": 0.562178018060371
+[başla 21:45] roberta-large yok k1 tohum1
+[bitti 21:47] "macro_f1": 0.5521394650722177
+[başla 21:47] roberta-large oku k1 tohum1
+[bitti 21:49] "macro_f1": 0.4993604623620257
+[başla 21:49] roberta-large yok k2 tohum1
+[bitti 21:51] "macro_f1": 0.5344065502112182
+[başla 21:51] roberta-large oku k2 tohum1
+[bitti 21:53] "macro_f1": 0.5299912885012028
+[başla 21:53] roberta-large yok k3 tohum1
+[bitti 21:54] "macro_f1": 0.6655397212948659
+[başla 21:54] roberta-large oku k3 tohum1
+[bitti 21:57] "macro_f1": 0.6293501366535075
+[başla 21:57] roberta-large yok k4 tohum1
+[bitti 21:58] "macro_f1": 0.6069476971116315
+[başla 21:58] roberta-large oku k4 tohum1
+[bitti 22:01] "macro_f1": 0.5773575685272933
+[başla 22:01] roberta-large yok k0 tohum2
+[bitti 22:02] "macro_f1": 0.568543847799167
+[başla 22:02] roberta-large oku k0 tohum2
+[bitti 22:05] "macro_f1": 0.5422796397305336
+[başla 22:05] roberta-large yok k1 tohum2
+[bitti 22:06] "macro_f1": 0.5479868100916307
+[başla 22:06] roberta-large oku k1 tohum2
+[bitti 22:09] "macro_f1": 0.48278540860316554
+[başla 22:09] roberta-large yok k2 tohum2
+[bitti 22:10] "macro_f1": 0.5504535873944392
+[başla 22:10] roberta-large oku k2 tohum2
+[bitti 22:12] "macro_f1": 0.44411619819635273
+[başla 22:12] roberta-large yok k3 tohum2
+[bitti 22:14] "macro_f1": 0.5983550972072498
+[başla 22:14] roberta-large oku k3 tohum2
+[bitti 22:16] "macro_f1": 0.5652292003442991
+[başla 22:16] roberta-large yok k4 tohum2
+[bitti 22:18] "macro_f1": 0.6371945191767983
+[başla 22:18] roberta-large oku k4 tohum2
+[bitti 22:20] "macro_f1": 0.5971533206629056
+[analiz 22:20]
+[başla 22:20] gemma-3-4b-it yok k0 tohum3
+[bitti 22:37] "macro_f1": 0.6632247859051983
+[başla 22:37] gemma-3-4b-it oku k0 tohum3
+[bitti 23:00] "macro_f1": 0.691942513690502
+[başla 23:00] gemma-3-4b-it yok k1 tohum3
+[bitti 23:17] "macro_f1": 0.7136784330606973
+[başla 23:17] gemma-3-4b-it oku k1 tohum3
+[bitti 23:41] "macro_f1": 0.7681297475966715
+[başla 23:41] gemma-3-4b-it yok k2 tohum3
+[bitti 23:57] "macro_f1": 0.577944065036104
+[başla 23:57] gemma-3-4b-it oku k2 tohum3
+[bitti 00:21] "macro_f1": 0.5923306260348146
+[başla 00:21] gemma-3-4b-it yok k3 tohum3
+[bitti 00:37] "macro_f1": 0.6289172104795567
+[başla 00:37] gemma-3-4b-it oku k3 tohum3
+[bitti 01:01] "macro_f1": 0.6174543382852018
+[başla 01:01] gemma-3-4b-it yok k4 tohum3
+[bitti 01:18] "macro_f1": 0.713043364953612
+[başla 01:18] gemma-3-4b-it oku k4 tohum3
+[bitti 01:41] "macro_f1": 0.702828640228021
+[başla 01:41] gemma-3-4b-it yok k0 tohum4
+[bitti 01:58] "macro_f1": 0.6699248120300751
+[başla 01:58] gemma-3-4b-it oku k0 tohum4
+[bitti 02:21] "macro_f1": 0.6811566721206757
+[başla 02:21] gemma-3-4b-it yok k1 tohum4
+[bitti 02:38] "macro_f1": 0.6783546097653769
+[başla 02:38] gemma-3-4b-it oku k1 tohum4
+[bitti 03:02] "macro_f1": 0.776500691256164
+[başla 03:02] gemma-3-4b-it yok k2 tohum4
+[bitti 03:18] "macro_f1": 0.5769553398376068
+[başla 03:18] gemma-3-4b-it oku k2 tohum4
+[bitti 03:42] "macro_f1": 0.5889986027014439
+[başla 03:42] gemma-3-4b-it yok k3 tohum4
+[bitti 03:58] "macro_f1": 0.66059302704464
+[başla 03:58] gemma-3-4b-it oku k3 tohum4
+[bitti 04:22] "macro_f1": 0.5961599232548953
+[başla 04:22] gemma-3-4b-it yok k4 tohum4
+[bitti 04:38] "macro_f1": 0.7118135376756066
+[başla 04:38] gemma-3-4b-it oku k4 tohum4
+[bitti 05:02] "macro_f1": 0.7140879072221707
+[analiz 05:02]
+[başla 05:02] gemma-3-12b-it yok k0 tohum1
+[bitti 05:41] "macro_f1": 0.6552607522296141
+[başla 05:41] gemma-3-12b-it oku k0 tohum1
+[bitti 06:39] "macro_f1": 0.6473273103707887
+[başla 06:39] gemma-3-12b-it yok k1 tohum1
+[bitti 07:19] "macro_f1": 0.7419675564981256
+[başla 07:19] gemma-3-12b-it oku k1 tohum1
+[bitti 08:17] "macro_f1": 0.771079335904218
+[başla 08:17] gemma-3-12b-it yok k2 tohum1
+[bitti 08:56] "macro_f1": 0.5815381708238851
+[başla 08:56] gemma-3-12b-it oku k2 tohum1
+[bitti 09:55] "macro_f1": 0.6033694727891157
+[başla 09:55] gemma-3-12b-it yok k3 tohum1
+[bitti 10:35] "macro_f1": 0.7173520710059171
+[başla 10:35] gemma-3-12b-it oku k3 tohum1
+[bitti 11:34] "macro_f1": 0.5979236740664808
+[başla 11:34] gemma-3-12b-it yok k4 tohum1
+[bitti 12:15] "macro_f1": 0.7102955992747566
+[başla 12:15] gemma-3-12b-it oku k4 tohum1
+[bitti 13:14] "macro_f1": 0.6807661984376316
+[analiz 13:14]
+[devam.sh bitti 13:14]

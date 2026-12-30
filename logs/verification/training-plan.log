@@ -1,0 +1,235 @@
+UTC: 2026-12-27T16:49:50.767346+00:00
+Command: /tmp/llm_lecture_verify_venv/bin/python scripts/reproduce.py --suite all
+230 sequential training runs. Execution enabled: False
+[1/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 0 --seed 0
+[2/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 0 --seed 0
+[3/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 0 --seed 0
+[4/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 0 --seed 0
+[5/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 1 --seed 0
+[6/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 1 --seed 0
+[7/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 1 --seed 0
+[8/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 1 --seed 0
+[9/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 2 --seed 0
+[10/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 2 --seed 0
+[11/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 2 --seed 0
+[12/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 2 --seed 0
+[13/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 3 --seed 0
+[14/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 3 --seed 0
+[15/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 3 --seed 0
+[16/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 3 --seed 0
+[17/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 4 --seed 0
+[18/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 4 --seed 0
+[19/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 4 --seed 0
+[20/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 4 --seed 0
+[21/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 0 --seed 1
+[22/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 0 --seed 1
+[23/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 0 --seed 1
+[24/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 0 --seed 1
+[25/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 1 --seed 1
+[26/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 1 --seed 1
+[27/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 1 --seed 1
+[28/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 1 --seed 1
+[29/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 2 --seed 1
+[30/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 2 --seed 1
+[31/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 2 --seed 1
+[32/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 2 --seed 1
+[33/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 3 --seed 1
+[34/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 3 --seed 1
+[35/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 3 --seed 1
+[36/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 3 --seed 1
+[37/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 4 --seed 1
+[38/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 4 --seed 1
+[39/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 4 --seed 1
+[40/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 4 --seed 1
+[41/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 0 --seed 2
+[42/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 0 --seed 2
+[43/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 0 --seed 2
+[44/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 0 --seed 2
+[45/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 1 --seed 2
+[46/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 1 --seed 2
+[47/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 1 --seed 2
+[48/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 1 --seed 2
+[49/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 2 --seed 2
+[50/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 2 --seed 2
+[51/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 2 --seed 2
+[52/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 2 --seed 2
+[53/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 3 --seed 2
+[54/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 3 --seed 2
+[55/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 3 --seed 2
+[56/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 3 --seed 2
+[57/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 4 --seed 2
+[58/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 4 --seed 2
+[59/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 4 --seed 2
+[60/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 4 --seed 2
+[61/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 0 --seed 3
+[62/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 0 --seed 3
+[63/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 0 --seed 3
+[64/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 0 --seed 3
+[65/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 1 --seed 3
+[66/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 1 --seed 3
+[67/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 1 --seed 3
+[68/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 1 --seed 3
+[69/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 2 --seed 3
+[70/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 2 --seed 3
+[71/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 2 --seed 3
+[72/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 2 --seed 3
+[73/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 3 --seed 3
+[74/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 3 --seed 3
+[75/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 3 --seed 3
+[76/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 3 --seed 3
+[77/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 4 --seed 3
+[78/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 4 --seed 3
+[79/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 4 --seed 3
+[80/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 4 --seed 3
+[81/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 0 --seed 4
+[82/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 0 --seed 4
+[83/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 0 --seed 4
+[84/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 0 --seed 4
+[85/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 1 --seed 4
+[86/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 1 --seed 4
+[87/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 1 --seed 4
+[88/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 1 --seed 4
+[89/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 2 --seed 4
+[90/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 2 --seed 4
+[91/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 2 --seed 4
+[92/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 2 --seed 4
+[93/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 3 --seed 4
+[94/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 3 --seed 4
+[95/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 3 --seed 4
+[96/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 3 --seed 4
+[97/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 4 --seed 4
+[98/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 4 --seed 4
+[99/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition retrieve --fold 4 --seed 4
+[100/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition generate --fold 4 --seed 4
+[101/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 0 --seed 0
+[102/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 0 --seed 0
+[103/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 1 --seed 0
+[104/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 1 --seed 0
+[105/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 2 --seed 0
+[106/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 2 --seed 0
+[107/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 3 --seed 0
+[108/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 3 --seed 0
+[109/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 4 --seed 0
+[110/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 4 --seed 0
+[111/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 0 --seed 1
+[112/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 0 --seed 1
+[113/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 1 --seed 1
+[114/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 1 --seed 1
+[115/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 2 --seed 1
+[116/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 2 --seed 1
+[117/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 3 --seed 1
+[118/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 3 --seed 1
+[119/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 4 --seed 1
+[120/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 4 --seed 1
+[121/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 0 --seed 2
+[122/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 0 --seed 2
+[123/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 1 --seed 2
+[124/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 1 --seed 2
+[125/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 2 --seed 2
+[126/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 2 --seed 2
+[127/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 3 --seed 2
+[128/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 3 --seed 2
+[129/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 4 --seed 2
+[130/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 4 --seed 2
+[131/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 0 --seed 3
+[132/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 0 --seed 3
+[133/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 1 --seed 3
+[134/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 1 --seed 3
+[135/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 2 --seed 3
+[136/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 2 --seed 3
+[137/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 3 --seed 3
+[138/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 3 --seed 3
+[139/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 4 --seed 3
+[140/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 4 --seed 3
+[141/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 0 --seed 4
+[142/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 0 --seed 4
+[143/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 1 --seed 4
+[144/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 1 --seed 4
+[145/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 2 --seed 4
+[146/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 2 --seed 4
+[147/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 3 --seed 4
+[148/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 3 --seed 4
+[149/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition none --fold 4 --seed 4
+[150/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 12b --condition read --fold 4 --seed 4
+[151/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 0 --seed 0
+[152/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 0 --seed 0
+[153/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 1 --seed 0
+[154/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 1 --seed 0
+[155/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 2 --seed 0
+[156/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 2 --seed 0
+[157/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 3 --seed 0
+[158/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 3 --seed 0
+[159/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 4 --seed 0
+[160/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 4 --seed 0
+[161/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 0 --seed 1
+[162/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 0 --seed 1
+[163/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 1 --seed 1
+[164/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 1 --seed 1
+[165/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 2 --seed 1
+[166/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 2 --seed 1
+[167/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 3 --seed 1
+[168/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 3 --seed 1
+[169/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 4 --seed 1
+[170/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 4 --seed 1
+[171/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 0 --seed 2
+[172/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 0 --seed 2
+[173/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 1 --seed 2
+[174/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 1 --seed 2
+[175/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 2 --seed 2
+[176/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 2 --seed 2
+[177/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 3 --seed 2
+[178/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 3 --seed 2
+[179/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition none --fold 4 --seed 2
+[180/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model roberta --condition read --fold 4 --seed 2
+[181/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 0 --seed 0 --multi-task
+[182/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 0 --seed 0 --multi-task
+[183/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 1 --seed 0 --multi-task
+[184/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 1 --seed 0 --multi-task
+[185/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 2 --seed 0 --multi-task
+[186/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 2 --seed 0 --multi-task
+[187/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 3 --seed 0 --multi-task
+[188/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 3 --seed 0 --multi-task
+[189/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 4 --seed 0 --multi-task
+[190/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 4 --seed 0 --multi-task
+[191/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 0 --seed 1 --multi-task
+[192/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 0 --seed 1 --multi-task
+[193/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 1 --seed 1 --multi-task
+[194/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 1 --seed 1 --multi-task
+[195/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 2 --seed 1 --multi-task
+[196/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 2 --seed 1 --multi-task
+[197/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 3 --seed 1 --multi-task
+[198/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 3 --seed 1 --multi-task
+[199/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 4 --seed 1 --multi-task
+[200/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 4 --seed 1 --multi-task
+[201/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 0 --seed 2 --multi-task
+[202/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 0 --seed 2 --multi-task
+[203/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 1 --seed 2 --multi-task
+[204/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 1 --seed 2 --multi-task
+[205/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 2 --seed 2 --multi-task
+[206/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 2 --seed 2 --multi-task
+[207/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 3 --seed 2 --multi-task
+[208/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 3 --seed 2 --multi-task
+[209/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 4 --seed 2 --multi-task
+[210/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 4 --seed 2 --multi-task
+[211/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 0 --seed 3 --multi-task
+[212/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 0 --seed 3 --multi-task
+[213/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 1 --seed 3 --multi-task
+[214/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 1 --seed 3 --multi-task
+[215/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 2 --seed 3 --multi-task
+[216/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 2 --seed 3 --multi-task
+[217/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 3 --seed 3 --multi-task
+[218/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 3 --seed 3 --multi-task
+[219/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 4 --seed 3 --multi-task
+[220/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 4 --seed 3 --multi-task
+[221/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 0 --seed 4 --multi-task
+[222/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 0 --seed 4 --multi-task
+[223/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 1 --seed 4 --multi-task
+[224/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 1 --seed 4 --multi-task
+[225/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 2 --seed 4 --multi-task
+[226/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 2 --seed 4 --multi-task
+[227/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 3 --seed 4 --multi-task
+[228/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 3 --seed 4 --multi-task
+[229/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition none --fold 4 --seed 4 --multi-task
+[230/230] /tmp/llm_lecture_verify_venv/bin/python -u /tmp/llm_lecture_submission/run.py train --model 4b --condition read --fold 4 --seed 4 --multi-task
+
+Exit code: 0

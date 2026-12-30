@@ -1,0 +1,61 @@
+{
+  "kosul": "oku",
+  "ayar": "k0",
+  "model": "google/gemma-3-12b-it",
+  "zero_shot": false,
+  "epoch": 5,
+  "lr": 0.0002,
+  "r": 16,
+  "batch": 8,
+  "max_len": 512,
+  "tohum": 0,
+  "etiket": "",
+  "sure_sn": 3510.801862478256,
+  "gecmis": [
+    {
+      "epoch": 1,
+      "kayip": 0.514267783301572,
+      "dogrulama_macro_f1": 0.3401098901098901,
+      "sure_sn": 629.4482607841492
+    },
+    {
+      "epoch": 2,
+      "kayip": 0.2205706842266667,
+      "dogrulama_macro_f1": 0.49388736150667567,
+      "sure_sn": 1255.418936252594
+    },
+    {
+      "epoch": 3,
+      "kayip": 0.13512544075952682,
+      "dogrulama_macro_f1": 0.7283378901799955,
+      "sure_sn": 1905.614804983139
+    },
+    {
+      "epoch": 4,
+      "kayip": 0.045156433686282034,
+      "dogrulama_macro_f1": 0.7271750805585392,
+      "sure_sn": 2564.387021780014
+    },
+    {
+      "epoch": 5,
+      "kayip": 0.007268271943623269,
+      "dogrulama_macro_f1": 0.7501143495372833,
+      "sure_sn": 3194.5464584827423
+    }
+  ],
+  "istem_token_medyan": 219.0,
+  "test": {
+    "macro_f1": 0.6730804209795807,
+    "weighted_f1": 0.7534623639665656,
+    "macro_f1_3sinif": 0.7435944074599536,
+    "dogruluk": 0.755,
+    "n": 200
+  },
+  "dogrulama": {
+    "macro_f1": 0.7501143495372833,
+    "weighted_f1": 0.7788798729427285,
+    "macro_f1_3sinif": 0.762057227954473,
+    "dogruluk": 0.779874213836478,
+    "n": 159
+  }
+}

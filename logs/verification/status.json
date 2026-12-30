@@ -1,0 +1,57 @@
+[
+  {
+    "check": "cpu-packages",
+    "exit_code": 0,
+    "log": "logs/verification/cpu-packages.log"
+  },
+  {
+    "check": "cpu-freeze",
+    "exit_code": 0,
+    "log": "logs/verification/cpu-freeze.log"
+  },
+  {
+    "check": "verify",
+    "exit_code": 0,
+    "log": "logs/verification/verify.log"
+  },
+  {
+    "check": "replay",
+    "exit_code": 0,
+    "log": "logs/verification/replay.log"
+  },
+  {
+    "check": "prepare",
+    "exit_code": 0,
+    "log": "logs/verification/prepare.log"
+  },
+  {
+    "check": "portable-tests",
+    "exit_code": 0,
+    "log": "logs/verification/portable-tests.log"
+  },
+  {
+    "check": "original-tests",
+    "exit_code": 0,
+    "log": "logs/verification/original-tests.log"
+  },
+  {
+    "check": "training-plan",
+    "exit_code": 0,
+    "log": "logs/verification/training-plan.log"
+  },
+  {
+    "check": "training-dry-run",
+    "exit_code": 0,
+    "log": "logs/verification/training-dry-run.log"
+  },
+  {
+    "check": "model-download-plan",
+    "exit_code": 0,
+    "log": "logs/verification/model-download-plan.log"
+  },
+  {
+    "check": "shell-syntax",
+    "exit_code": 0,
+    "log": "logs/verification/shell-syntax.log"
+  }
+]

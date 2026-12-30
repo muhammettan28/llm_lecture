@@ -1,0 +1,49 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<01:40,  8.79it/s]Loading weights:   5%|▍         | 43/883 [00:00<00:03, 231.92it/s]Loading weights:  12%|█▏        | 108/883 [00:00<00:01, 411.57it/s]Loading weights:  20%|█▉        | 173/883 [00:00<00:01, 499.13it/s]Loading weights:  27%|██▋       | 238/883 [00:00<00:01, 547.63it/s]Loading weights:  34%|███▍      | 303/883 [00:00<00:01, 577.58it/s]Loading weights:  42%|████▏     | 368/883 [00:00<00:00, 595.79it/s]Loading weights:  49%|████▉     | 433/883 [00:00<00:00, 609.74it/s]Loading weights:  83%|████████▎ | 731/883 [00:00<00:00, 1338.08it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 903.63it/s] 
+getir/rejim: rol {'egitim': 451, 'test': 436, 'dogrulama': 113}, istem token medyan 260 max 696
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 1: kayıp 0.5421  doğrulama macro-F1 0.5020  (218 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 2: kayıp 0.2159  doğrulama macro-F1 0.6094  (435 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 3: kayıp 0.1477  doğrulama macro-F1 0.5866  (650 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 4: kayıp 0.0532  doğrulama macro-F1 0.6114  (866 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 5: kayıp 0.0104  doğrulama macro-F1 0.6095  (1082 sn)
+  en iyi epoch: 4
+{
+ "test": {
+  "macro_f1": 0.5524944176782837,
+  "weighted_f1": 0.7271731624966957,
+  "macro_f1_3sinif": 0.7366592235710449,
+  "dogruluk": 0.7431192660550459,
+  "n": 436
+ },
+ "dogrulama": {
+  "macro_f1": 0.6113608374384236,
+  "weighted_f1": 0.8098347791970006,
+  "macro_f1_3sinif": 0.8151477832512315,
+  "dogruluk": 0.8141592920353983,
+  "n": 113
+ },
+ "test_R2": {
+  "macro_f1": 0.5725749559082892,
+  "weighted_f1": 0.7784385953162325,
+  "macro_f1_3sinif": 0.7634332745443856,
+  "dogruluk": 0.7784810126582279,
+  "n": 158
+ },
+ "test_R3": {
+  "macro_f1": 0.5403907308935461,
+  "weighted_f1": 0.6985385354525262,
+  "macro_f1_3sinif": 0.7205209745247281,
+  "dogruluk": 0.7230215827338129,
+  "n": 278
+ }
+}

@@ -1,0 +1,77 @@
+[çekirdek kuyruk bitti 17:45]
+[atla] gemma-3-4b-it yok k0
+[atla] gemma-3-4b-it oku k0
+[atla] gemma-3-4b-it getir k0
+[atla] gemma-3-4b-it uret k0
+[atla] gemma-3-4b-it yok k1
+[atla] gemma-3-4b-it oku k1
+[atla] gemma-3-4b-it getir k1
+[atla] gemma-3-4b-it uret k1
+[atla] gemma-3-4b-it yok k2
+[atla] gemma-3-4b-it oku k2
+[atla] gemma-3-4b-it getir k2
+[atla] gemma-3-4b-it uret k2
+[atla] gemma-3-4b-it yok k3
+[atla] gemma-3-4b-it oku k3
+[atla] gemma-3-4b-it getir k3
+[atla] gemma-3-4b-it uret k3
+[atla] gemma-3-4b-it yok k4
+[atla] gemma-3-4b-it oku k4
+[atla] gemma-3-4b-it getir k4
+[atla] gemma-3-4b-it uret k4
+[atla] gemma-3-4b-it yok rejim
+[atla] gemma-3-4b-it oku rejim
+[atla] gemma-3-4b-it getir rejim
+[atla] gemma-3-4b-it yok wcb_5768
+[atla] gemma-3-4b-it yok wcb_78516
+[atla] gemma-3-4b-it yok wcb_944601
+[atla] gemma-3-4b-it oku wcb_5768
+[atla] gemma-3-4b-it oku wcb_78516
+[atla] gemma-3-4b-it oku wcb_944601
+[atla] roberta-large yok k0
+[atla] roberta-large yok k1
+[atla] roberta-large yok k2
+[atla] roberta-large yok k3
+[atla] roberta-large yok k4
+[atla] roberta-large yok rejim
+[atla] roberta-large oku k0
+[atla] roberta-large oku k1
+[atla] roberta-large oku k2
+[atla] roberta-large oku k3
+[atla] roberta-large oku k4
+[atla] roberta-large oku rejim
+[atla] gemma-3-4b-it yok rejim_zs
+[atla] gemma-3-4b-it oku rejim_zs
+[atla] gemma-3-4b-it getir rejim_zs
+[atla] gemma-3-4b-it uret rejim_zs
+[atla] gemma-3-12b-it yok rejim_zs
+[atla] gemma-3-12b-it oku rejim_zs
+[atla] gemma-3-12b-it getir rejim_zs
+[atla] gemma-3-12b-it uret rejim_zs
+[atla] stres k0
+[atla] stres k1
+[atla] stres k2
+[atla] stres k3
+[atla] stres k4
+[analiz 17:45] sonuclar/SONUCLAR.md
+[başla 17:45] gemma-3-12b-it yok k1
+[bitti 18:24] "macro_f1": 0.7558029689608636
+[başla 18:24] gemma-3-12b-it oku k1
+[bitti 19:22] "macro_f1": 0.7154333080552746
+[analiz 19:22] sonuclar/SONUCLAR.md
+[başla 19:22] gemma-3-12b-it yok k2
+[bitti 20:01] "macro_f1": 0.5741161616161616
+[başla 20:01] gemma-3-12b-it oku k2
+[bitti 21:00] "macro_f1": 0.595440217093361
+[analiz 21:00] sonuclar/SONUCLAR.md
+[başla 21:00] gemma-3-12b-it yok k3
+[bitti 21:39] "macro_f1": 0.623303916161059
+[başla 21:39] gemma-3-12b-it oku k3
+[bitti 22:37] "macro_f1": 0.5893043843411491
+[analiz 22:37] sonuclar/SONUCLAR.md
+[başla 22:37] gemma-3-12b-it yok k4
+[bitti 23:16] "macro_f1": 0.6133793403820738
+[başla 23:16] gemma-3-12b-it oku k4
+[bitti 00:14] "macro_f1": 0.7294250737047347
+[analiz 00:14] sonuclar/SONUCLAR.md
+[sonra.sh bitti 00:14] kontrol noktası: katlar 1 2 3 4 tamam

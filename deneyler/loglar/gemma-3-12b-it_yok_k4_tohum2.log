@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/1065 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1065 [00:00<04:51,  3.65it/s]Loading weights:   0%|          | 5/1065 [00:00<01:06, 15.84it/s]Loading weights:   4%|▎         | 39/1065 [00:00<00:08, 118.71it/s]Loading weights:   6%|▋         | 68/1065 [00:00<00:05, 166.73it/s]Loading weights:   9%|▉         | 95/1065 [00:00<00:04, 195.95it/s]Loading weights:  11%|█         | 118/1065 [00:00<00:05, 178.08it/s]Loading weights:  13%|█▎        | 138/1065 [00:01<00:06, 148.46it/s]Loading weights:  15%|█▍        | 155/1065 [00:01<00:06, 139.71it/s]Loading weights:  16%|█▌        | 172/1065 [00:01<00:06, 142.51it/s]Loading weights:  18%|█▊        | 188/1065 [00:01<00:07, 120.76it/s]Loading weights:  20%|█▉        | 208/1065 [00:01<00:06, 138.44it/s]Loading weights:  22%|██▏       | 237/1065 [00:01<00:04, 172.16it/s]Loading weights:  25%|██▍       | 264/1065 [00:01<00:04, 195.04it/s]Loading weights:  27%|██▋       | 291/1065 [00:01<00:03, 212.92it/s]Loading weights:  31%|███       | 325/1065 [00:02<00:03, 245.86it/s]Loading weights:  33%|███▎      | 351/1065 [00:02<00:04, 166.66it/s]Loading weights:  36%|███▌      | 380/1065 [00:02<00:03, 188.32it/s]Loading weights:  38%|███▊      | 407/1065 [00:02<00:03, 205.96it/s]Loading weights:  41%|████      | 433/1065 [00:02<00:02, 218.77it/s]Loading weights:  43%|████▎     | 458/1065 [00:02<00:02, 213.12it/s]Loading weights:  46%|████▌     | 485/1065 [00:02<00:02, 219.68it/s]Loading weights:  48%|████▊     | 509/1065 [00:03<00:03, 172.72it/s]Loading weights:  50%|████▉     | 529/1065 [00:03<00:03, 154.85it/s]Loading weights:  51%|█████▏    | 547/1065 [00:03<00:04, 114.00it/s]Loading weights:  53%|█████▎    | 561/1065 [00:03<00:05, 97.57it/s] Loading weights:  54%|█████▍    | 573/1065 [00:03<00:05, 84.16it/s]Loading weights:  55%|█████▌    | 588/1065 [00:04<00:05, 88.19it/s]Loading weights:  56%|█████▌    | 598/1065 [00:04<00:05, 84.79it/s]Loading weights:  57%|█████▋    | 612/1065 [00:04<00:04, 95.05it/s]Loading weights:  58%|█████▊    | 623/1065 [00:04<00:08, 51.26it/s]Loading weights:  59%|█████▉    | 631/1065 [00:04<00:08, 53.90it/s]Loading weights:  63%|██████▎   | 669/1065 [00:05<00:03, 105.53it/s]Loading weights:  64%|██████▍   | 685/1065 [00:05<00:03, 104.83it/s]Loading weights:  67%|██████▋   | 717/1065 [00:05<00:02, 144.32it/s]Loading weights:  70%|██████▉   | 741/1065 [00:05<00:01, 162.61it/s]Loading weights:  75%|███████▌  | 803/1065 [00:05<00:00, 268.31it/s]Loading weights:  84%|████████▍ | 893/1065 [00:05<00:00, 424.95it/s]Loading weights:  93%|█████████▎| 991/1065 [00:05<00:00, 564.13it/s]Loading weights: 100%|██████████| 1065/1065 [00:05<00:00, 182.76it/s]
+yok/k4: rol {'egitim': 637, 'test': 200, 'dogrulama': 163}, istem token medyan 157 max 294
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+  epoch 1: kayıp 0.5832  doğrulama macro-F1 0.5656  (425 sn)
+  epoch 2: kayıp 0.2797  doğrulama macro-F1 0.6332  (850 sn)
+  epoch 3: kayıp 0.1600  doğrulama macro-F1 0.7198  (1278 sn)
+  epoch 4: kayıp 0.0501  doğrulama macro-F1 0.7069  (1703 sn)
+  epoch 5: kayıp 0.0222  doğrulama macro-F1 0.7029  (2127 sn)
+  en iyi epoch: 3
+{
+ "test": {
+  "macro_f1": 0.6967183619327162,
+  "weighted_f1": 0.7639620964100249,
+  "macro_f1_3sinif": 0.7622911492436216,
+  "dogruluk": 0.76,
+  "n": 200
+ },
+ "dogrulama": {
+  "macro_f1": 0.7197600050658561,
+  "weighted_f1": 0.8203587589584849,
+  "macro_f1_3sinif": 0.8263466734211415,
+  "dogruluk": 0.8220858895705522,
+  "n": 163
+ }
+}

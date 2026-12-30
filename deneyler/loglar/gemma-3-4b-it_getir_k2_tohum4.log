@@ -1,0 +1,35 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<01:51,  7.89it/s]Loading weights:   4%|▎         | 31/883 [00:00<00:05, 160.14it/s]Loading weights:   9%|▊         | 76/883 [00:00<00:02, 283.04it/s]Loading weights:  14%|█▎        | 120/883 [00:00<00:02, 342.03it/s]Loading weights:  19%|█▉        | 172/883 [00:00<00:01, 397.04it/s]Loading weights:  24%|██▍       | 213/883 [00:00<00:01, 380.75it/s]Loading weights:  29%|██▊       | 252/883 [00:00<00:01, 378.18it/s]Loading weights:  34%|███▍      | 302/883 [00:00<00:01, 413.46it/s]Loading weights:  39%|███▉      | 344/883 [00:01<00:02, 210.40it/s]Loading weights:  43%|████▎     | 376/883 [00:02<00:05, 93.76it/s] Loading weights:  45%|████▌     | 400/883 [00:03<00:08, 59.38it/s]Loading weights:  47%|████▋     | 417/883 [00:03<00:07, 62.67it/s]Loading weights:  49%|████▉     | 432/883 [00:03<00:06, 64.52it/s]Loading weights:  50%|█████     | 445/883 [00:03<00:07, 58.72it/s]Loading weights:  52%|█████▏    | 455/883 [00:04<00:07, 60.80it/s]Loading weights:  53%|█████▎    | 465/883 [00:04<00:06, 59.88it/s]Loading weights:  54%|█████▍    | 475/883 [00:04<00:06, 65.16it/s]Loading weights:  57%|█████▋    | 505/883 [00:04<00:03, 97.24it/s]Loading weights:  88%|████████▊ | 775/883 [00:04<00:00, 570.65it/s]Loading weights: 100%|██████████| 883/883 [00:04<00:00, 193.48it/s]
+getir/k2: rol {'egitim': 636, 'test': 204, 'dogrulama': 160}, istem token medyan 260 max 696
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 1: kayıp 0.4705  doğrulama macro-F1 0.5218  (338 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 2: kayıp 0.2251  doğrulama macro-F1 0.6065  (683 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 3: kayıp 0.1572  doğrulama macro-F1 0.6861  (1026 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 4: kayıp 0.0434  doğrulama macro-F1 0.6861  (1368 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 5: kayıp 0.0067  doğrulama macro-F1 0.7060  (1705 sn)
+  en iyi epoch: 5
+{
+ "test": {
+  "macro_f1": 0.5913183420791455,
+  "weighted_f1": 0.7850261471238165,
+  "macro_f1_3sinif": 0.7884244561055272,
+  "dogruluk": 0.7941176470588235,
+  "n": 204
+ },
+ "dogrulama": {
+  "macro_f1": 0.7059655287817939,
+  "weighted_f1": 0.8155346385542168,
+  "macro_f1_3sinif": 0.8079540383757252,
+  "dogruluk": 0.81875,
+  "n": 160
+ }
+}

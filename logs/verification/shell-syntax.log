@@ -1,0 +1,4 @@
+UTC: 2026-12-27T16:49:51.729498+00:00
+Command: bash -n scripts/setup_python.sh scripts/setup_ollama.sh
+
+Exit code: 0

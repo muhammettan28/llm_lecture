@@ -1,0 +1,49 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[authoryear,round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage{authblk}
+
+\title{Generate, Retrieve, or Read? Context Sources, Label Validity and Robustness in Central Bank Stance Classification: Evidence from the Central Bank of the Republic of T\"urkiye}
+\author[1]{Muhammet Tan\thanks{Corresponding author: \href{mailto:muhammet.tan@sivas.edu.tr}{muhammet.tan@sivas.edu.tr}. ORCID: 0009-0004-9430-372X}}
+\author[2]{Nihal \.{I}nce}
+\author[3]{Metin Zontul}
+\author[1]{Halit Bak{\i}r\thanks{ORCID: 0000-0003-3327-2822}}
+\affil[1]{Department of Computer Engineering, Sivas University of Science and Technology, Sivas 58010, Turkey}
+\affil[2]{[Affiliation to be added]}
+\affil[3]{[Affiliation to be added]}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Stance classification of central bank communication usually treats each sentence in isolation. We ask whether context helps and where it should come from, comparing four conditions on the 1,000 annotated sentences of the Central Bank of the Republic of T\"urkiye in the World Central Banks dataset: the sentence alone, its neighbouring sentences (Read), similar sentences retrieved from earlier meetings (Retrieve), and a continuation written by a language model (Generate). The main classifier is Gemma~3 4B fine-tuned with QLoRA, compared with Gemma~3 12B and RoBERTa-Large under meeting-grouped cross-validation and repeated training seeds. Averaged over five seeds, reading the neighbours raises macro-F1 from 0.660 to 0.693, but the gain is not significant across meetings and stems mainly from the rare irrelevant class; retrieved and generated context bring no gain. Stress tests show that fine-tuned models largely ignore their context, which makes them robust to misleading context. ChatGPT and Claude, used as annotators in a crossover design, do not label more accurately with context, agree with each other far more than the original annotators did, and are matched by the fine-tuned 4B model. Training seeds and random splits that ignore meeting boundaries shift scores as much as the choice of context. We argue that the value of context cannot be judged on labels assigned without it.
+\par\medskip\noindent\textbf{Keywords:} central bank communication; monetary policy stance; large language models; QLoRA; retrieval-augmented generation; annotation quality
+\end{abstract}
+
+\input{bolumler/giris}
+
+\input{bolumler/literatur}
+
+\input{bolumler/veri}
+
+\input{bolumler/yontem}
+
+\input{bolumler/bulgular}
+
+\input{bolumler/tartisma}
+
+\bibliographystyle{plainnat}
+\bibliography{kaynakca}
+
+\end{document}

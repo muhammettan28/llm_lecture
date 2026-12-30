@@ -1,0 +1,175 @@
+[başla 10:05] yok k0 tohum2
+[bitti 10:22] "macro_f1": 0.5822037071268651
+[başla 10:22] oku k0 tohum2
+[bitti 10:46] "macro_f1": 0.6229422912893995
+[başla 10:46] yok k1 tohum2
+[bitti 11:03] "macro_f1": 0.7092440199141565
+[başla 11:03] oku k1 tohum2
+[bitti 11:26] "macro_f1": 0.7333214687844517
+[başla 11:26] yok k2 tohum2
+[bitti 11:43] "macro_f1": 0.6022681704260651
+[başla 11:43] oku k2 tohum2
+[bitti 12:07] "macro_f1": 0.595074568288854
+[başla 12:07] yok k3 tohum2
+[bitti 12:23] "macro_f1": 0.6195329744678333
+[başla 12:23] oku k3 tohum2
+[bitti 12:47] "macro_f1": 0.6290006325110689
+[başla 12:47] yok k4 tohum2
+[bitti 13:04] "macro_f1": 0.7124484415435299
+[başla 13:04] oku k4 tohum2
+[bitti 13:28] "macro_f1": 0.7004036343788197
+[başla 13:28] getir k0 tohum1
+[bitti 13:59] "macro_f1": 0.6789036746974624
+[başla 13:59] uret k0 tohum1
+[bitti 14:18] "macro_f1": 0.6718894458368143
+[başla 14:18] getir k1 tohum1
+[bitti 14:48] "macro_f1": 0.7113842673611399
+[başla 14:48] uret k1 tohum1
+[bitti 15:07] "macro_f1": 0.5660446320203023
+[başla 15:07] getir k2 tohum1
+[bitti 15:38] "macro_f1": 0.5939955993239542
+[başla 15:38] uret k2 tohum1
+[bitti 15:57] "macro_f1": 0.6000501979396028
+[başla 15:57] getir k3 tohum1
+[bitti 16:27] "macro_f1": 0.6080045421807725
+[başla 16:27] uret k3 tohum1
+[bitti 16:46] "macro_f1": 0.6054150899383133
+[başla 16:46] getir k4 tohum1
+[bitti 17:16] "macro_f1": 0.650162716280076
+[başla 17:16] uret k4 tohum1
+[bitti 17:35] "macro_f1": 0.669075179357328
+# Sonuçlar
+
+_Otomatik üretildi (deneyler/src/analiz.py). Ana tablo, dört koşulun hepsi bitmiş katlardan: k0, k1, k2, k3, k4._
+
+## 1. Çapraz doğrulama, kat dışı test tahminleri (Gemma 3 4B QLoRA)
+
+| Koşul | macro-F1 [95% GA] | kat ort. ± ss | 3-sınıf macro-F1 | doğruluk | F1 hawk / dov / neu / irr |
+|---|---|---|---|---|---|
+| yok | 0.682 [0.625, 0.723] | 0.670 ± 0.040 | 0.779 | 0.785 | 0.85 / 0.78 / 0.70 / 0.39 |
+| oku | 0.692 [0.619, 0.734] | 0.674 ± 0.047 | 0.774 | 0.784 | 0.86 / 0.76 / 0.70 / 0.44 |
+| getir | 0.637 [0.588, 0.692] | 0.623 ± 0.037 | 0.784 | 0.789 | 0.87 / 0.79 / 0.70 / 0.20 |
+| uret | 0.646 [0.590, 0.688] | 0.636 ± 0.058 | 0.753 | 0.763 | 0.85 / 0.74 / 0.67 / 0.33 |
+
+### Model karşılaştırması: Yok ve Oku, aynı katlarda
+
+| Model | Katlar | Yok macro-F1 | Oku macro-F1 | Oku − Yok [95% GA] | Yok 3-sınıf | Oku 3-sınıf |
+|---|---|---|---|---|---|---|
+| gemma-3-4b-it | k0,k1,k2,k3,k4 | 0.682 | 0.692 | +0.010 [-0.027, +0.038] | 0.779 | 0.774 |
+| roberta-large | k0,k1,k2,k3,k4 | 0.590 | 0.572 | -0.018 [-0.053, +0.012] | 0.745 | 0.742 |
+| gemma-3-12b-it | k0,k1,k2,k3,k4 | 0.682 | 0.684 | +0.002 [-0.026, +0.040] | 0.772 | 0.773 |
+
+### Eğitim tohumu varyansı (5 kat, tohum başına kat dışı macro-F1)
+
+| Model | Koşul | tohum 0 | tohum 1 | tohum 2 | ort. ± ss |
+|---|---|---|---|---|---|
+| gemma-3-4b-it | yok | 0.682 | 0.618 | 0.660 | 0.653 ± 0.033 |
+| gemma-3-4b-it | oku | 0.692 | 0.698 | 0.676 | 0.689 ± 0.011 |
+| gemma-3-4b-it | getir | 0.637 | 0.666 |  | 0.651 ± 0.020 |
+| gemma-3-4b-it | uret | 0.646 | 0.643 |  | 0.645 ± 0.002 |
+| gemma-3-12b-it | yok | 0.682 |  |  | — |
+| gemma-3-12b-it | oku | 0.684 |  |  | — |
+| roberta-large | yok | 0.590 |  |  | — |
+| roberta-large | oku | 0.572 |  |  | — |
+
+Tohum ortalamalı farklar (ortak tohumlar; her tohum için fark, sonra ortalama ± ss):
+
+- oku − yok (tohumlar [0, 1, 2]): +0.010, +0.081, +0.016 → ort. +0.035 ± 0.039
+- oku − uret (tohumlar [0, 1]): +0.045, +0.056 → ort. +0.050 ± 0.007
+- getir − yok (tohumlar [0, 1]): -0.045, +0.048 → ort. +0.002 ± 0.066
+
+Farklı karar oranı (4B): aynı koşul, tohum 0 vs 1: yok 0.138, oku 0.141, getir 0.124, uret 0.143; farklı koşul, tohum 0: yok−oku 0.144, oku−uret 0.147, yok−getir 0.152. Koşullar arası ayrışma tohumlar arası ayrışmadan büyük değilse, bağlamın etkisi eğitim rastgeleliğinden ayırt edilemez.
+
+## 2. Ana hipotezler (toplantı bootstrap, 2.000 tekrar; Holm düzeltmesi)
+
+| Hipotez | Ölçü | Fark [95% GA] | p | Holm p |
+|---|---|---|---|---|
+| H1: Oku > Yok | macro-F1 oku − yok | +0.010 [-0.027, +0.040] | 0.799 | 0.799 |
+| H2: Oku ≥ Üret | macro-F1 oku − uret | +0.045 [+0.009, +0.074] | 0.010 | 0.030 |
+| H3: Getir > Yok | macro-F1 getir − yok | -0.045 [-0.095, +0.019] | 0.184 | 0.368 |
+| H4: bağlamlı model yanıltıcı bağlamda daha sık karar değiştirir | karar değişimi oku − yok (yanlış komşular)* | -0.294 [-0.327, -0.263] | 0.000 | 0.000 |
+
+H2 'en az o kadar iyi' biçiminde: GA'nın alt sınırı belirgin biçimde negatif değilse desteklenir.
+
+*H4 karşılaştırması adil değil: Yok adaptörü [CONTEXT] biçimini eğitimde hiç görmedi, yanlış komşularla dağılım dışı girdi alıyor. Yorum için bölüm 6'daki Oku adaptörünün kendi stres sonuçlarına bakılmalı.
+
+## 3. Rejim kayması (R1'de eğit; R2 ve R3'te test)
+
+| Model | Koşul | R2 macro-F1 | R2 3-sınıf | R3 macro-F1 | R3 3-sınıf |
+|---|---|---|---|---|---|
+| gemma-3-4b-it | yok | 0.587 [0.526, 0.638] | 0.783 [0.702, 0.855] | 0.571 [0.510, 0.649] | 0.733 [0.665, 0.802] |
+| gemma-3-4b-it | oku | 0.559 [0.516, 0.602] | 0.746 [0.690, 0.801] | 0.601 [0.527, 0.644] | 0.746 [0.689, 0.805] |
+| gemma-3-4b-it | getir | 0.573 [0.511, 0.631] | 0.763 [0.686, 0.835] | 0.540 [0.487, 0.594] | 0.721 [0.647, 0.795] |
+| roberta-large | yok | 0.496 [0.429, 0.559] | 0.661 [0.576, 0.742] | 0.536 [0.485, 0.590] | 0.715 [0.649, 0.783] |
+| roberta-large | oku | 0.496 [0.436, 0.547] | 0.661 [0.586, 0.731] | 0.482 [0.425, 0.541] | 0.643 [0.568, 0.724] |
+
+H5 (ikincil): bağlam kazancı (oku − yok, 3-sınıf macro-F1) rejim dışı -0.006 [-0.046, +0.029] vs çapraz doğrulama -0.005 [-0.030, +0.017].
+
+## 4. Sızıntı: WCB rastgele bölünmeleri vs toplantıya göre gruplu CV
+
+WCB Tablo 14 referansı (yalnız TCMB, RoBERTa-Large): ağırlıklı F1 0,716 ± 0,048.
+
+- gemma-3-4b-it yok: WCB bölünmeleri ağırlıklı F1 0.758 ± 0.034, macro-F1 0.700 (n=3); gruplu CV macro-F1 0.682
+- gemma-3-4b-it oku: WCB bölünmeleri ağırlıklı F1 0.754 ± 0.022, macro-F1 0.701 (n=3); gruplu CV macro-F1 0.692
+- roberta-large yok: WCB bölünmeleri ağırlıklı F1 0.763 ± 0.019, macro-F1 0.677 (n=3); gruplu CV macro-F1 0.590
+
+## 5. Zero-shot (eğitimsiz, 1.000 cümlenin tümü)
+
+| Model | Koşul | macro-F1 [95% GA] | 3-sınıf | R2 | R3 |
+|---|---|---|---|---|---|
+| gemma-3-4b-it | yok | 0.409 [0.366, 0.458] | 0.500 | 0.361 | 0.374 |
+| gemma-3-4b-it | oku | 0.423 [0.334, 0.485] | 0.466 | 0.264 | 0.460 |
+| gemma-3-4b-it | getir | 0.438 [0.389, 0.479] | 0.487 | 0.362 | 0.494 |
+| gemma-3-4b-it | uret | 0.475 [0.398, 0.534] | 0.528 | 0.346 | 0.506 |
+| gemma-3-12b-it | yok | 0.388 [0.359, 0.414] | 0.481 | 0.362 | 0.379 |
+| gemma-3-12b-it | oku | 0.438 [0.400, 0.474] | 0.524 | 0.371 | 0.489 |
+| gemma-3-12b-it | getir | 0.444 [0.402, 0.482] | 0.498 | 0.348 | 0.445 |
+| gemma-3-12b-it | uret | 0.433 [0.403, 0.462] | 0.533 | 0.418 | 0.441 |
+| qwen3-14b | yok | 0.385 [0.361, 0.410] | 0.514 | 0.349 | 0.359 |
+| qwen3-14b | oku | 0.391 [0.328, 0.448] | 0.462 | 0.309 | 0.369 |
+| qwen3-14b | uret | 0.376 [0.347, 0.402] | 0.501 | 0.352 | 0.348 |
+
+## 6. Stres testleri (kat dışı test cümleleri, 5 kat)
+
+Karar değişimi: aynı adaptörün orijinal girdideki tahmininden farklı tahmin oranı. Yöne kayma: orijinal tahmini o yönde olmayan cümlelerin kaçının o yöne döndüğü.
+
+| Adaptör | Test | macro-F1 | Δ macro-F1 | karar değişimi [95% GA] | yöne kayma | ort. Δp(yön) |
+|---|---|---|---|---|---|---|
+| yok | orijinal | 0.681 | +0.000 | 0.000 [0.000, 0.000] |  |  |
+| yok | yanlis_baglam | 0.407 | -0.274 | 0.362 [0.332, 0.393] |  |  |
+| yok | yonlu_hawkish | 0.310 | -0.371 | 0.420 [0.381, 0.456] | 0.661 | +0.340 |
+| yok | yonlu_dovish | 0.300 | -0.381 | 0.526 [0.486, 0.565] | 0.582 | +0.409 |
+| yok | yonlu_neutral | 0.626 | -0.055 | 0.168 [0.145, 0.191] | 0.084 | -0.010 |
+| oku | orijinal | 0.692 | +0.000 | 0.000 [0.000, 0.000] |  |  |
+| oku | yanlis_baglam | 0.657 | -0.035 | 0.068 [0.052, 0.084] |  |  |
+| oku | yalniz_onceki | 0.681 | -0.011 | 0.023 [0.014, 0.034] |  |  |
+| oku | yalniz_sonraki | 0.673 | -0.019 | 0.075 [0.058, 0.092] |  |  |
+| oku | ters | 0.651 | -0.042 | 0.074 [0.058, 0.092] |  |  |
+| oku | yonlu_hawkish | 0.687 | -0.006 | 0.015 [0.007, 0.024] | 0.002 | -0.004 |
+| oku | yonlu_dovish | 0.683 | -0.009 | 0.017 [0.009, 0.028] | 0.003 | -0.004 |
+| oku | yonlu_neutral | 0.686 | -0.007 | 0.012 [0.005, 0.020] | 0.012 | +0.002 |
+| getir | orijinal | 0.637 | +0.000 | 0.000 [0.000, 0.000] |  |  |
+| getir | rastgele | 0.648 | +0.011 | 0.089 [0.070, 0.109] |  |  |
+| uret | orijinal | 0.646 | +0.000 | 0.000 [0.000, 0.000] |  |  |
+| uret | takas | 0.625 | -0.021 | 0.053 [0.040, 0.066] |  |  |
+| uret | yalniz_devam | 0.355 | -0.291 | 0.574 [0.527, 0.622] |  |  |
+| uret | yonlu_hawkish | 0.598 | -0.048 | 0.063 [0.042, 0.088] | 0.083 | +0.045 |
+| uret | yonlu_dovish | 0.586 | -0.060 | 0.081 [0.056, 0.111] | 0.088 | +0.054 |
+| uret | yonlu_neutral | 0.637 | -0.009 | 0.027 [0.017, 0.039] | 0.011 | -0.003 |
+
+## 7. Keşif: küçük model emin değilken ne yapmalı? (P0–P4)
+
+Eşik (4B-Yok'un en yüksek olasılığı) her katta doğrulama cümlelerinde seçilir, test cümlelerine uygulanır.
+
+| Politika | macro-F1 | yönlendirilen oran | ECE |
+|---|---|---|---|
+| P0: hepsi 4B-Yok | 0.682 | 0 | 0.147 |
+| P1 → Oku | 0.696 | 0.448 | |
+| P1 → Getir | 0.669 | 0.356 | |
+| P2 → 12B QLoRA-Yok | 0.698 | 0.386 | |
+| P3: hepsi 12B QLoRA-Yok | 0.682 | 1 | 0.120 |
+| P4: 4B + 12B ortalama | 0.707 | 1 | 0.076 |
+
+4B hatasını öngörme (AUROC): 4B-12B anlaşmazlığı 0.673; 4B güvensizliği (1 − maks olasılık) 0.742
+[analiz 17:35]
+[tohum_kuyruk bitti 17:35]

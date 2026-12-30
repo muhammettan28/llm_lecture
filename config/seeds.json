@@ -1,0 +1,36 @@
+{
+  "meeting_split_seed": 42,
+  "validation_split_seed_rule": "42 + fold_index",
+  "gemma4b_training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "gemma12b_training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "roberta_training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "bootstrap_seed": 0,
+  "bootstrap_repetitions": 2000,
+  "retrieval_random_control_seed": 42,
+  "retrieval_display_example_seed": 3,
+  "stress_wrong_context_seed_rule": "1000 + fold_index + training_seed",
+  "memorization_random_control_seed": 0,
+  "human_llm_sampling_seed": 2026,
+  "annotation_sheet_shuffle_seeds": [1, 2, 3, 4, 5],
+  "qwen_continuation_sampling": "Greedy decoding, do_sample=False; no random sampling seed.",
+  "ollama_generation_seed": 0,
+  "ollama_temperature": 0,
+  "ollama_top_k": 1,
+  "note": "Archive summaries are authoritative for completed runs. Model-size tables in the chapter use specific subsets of seeds; see docs/EXPERIMENTS.md."
+}

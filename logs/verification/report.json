@@ -1,0 +1,33 @@
+{
+  "updated_on": "2026-12-30",
+  "pages": 7,
+  "cover_links": [
+    "https://github.com/muhammettan28/llm_lecture"
+  ],
+  "native_footnotes": 8,
+  "ollama_instruction_content_page": 3,
+  "ollama_instruction_pdf_page": 4,
+  "ollama_commands": [
+    "git clone https://github.com/muhammettan28/llm_lecture.git",
+    "cd llm_lecture",
+    "bash scripts/setup_python.sh --replay-only",
+    "source .venv/bin/activate",
+    "curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.35.0 sh",
+    "ollama pull gemma3:4b",
+    "python scripts/check_ollama.py",
+    "ollama create cbrt-gemma3-baseline -f Modelfile",
+    "ollama run cbrt-gemma3-baseline \"[TARGET] Inflation expectations increased.\"",
+    "python run.py ollama-evaluate --limit 5",
+    "python run.py ollama-evaluate",
+    "python run.py replay --quiet"
+  ],
+  "commands_extract_exactly_from_pdf": true,
+  "shell_syntax_check": "passed",
+  "result_and_context_tables_unchanged": true,
+  "primary_source_links": [
+    "https://docs.ollama.com/modelfile",
+    "https://docs.ollama.com/linux"
+  ],
+  "model_installation_or_inference_run_during_report_edit": false,
+  "all_seven_rendered_pages_visually_reviewed": true
+}

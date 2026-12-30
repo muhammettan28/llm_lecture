@@ -1,0 +1,35 @@
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<09:31,  1.54it/s]Loading weights:   1%|          | 5/883 [00:00<01:45,  8.33it/s]Loading weights:   2%|▏         | 18/883 [00:00<00:27, 31.41it/s]Loading weights:   3%|▎         | 30/883 [00:01<00:21, 39.93it/s]Loading weights:   4%|▍         | 36/883 [00:01<00:21, 40.04it/s]Loading weights:   6%|▌         | 52/883 [00:01<00:12, 63.97it/s]Loading weights:   8%|▊         | 68/883 [00:01<00:10, 81.31it/s]Loading weights:   9%|▉         | 82/883 [00:01<00:08, 90.92it/s]Loading weights:  11%|█         | 95/883 [00:01<00:07, 100.06it/s]Loading weights:  12%|█▏        | 109/883 [00:01<00:07, 105.24it/s]Loading weights:  14%|█▍        | 128/883 [00:01<00:05, 126.61it/s]Loading weights:  16%|█▌        | 143/883 [00:02<00:05, 132.85it/s]Loading weights:  18%|█▊        | 159/883 [00:02<00:05, 132.66it/s]Loading weights:  20%|█▉        | 173/883 [00:02<00:05, 128.25it/s]Loading weights:  21%|██        | 187/883 [00:02<00:05, 122.78it/s]Loading weights:  23%|██▎       | 200/883 [00:02<00:08, 83.43it/s] Loading weights:  24%|██▍       | 211/883 [00:02<00:08, 77.24it/s]Loading weights:  25%|██▌       | 221/883 [00:03<00:12, 52.26it/s]Loading weights:  26%|██▌       | 229/883 [00:03<00:14, 43.77it/s]Loading weights:  27%|██▋       | 237/883 [00:03<00:15, 42.83it/s]Loading weights:  28%|██▊       | 250/883 [00:03<00:11, 54.22it/s]Loading weights:  30%|██▉       | 263/883 [00:03<00:09, 67.06it/s]Loading weights:  31%|███▏      | 276/883 [00:04<00:07, 79.56it/s]Loading weights:  33%|███▎      | 289/883 [00:04<00:06, 90.68it/s]Loading weights:  34%|███▍      | 302/883 [00:04<00:05, 99.67it/s]Loading weights:  36%|███▌      | 316/883 [00:04<00:05, 103.41it/s]Loading weights:  37%|███▋      | 329/883 [00:04<00:05, 109.49it/s]Loading weights:  39%|███▊      | 342/883 [00:04<00:04, 114.92it/s]Loading weights:  40%|████      | 355/883 [00:04<00:04, 110.02it/s]Loading weights:  42%|████▏     | 367/883 [00:04<00:05, 93.76it/s] Loading weights:  43%|████▎     | 378/883 [00:05<00:07, 68.28it/s]Loading weights:  44%|████▍     | 387/883 [00:05<00:08, 57.07it/s]Loading weights:  45%|████▍     | 394/883 [00:05<00:09, 50.85it/s]Loading weights:  46%|████▌     | 403/883 [00:05<00:08, 57.33it/s]Loading weights:  47%|████▋     | 419/883 [00:05<00:06, 74.40it/s]Loading weights:  49%|████▉     | 433/883 [00:05<00:05, 84.90it/s]Loading weights:  55%|█████▌    | 487/883 [00:06<00:02, 187.15it/s]Loading weights:  64%|██████▍   | 569/883 [00:06<00:00, 341.48it/s]Loading weights:  75%|███████▌  | 663/883 [00:06<00:00, 494.21it/s]Loading weights:  85%|████████▌ | 751/883 [00:06<00:00, 597.40it/s]Loading weights:  93%|█████████▎| 823/883 [00:06<00:00, 629.24it/s]Loading weights: 100%|██████████| 883/883 [00:06<00:00, 133.17it/s]
+yok/k0: rol {'egitim': 641, 'test': 200, 'dogrulama': 159}, istem token medyan 184 max 321
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 1: kayıp 0.2832  doğrulama macro-F1 0.2917  (214 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 2: kayıp 0.1356  doğrulama macro-F1 0.6734  (425 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 3: kayıp 0.0652  doğrulama macro-F1 0.6517  (636 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 4: kayıp 0.0253  doğrulama macro-F1 0.6844  (847 sn)
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+  epoch 5: kayıp 0.0093  doğrulama macro-F1 0.7177  (1058 sn)
+  en iyi epoch: 5
+{
+ "test": {
+  "macro_f1": 0.6252853006302164,
+  "weighted_f1": 0.7307879407256004,
+  "macro_f1_3sinif": 0.7226026230625107,
+  "dogruluk": 0.735,
+  "n": 200
+ },
+ "dogrulama": {
+  "macro_f1": 0.7176971140568903,
+  "weighted_f1": 0.7648359326014044,
+  "macro_f1_3sinif": 0.7485961520758537,
+  "dogruluk": 0.7672955974842768,
+  "n": 159
+ }
+}

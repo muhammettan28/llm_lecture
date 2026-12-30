@@ -1,0 +1,110 @@
+Loading weights:   0%|          | 0/443 [00:00<?, ?it/s]Loading weights:   0%|          | 1/443 [00:00<05:23,  1.37it/s]Loading weights:   0%|          | 2/443 [00:01<05:19,  1.38it/s]Loading weights:   1%|          | 4/443 [00:01<02:15,  3.23it/s]Loading weights:   1%|▏         | 6/443 [00:01<01:29,  4.90it/s]Loading weights:   3%|▎         | 15/443 [00:01<00:26, 15.91it/s]Loading weights:   4%|▍         | 18/443 [00:02<00:26, 16.30it/s]Loading weights:   6%|▌         | 26/443 [00:02<00:16, 24.98it/s]Loading weights:   7%|▋         | 30/443 [00:02<00:16, 24.50it/s]Loading weights:   8%|▊         | 37/443 [00:02<00:13, 30.42it/s]Loading weights:   9%|▉         | 41/443 [00:02<00:14, 28.08it/s]Loading weights:  11%|█         | 48/443 [00:02<00:11, 33.05it/s]Loading weights:  12%|█▏        | 52/443 [00:03<00:13, 29.79it/s]Loading weights:  13%|█▎        | 59/443 [00:03<00:11, 34.72it/s]Loading weights:  14%|█▍        | 63/443 [00:03<00:12, 31.00it/s]Loading weights:  16%|█▌        | 70/443 [00:03<00:10, 35.31it/s]Loading weights:  17%|█▋        | 74/443 [00:03<00:13, 27.84it/s]Loading weights:  18%|█▊        | 81/443 [00:03<00:11, 32.75it/s]Loading weights:  19%|█▉        | 85/443 [00:04<00:12, 29.62it/s]Loading weights:  21%|██        | 92/443 [00:04<00:10, 33.96it/s]Loading weights:  22%|██▏       | 96/443 [00:04<00:11, 30.00it/s]Loading weights:  23%|██▎       | 103/443 [00:04<00:09, 34.66it/s]Loading weights:  24%|██▍       | 107/443 [00:04<00:10, 31.32it/s]Loading weights:  26%|██▌       | 114/443 [00:04<00:09, 35.46it/s]Loading weights:  27%|██▋       | 118/443 [00:05<00:10, 31.41it/s]Loading weights:  28%|██▊       | 125/443 [00:05<00:09, 35.15it/s]Loading weights:  29%|██▉       | 129/443 [00:05<00:10, 31.34it/s]Loading weights:  31%|███       | 136/443 [00:05<00:08, 35.64it/s]Loading weights:  32%|███▏      | 140/443 [00:05<00:09, 31.83it/s]Loading weights:  33%|███▎      | 147/443 [00:05<00:08, 35.52it/s]Loading weights:  34%|███▍      | 151/443 [00:06<00:09, 31.43it/s]Loading weights:  36%|███▌      | 158/443 [00:06<00:07, 35.78it/s]Loading weights:  37%|███▋      | 162/443 [00:06<00:09, 31.00it/s]Loading weights:  37%|███▋      | 166/443 [00:06<00:08, 31.08it/s]Loading weights:  38%|███▊      | 170/443 [00:06<00:09, 27.42it/s]Loading weights:  40%|███▉      | 175/443 [00:06<00:08, 30.69it/s]Loading weights:  41%|████      | 180/443 [00:06<00:07, 33.92it/s]Loading weights:  42%|████▏     | 184/443 [00:07<00:08, 29.61it/s]Loading weights:  43%|████▎     | 191/443 [00:07<00:08, 31.25it/s]Loading weights:  44%|████▍     | 195/443 [00:07<00:08, 28.06it/s]Loading weights:  46%|████▌     | 202/443 [00:07<00:07, 31.73it/s]Loading weights:  47%|████▋     | 206/443 [00:07<00:08, 28.44it/s]Loading weights:  48%|████▊     | 213/443 [00:08<00:06, 33.00it/s]Loading weights:  49%|████▉     | 217/443 [00:08<00:07, 29.84it/s]Loading weights:  51%|█████     | 224/443 [00:08<00:06, 34.56it/s]Loading weights:  51%|█████▏    | 228/443 [00:08<00:07, 30.23it/s]Loading weights:  53%|█████▎    | 235/443 [00:08<00:06, 34.34it/s]Loading weights:  54%|█████▍    | 239/443 [00:08<00:06, 29.91it/s]Loading weights:  56%|█████▌    | 246/443 [00:09<00:05, 33.02it/s]Loading weights:  56%|█████▋    | 250/443 [00:09<00:07, 27.55it/s]Loading weights:  58%|█████▊    | 257/443 [00:09<00:06, 30.16it/s]Loading weights:  59%|█████▉    | 261/443 [00:09<00:06, 26.02it/s]Loading weights:  60%|██████    | 268/443 [00:09<00:06, 28.87it/s]Loading weights:  61%|██████    | 271/443 [00:10<00:06, 25.20it/s]Loading weights:  63%|██████▎   | 279/443 [00:10<00:05, 32.20it/s]Loading weights:  64%|██████▍   | 283/443 [00:10<00:05, 29.36it/s]Loading weights:  65%|██████▌   | 290/443 [00:10<00:04, 33.89it/s]Loading weights:  66%|██████▋   | 294/443 [00:10<00:04, 30.49it/s]Loading weights:  68%|██████▊   | 301/443 [00:10<00:04, 35.13it/s]Loading weights:  69%|██████▉   | 305/443 [00:11<00:04, 31.52it/s]Loading weights:  70%|███████   | 312/443 [00:11<00:03, 36.17it/s]Loading weights:  71%|███████▏  | 316/443 [00:11<00:03, 32.09it/s]Loading weights:  73%|███████▎  | 323/443 [00:11<00:03, 36.76it/s]Loading weights:  74%|███████▍  | 327/443 [00:11<00:03, 32.80it/s]Loading weights:  75%|███████▌  | 334/443 [00:11<00:02, 37.34it/s]Loading weights:  76%|███████▋  | 338/443 [00:11<00:03, 33.19it/s]Loading weights:  78%|███████▊  | 345/443 [00:12<00:02, 36.73it/s]Loading weights:  79%|███████▉  | 349/443 [00:12<00:02, 32.08it/s]Loading weights:  80%|████████  | 356/443 [00:12<00:02, 36.15it/s]Loading weights:  81%|████████▏ | 360/443 [00:12<00:02, 31.87it/s]Loading weights:  83%|████████▎ | 367/443 [00:12<00:02, 36.00it/s]Loading weights:  84%|████████▎ | 371/443 [00:12<00:02, 31.55it/s]Loading weights:  85%|████████▌ | 378/443 [00:13<00:01, 35.66it/s]Loading weights:  86%|████████▌ | 382/443 [00:13<00:01, 32.01it/s]Loading weights:  88%|████████▊ | 389/443 [00:13<00:01, 36.31it/s]Loading weights:  89%|████████▊ | 393/443 [00:13<00:01, 32.31it/s]Loading weights:  90%|█████████ | 400/443 [00:13<00:01, 36.38it/s]Loading weights:  91%|█████████ | 404/443 [00:13<00:01, 31.90it/s]Loading weights:  93%|█████████▎| 411/443 [00:14<00:00, 35.58it/s]Loading weights:  94%|█████████▎| 415/443 [00:14<00:00, 31.49it/s]Loading weights:  95%|█████████▌| 422/443 [00:14<00:00, 35.32it/s]Loading weights:  96%|█████████▌| 426/443 [00:14<00:00, 31.30it/s]Loading weights:  98%|█████████▊| 433/443 [00:14<00:00, 35.53it/s]Loading weights:  99%|█████████▊| 437/443 [00:14<00:00, 32.80it/s]Loading weights: 100%|██████████| 443/443 [00:14<00:00, 29.57it/s]
+oku/k0: rol {'egitim': 641, 'test': 200, 'dogrulama': 159}, istem token medyan 219 max 381
+[W1208 09:23:17.780225886 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 104595456, total: 16616521728).
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1548: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+[W1208 09:23:20.167960779 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 90505216, total: 16616521728).
+[W1208 09:23:20.611592367 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 94699520, total: 16616521728).
+[W1208 09:23:20.664999850 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 94699520, total: 16616521728).
+[W1208 09:23:20.721228751 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 96796672, total: 16616521728).
+Traceback (most recent call last):
+  File "/home/tan/Documents/GitHub/verisetleri/deneyler/src/egit_qlora.py", line 193, in <module>
+    main()
+  File "/home/tan/Documents/GitHub/verisetleri/deneyler/src/egit_qlora.py", line 145, in main
+    loss = kayip(model, ids, mask, pos, lab)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/Documents/GitHub/verisetleri/deneyler/src/egit_qlora.py", line 71, in kayip
+    lg = model(input_ids=ids.cuda(), attention_mask=mask.cuda(), position_ids=pos.cuda(),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/peft/peft_model.py", line 2120, in forward
+    return self.base_model(
+           ^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/peft/tuners/tuners_utils.py", line 359, in forward
+    return self.model(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/transformers/utils/generic.py", line 939, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 477, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/transformers/utils/generic.py", line 1068, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 287, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 413, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/transformers/modeling_layers.py", line 109, in __call__
+    return self._gradient_checkpointing_func(partial(super().__call__, **kwargs), *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_compile.py", line 54, in inner
+    return disable_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1548, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/utils/checkpoint.py", line 606, in checkpoint
+    return _checkpoint_impl(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/utils/checkpoint.py", line 662, in _checkpoint_impl
+    return CheckpointFunction.apply(function, preserve, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/utils/checkpoint.py", line 278, in forward
+    outputs = run_function(*args)
+              ^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 321, in forward
+    hidden_states = self.mlp(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 82, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+                                                                ^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tan/anaconda3/envs/tcmb/lib/python3.12/site-packages/peft/tuners/lora/bnb.py", line 549, in forward
+    output = lora_B(lora_A(dropout(x))) * scaling
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 142.00 MiB. GPU 0 has a total capacity of 15.48 GiB of which 172.31 MiB is free. Process 388383 has 203.23 MiB memory in use. Including non-PyTorch memory, this process has 14.46 GiB memory in use. Of the allocated memory 14.14 GiB is allocated by PyTorch, and 159.38 MiB is reserved by PyTorch but unallocated.

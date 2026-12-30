@@ -1,0 +1,64 @@
+[sonraki2.sh başladı 17:33]
+[başla 17:33] gemma-3-4b-it yok k0 cokgorev_tohum3
+[bitti 17:53] "macro_f1": 0.6711047979797979
+[başla 17:53] gemma-3-4b-it oku k0 cokgorev_tohum3
+[bitti 18:20] "macro_f1": 0.6190723690723691
+[başla 18:20] gemma-3-4b-it yok k1 cokgorev_tohum3
+[bitti 18:40] "macro_f1": 0.7234211903384835
+[başla 18:40] gemma-3-4b-it oku k1 cokgorev_tohum3
+[bitti 19:07] "macro_f1": 0.702733205026783
+[başla 19:07] gemma-3-4b-it yok k2 cokgorev_tohum3
+[bitti 19:27] "macro_f1": 0.5648494957919479
+[başla 19:27] gemma-3-4b-it oku k2 cokgorev_tohum3
+[bitti 19:55] "macro_f1": 0.5896175559835354
+[başla 19:55] gemma-3-4b-it yok k3 cokgorev_tohum3
+[bitti 20:15] "macro_f1": 0.6505403887180048
+[başla 20:15] gemma-3-4b-it oku k3 cokgorev_tohum3
+[bitti 20:42] "macro_f1": 0.6183440322054183
+[başla 20:42] gemma-3-4b-it yok k4 cokgorev_tohum3
+[bitti 21:02] "macro_f1": 0.7175336289204299
+[başla 21:02] gemma-3-4b-it oku k4 cokgorev_tohum3
+[bitti 21:30] "macro_f1": 0.7196585530764029
+[başla 21:30] gemma-3-4b-it yok k0 cokgorev_tohum4
+[bitti 21:50] "macro_f1": 0.6079428290490237
+[başla 21:50] gemma-3-4b-it oku k0 cokgorev_tohum4
+[bitti 22:17] "macro_f1": 0.6720369833154037
+[başla 22:17] gemma-3-4b-it yok k1 cokgorev_tohum4
+[bitti 22:37] "macro_f1": 0.701030417813097
+[başla 22:37] gemma-3-4b-it oku k1 cokgorev_tohum4
+[bitti 23:04] "macro_f1": 0.7484845153014477
+[başla 23:04] gemma-3-4b-it yok k2 cokgorev_tohum4
+[bitti 23:24] "macro_f1": 0.6067779103422373
+[başla 23:24] gemma-3-4b-it oku k2 cokgorev_tohum4
+[bitti 23:52] "macro_f1": 0.6107546241728461
+[başla 23:52] gemma-3-4b-it yok k3 cokgorev_tohum4
+[bitti 00:11] "macro_f1": 0.6706182795698925
+[başla 00:11] gemma-3-4b-it oku k3 cokgorev_tohum4
+[bitti 00:39] "macro_f1": 0.5672679042185282
+[başla 00:39] gemma-3-4b-it yok k4 cokgorev_tohum4
+[bitti 00:59] "macro_f1": 0.6949029126213593
+[başla 00:59] gemma-3-4b-it oku k4 cokgorev_tohum4
+[bitti 01:26] "macro_f1": 0.7144736688522964
+[analiz 01:26]
+[başla 01:26] gemma-3-12b-it yok k0 tohum3
+[bitti 02:05] "macro_f1": 0.6637656303216075
+[başla 02:05] gemma-3-12b-it oku k0 tohum3
+[bitti 03:04] "macro_f1": 0.6451764754676289
+[başla 03:04] gemma-3-12b-it yok k1 tohum3
+[bitti 03:43] "macro_f1": 0.8016703871004143
+[başla 03:43] gemma-3-12b-it oku k1 tohum3
+[bitti 04:41] "macro_f1": 0.7649073797284915
+[başla 04:41] gemma-3-12b-it yok k2 tohum3
+[bitti 05:20] "macro_f1": 0.5976050093697153
+[başla 05:20] gemma-3-12b-it oku k2 tohum3
+[bitti 06:18] "macro_f1": 0.6083538189502739
+[başla 06:18] gemma-3-12b-it yok k3 tohum3
+[bitti 06:58] "macro_f1": 0.678015873015873
+[başla 06:58] gemma-3-12b-it oku k3 tohum3
+[bitti 07:56] "macro_f1": 0.6138751917812144
+[başla 07:56] gemma-3-12b-it yok k4 tohum3
+[bitti 08:35] "macro_f1": 0.6965144230769231
+[başla 08:35] gemma-3-12b-it oku k4 tohum3
+[bitti 09:33] "macro_f1": 0.7110840548340549
+[analiz 09:33]
+[sonraki2.sh bitti 09:33] [UYARI] kuyrukta iş kalmadı, GPU boş

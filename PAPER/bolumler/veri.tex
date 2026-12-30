@@ -1,0 +1,34 @@
+\section{Data}
+\label{sec:data}
+
+\subsection{Annotated sentences and source documents}
+
+We use the CBRT portion of the WCB dataset \citep{shah2025wcb}. It consists of 1,000 sentences sampled from the English-language summaries of the CBRT's Monetary Policy Committee meetings. Each sentence carries three labels: stance (hawkish, dovish, neutral or irrelevant), temporal orientation (forward-looking or not) and certainty (certain or uncertain). The stance labels follow a bank-specific annotation guide (Table~83 in \citealp{shah2025wcb}), which defines stance by the economic pressure a sentence implies rather than by the policy action it reports. A sentence about falling unemployment, for example, is labelled hawkish because a tighter labour market raises inflationary pressure. Stance is our target throughout; the other two labels are used only in the multi-task variant described in Section~\ref{sec:method}.
+
+The annotated sentences are released without their position in the source documents. To recover the context of each sentence, we matched it against the raw meeting summaries that accompany the dataset (105 meetings, 9,795 sentences after sentence splitting). All 1,000 sentences were found: 993 by exact match and 7 by approximate match where a date had been removed from the annotated version. Some formulaic sentences appear verbatim in several meetings; 102 sentences (10.2\%) occur in two to eleven summaries. Because the dataset does not record which occurrence was sampled, we assign each such sentence to its first occurrence within the year given in its label. After matching, the sentences come from 101 meetings between January 2015 and August 2024, with a median of 9 sentences per meeting. Of the 1,000 sentences, 11 are the first sentence of their summary and 2 are the last, so that one of their neighbours is missing.
+
+\subsection{Label distribution and policy regimes}
+
+The stance labels are imbalanced: 452 sentences are hawkish, 261 dovish, 257 neutral and only 30 irrelevant. We divide the sample period into three policy regimes by meeting date (Table~\ref{tab:regimes}). Regime~R1 covers January 2015 to August 2021. Regime~R2, from September 2021 to May 2023, is the period in which the CBRT lowered its policy rate despite high and rising inflation. Regime~R3, from June 2023 onwards, is the subsequent tightening cycle. Because the guide labels sentences by the economic pressure they describe, most R2 sentences are hawkish even though the bank was easing policy at the time.
+
+\begin{table}[t]
+\centering
+\caption{Policy regimes and stance labels in the CBRT sample.}
+\label{tab:regimes}
+\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Regime & Period & Meetings & Sentences & Hawkish & Dovish & Neutral & Irrelevant \\
+\midrule
+R1 & Jan 2015 -- Aug 2021 & 68 & 564 & 41.1\% & 30.3\% & 27.1\% & 1.4\% \\
+R2 & Sep 2021 -- May 2023 & 18 & 158 & 52.5\% & 20.3\% & 26.6\% & 0.6\% \\
+R3 & Jun 2023 -- Aug 2024 & 15 & 278 & 49.3\% & 20.9\% & 22.3\% & 7.6\% \\
+\midrule
+All & Jan 2015 -- Aug 2024 & 101 & 1,000 & 45.2\% & 26.1\% & 25.7\% & 3.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Label quality}
+
+The WCB authors report that the two annotators of each CBRT sentence agreed on stance in 54.2\% of cases, against 88.2\% for temporal orientation and 89.5\% for certainty \citep{shah2025wcb}. Low agreement places a ceiling on any model trained and evaluated on these labels. It also means that the labels were assigned to sentences presented in a particular way, and the dataset does not document whether annotators saw the surrounding text. We return to this point when interpreting the results.

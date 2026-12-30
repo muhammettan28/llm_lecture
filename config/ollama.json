@@ -1,0 +1,13 @@
+{
+  "version": "0.35.0",
+  "base_model": "gemma3:4b",
+  "base_manifest_digest": "sha256:68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "created_model": "cbrt-gemma3-baseline",
+  "generation_seed": 0,
+  "temperature": 0,
+  "top_k": 1,
+  "num_ctx": 2048,
+  "num_predict": 16,
+  "manifest_source": "https://registry.ollama.ai/v2/library/gemma3/manifests/4b",
+  "note": "Additional zero-shot Ollama baseline; not the QLoRA model in the report."
+}

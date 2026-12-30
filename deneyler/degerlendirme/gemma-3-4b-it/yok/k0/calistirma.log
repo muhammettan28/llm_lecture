@@ -1,0 +1,422 @@
+Test kümesi: 200 cümle (k0, yok)
+Sınıflar: {'hawkish': 91, 'dovish': 52, 'neutral': 51, 'irrelevant': 6}
+Çıktı: /home/tan/Documents/GitHub/verisetleri/deneyler/degerlendirme/gemma-3-4b-it/yok/k0
+Yükleniyor: google/gemma-3-4b-it
+Adaptör: /home/tan/Documents/GitHub/verisetleri/deneyler/sonuclar/gemma-3-4b-it/yok/k0/adaptor
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<01:40,  8.74it/s]Loading weights:   4%|▍         | 37/883 [00:00<00:04, 202.50it/s]Loading weights:  11%|█         | 96/883 [00:00<00:02, 369.18it/s]Loading weights:  18%|█▊        | 161/883 [00:00<00:01, 473.55it/s]Loading weights:  26%|██▌       | 226/883 [00:00<00:01, 530.97it/s]Loading weights:  33%|███▎      | 291/883 [00:00<00:01, 563.89it/s]Loading weights:  40%|████      | 355/883 [00:00<00:00, 578.81it/s]Loading weights:  48%|████▊     | 420/883 [00:00<00:00, 596.33it/s]Loading weights:  74%|███████▍  | 657/883 [00:00<00:00, 1136.14it/s]Loading weights: 100%|██████████| 883/883 [00:01<00:00, 876.39it/s] 
+[  1/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=0
+  in non-clothing categories, annual inflation continued to climb because of the lagged spillovers of the cumulative turkish lira depreciation.
+[  2/200] DOĞRU gerçek=neutral    tahmin=neutral    id=10
+  the decline in durable goods prices was mainly driven by the fall in automobile prices while the new season price hikes in the clothing group remained below those of the previous year.
+[  3/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=14
+  gold imports, which have increased due to monetary conditions and expectations, play an important role in the widening of the current account deficit.
+[  4/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=17
+  the committee emphasized that the alignment of inflation expectations and pricing behavior with projections has gained relative importance for the disinflation process.
+[  5/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=21
+  industrial production posted a quarterly growth in the fourth quarter of 2016.
+[  6/200] DOĞRU gerçek=dovish     tahmin=dovish     id=23
+  external demand indicators point to no improvement for the fourth quarter of 2014 in the rebalancing process based on goods excluding gold, which ground to a halt in the third quarter.
+[  7/200] DOĞRU gerçek=dovish     tahmin=dovish     id=33
+  ongoing weakness in growth across european countries, the largest export market of turkey, and geopolitical developments in neighboring countries limits the growth of exports.
+[  8/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=42
+  thus, the unemployment rate declined by 0.4 points compared to previous month and realized as 9.6%.
+[  9/200] DOĞRU gerçek=neutral    tahmin=neutral    id=43
+  in the same period, turkish lira commercial loans remained on a mild growth path, at an average four-week growth rate of 0.21%.
+[ 10/200] YANLIŞ gerçek=hawkish    tahmin=dovish     id=48
+  however, the recent depreciation in the turkish lira confined the improvement in annual core goods inflation.
+[ 11/200] DOĞRU gerçek=dovish     tahmin=dovish     id=53
+  the labor market outlook continued to deteriorate in august due to sluggish economic activity.
+[ 12/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=55
+  on the other hand, current indicators show that machinery-equipment investments have been improving since the third quarter.
+[ 13/200] DOĞRU gerçek=neutral    tahmin=neutral    id=57
+  the non-gold exports volume index rose in the third quarter whereas the imports index fell in line with moderate domestic demand.
+[ 14/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=61
+  price increases were widespread across the food group.
+[ 15/200] DOĞRU gerçek=dovish     tahmin=dovish     id=74
+  accordingly, the gradual elimination of the effect of 2016 tax increases on annual inflation may support the disinflation process.
+[ 16/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=78
+  monthly energy inflation was driven by the fuel item, which posted a price hike of 29.04%.
+[ 17/200] DOĞRU gerçek=neutral    tahmin=neutral    id=80
+  annual inflation recorded some decline in the services group, but increased in other subgroups.
+[ 18/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=83
+  aggregate demand conditions continue to curb inflation in certain sectors, while price increases are high for goods that are sensitive to financing conditions.
+[ 19/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=85
+  energy prices jumped by 2.03 percent in august amid price developments in oil and other inputs.
+[ 20/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=87
+  recent indicators point to an increase in the underlying trend of inflation.
+[ 21/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=101
+  in july, the minimum wage adjustment and the ongoing negative outlook for food prices as well as strong tourism demand led to an 11.92% rise in restaurants-hotels.
+[ 22/200] DOĞRU gerçek=dovish     tahmin=dovish     id=111
+  the slide in construction employment confirms the weakening construction industry.
+[ 23/200] YANLIŞ gerçek=neutral    tahmin=dovish     id=112
+  the production of consumer goods posted a decline on a quarterly basis, while that of investment goods remained flat.
+[ 24/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=115
+  the rise in commodity prices, particularly for oil and metals, and exchange rate changes have recently driven inflation higher through the cost channel.
+[ 25/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=119
+  in fact, prices of educational services, which are largely inflation-indexed, surged by 2.79 percent, driving annual inflation up to 10.30 percent in this subcategory.
+[ 26/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=123
+  while share of sustainable components of economic growth increases, thanks to the increase in per capita tourist spending, the stronger than expected contribution of tourism revenues to the current account balance continues.
+[ 27/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=127
+  the main driver of quarterly growth in this period was domestic demand, particularly construction investments and private consumption.
+[ 28/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=130
+  according to the october results of the survey of market participants, current year-end inflation expectations remained relatively flat at 67.78%, while 12-month ahead inflation expectations increased slightly by 0.60 points to 37.34%.
+[ 29/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=134
+  in this context, recent regulations targeting a rising share of turkish lira deposits will strengthen the monetary transmission mechanism.
+[ 30/200] YANLIŞ gerçek=neutral    tahmin=irrelevant id=137
+  the committee maintains its position that the simplification should be completed within an appropriate time frame.
+[ 31/200] DOĞRU gerçek=dovish     tahmin=dovish     id=139
+  global commodity prices, which started to decrease as of the second half of 2022, supported the fall in consumer inflation via the input prices channel.
+[ 32/200] DOĞRU gerçek=dovish     tahmin=dovish     id=147
+  recently, weaker global economic activity and heightened downside risks to inflation have strengthened the possibility of advanced economy central banks to take expansionary monetary policy steps.
+[ 33/200] DOĞRU gerçek=dovish     tahmin=dovish     id=156
+  the ongoing political uncertainty surrounding the eu, the current trade conflict between the us and china and geopolitical tensions have led to higher uncertainty over global economic policies and persistently fragile financial markets, which feeds into the downside risks to global economic activity.
+[ 34/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=157
+  recent data show that economic activity in the earthquake zone continued to recover faster than expected, thereby largely compensating for the disaster-driven contraction.
+[ 35/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=159
+  the tight stance in monetary policy will be maintained decisively until the inflation outlook displays a significant improvement, independent of base effects and temporary factors, and becomes consistent with the targets.
+[ 36/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=162
+  the committee sees this decision as the first step of the monetary tightening process that was initiated to establish the disinflation course as soon as possible, to anchor inflation expectations, and to control the deterioration in pricing behavior.
+[ 37/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=171
+  while industrial production increased by 2.4 percent in august, adjusted for seasonal and calendar effects, compared to the previous month, it increased by 4.1 percent on an annual basis.
+[ 38/200] DOĞRU gerçek=dovish     tahmin=dovish     id=179
+  the services pmi, in particular, remained on the decline in august and fell by 2.6 points to 48.3, below its threshold.
+[ 39/200] DOĞRU gerçek=dovish     tahmin=dovish     id=182
+  the second-quarter downturn in industrial output deepened in the third quarter.
+[ 40/200] DOĞRU gerçek=neutral    tahmin=neutral    id=190
+  against this background, the risks that the course of food prices may pose to the short-term inflation outlook are considered to be balanced.
+[ 41/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=191
+  in august, consumer prices rose by 0.86% and annual inflation remained flat at 11.77%.
+[ 42/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=196
+  coupled with international crude oil prices and exchange rate developments, the sct adjustment brought about a significant increase in fuel prices.
+[ 43/200] DOĞRU gerçek=dovish     tahmin=dovish     id=197
+  accordingly, the committee decided to take one more measured step towards simplification by lowering the marginal funding rate.
+[ 44/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=202
+  according to the results of the survey of market participants in august, inflation expectations for the current year-end and the end of the next year edged up by 0.3 and 0.2 percentage points to 43.3% and 25.6%, respectively.
+[ 45/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=203
+  the current course of inflation expectations and the deterioration in pricing behavior keep the upside risks to the inflation outlook alive.
+[ 46/200] YANLIŞ gerçek=hawkish    tahmin=neutral    id=204
+  consumer inflation in advanced economies decreased from 4.91% to 4.08% over the intermeeting period, whereas consumer inflation in emerging economies increased from 5.41% to 5.84% due to relatively large economies such as russia, türkiye and india.
+[ 47/200] DOĞRU gerçek=dovish     tahmin=dovish     id=205
+  this process is supported by the gradually falling demand for foreign exchange amid the improving current account balance and lower energy prices.
+[ 48/200] YANLIŞ gerçek=dovish     tahmin=hawkish    id=207
+  gold imports play an important role in the widening of the current account deficit due to monetary conditions and expectations.
+[ 49/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=208
+  annual inflation in food and nonalcoholic beverages increased by 1.28 points to 16.91 percent in may largely due to the annual fresh fruits and vegetables inflation that hit 48 percent.
+[ 50/200] DOĞRU gerçek=neutral    tahmin=neutral    id=214
+  in august, indicators for global supply chain pressures have remained mild while international transportation costs have increased.
+[ 51/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=218
+  as a result, cost factors are the main driver of the upsurge in inflation.
+[ 52/200] YANLIŞ gerçek=irrelevant tahmin=dovish     id=231
+  this fall in these two items continued in january.
+[ 53/200] DOĞRU gerçek=dovish     tahmin=dovish     id=233
+  energy prices fell significantly by 21.00% in may, and annual inflation in this group declined by 28.16 points from 21.19% to -6.97%.
+[ 54/200] YANLIŞ gerçek=dovish     tahmin=hawkish    id=249
+  in sum, looking forward, net exports are expected to contribute to economic growth and the gradual recovery is likely to continue with the help of the disinflation trend and the partial improvement in financial conditions.
+[ 55/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=257
+  meanwhile, monthly price increases in core goods excluding clothing and durable goods gained momentum.
+[ 56/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=260
+  tightening steps through liquidity management have been taken since august in order to contain the adverse effects of the rapid rebound in domestic demand, led by strong credit impulse, on external balance and inflation.
+[ 57/200] DOĞRU gerçek=dovish     tahmin=dovish     id=270
+  the committee envisages that unprocessed food prices, which saw notable increases in the last couple of months, may display a downward correction in the short term.
+[ 58/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=272
+  in the coming period, not only the lagged effects of the exchange rate developments but also the base effect from unprocessed food prices is projected to push inflation further upwards in the short term.
+[ 59/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=273
+  accordingly, economic recovery appears to be more widespread across sectors.
+[ 60/200] YANLIŞ gerçek=dovish     tahmin=hawkish    id=283
+  as of april, the annualized balance of payments-defined foreign trade deficit increased by usd 54.0 billion year-on-year to usd 100.2 billion.
+[ 61/200] DOĞRU gerçek=dovish     tahmin=dovish     id=286
+  accordingly, on an annualized basis, the improvement in the current account balance, which came to a standstill in june, is projected to resume in july, bolstered by travel revenues.
+[ 62/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=291
+  accordingly, the committee evaluated the necessity of increasing the functionality of market mechanisms through the simplification process of the current micro and macro-prudential framework along with monetary tightening.
+[ 63/200] DOĞRU gerçek=dovish     tahmin=dovish     id=296
+  lagged effects of cumulative exchange rate movements eased further, underpinning the improvement in core goods inflation.
+[ 64/200] DOĞRU gerçek=dovish     tahmin=dovish     id=298
+  however, when the 3.5% growth of the index in 2022 is considered, a notable slowdown in foreign demand, on an annual basis, in 2023 is evident.
+[ 65/200] DOĞRU gerçek=neutral    tahmin=neutral    id=299
+  the contribution of net exports to annual growth was 2.7 points.
+[ 66/200] YANLIŞ gerçek=neutral    tahmin=dovish     id=303
+  this outlook is preserved even when other transport vehicles that stimulate industrial production are excluded.
+[ 67/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=320
+  the monetary tightening process will increase the effectiveness of monetary policy.
+[ 68/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=323
+  annual inflation in food and non-alcoholic beverages rose by 1.04 points to 5.20 percent.
+[ 69/200] DOĞRU gerçek=irrelevant tahmin=irrelevant id=330
+  in the non-bank corporate sector, this ratio was around 101%.
+[ 70/200] YANLIŞ gerçek=dovish     tahmin=hawkish    id=336
+  developments in domestic demand conditions have led to some improvement in inflation indicators.
+[ 71/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=338
+  the business tendency survey (bts) and pmi indicators for manufacturing have shown a more robust growth in the fourth quarter than in the third quarter, while the bts’ three-month-ahead expectation for production and question of three-month-ahead total orders continued to improve in the fourth quarter.
+[ 72/200] DOĞRU gerçek=neutral    tahmin=neutral    id=339
+  in sum, external demand remains weak whereas domestic demand contributes moderately to growth.
+[ 73/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=341
+  the strong course of domestic demand, exchange rate developments and the stickiness of services inflation have been the main drivers.
+[ 74/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=343
+  while the current account balance posted a deficit of usd 3.1 billion in august 2022, the annualized current account deficit increased by usd 4.2 billion to usd 40.9 billion.
+[ 75/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=350
+  the base effect and cost factors are likely to continue to exert upward pressure on annual inflation in june.
+[ 76/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=351
+  against this background, the seasonally adjusted monthly change in b and c indices decelerated somewhat while their annual inflation continued to increase.
+[ 77/200] DOĞRU gerçek=dovish     tahmin=dovish     id=353
+  the adverse impact of cumulative exchange rate developments on annual inflation is also tapering off.
+[ 78/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=364
+  volatilities in the prices of fresh fruits and vegetables keep the domestic food prices-driven risks alive.
+[ 79/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=369
+  unprocessed food prices, led by fresh fruit and vegetable prices, had a decisive role in this development.
+[ 80/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=371
+  the high contribution from net exports to quarterly growth translates into a growth composition buoying up the current account balance.
+[ 81/200] YANLIŞ gerçek=dovish     tahmin=hawkish    id=373
+  however, the recent depreciation in the turkish lira is expected to deteriorate the core goods inflation to some extent in the short term.
+[ 82/200] YANLIŞ gerçek=dovish     tahmin=neutral    id=386
+  the consumer demand for categories subject to incentives remains robust while investments edged up in the second quarter after a subdued first quarter.
+[ 83/200] DOĞRU gerçek=dovish     tahmin=dovish     id=389
+  in addition, the inflation trend in other services followed a weaker course in the last two months.
+[ 84/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=393
+  domestic demand stood out as the main driver of quarterly growth in the first quarter.
+[ 85/200] DOĞRU gerçek=dovish     tahmin=dovish     id=396
+  the first-round effects of the decline in oil prices on energy prices appeared in fuel and bottled gas prices.
+[ 86/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=399
+  in this period, capital goods (11.67%), durable consumption goods (10.37%), and intermediate goods (8.93%) were the subgroups that stood out with high monthly price increases.
+[ 87/200] YANLIŞ gerçek=neutral    tahmin=dovish     id=400
+  in transport services, increases in urban passenger transport, air passenger transport and cargo fees were notable, while the decline in intercity passenger transport by road kept subgroup’s price increase moderate, and annual inflation edged down by 0.42 points to 90.29%.
+[ 88/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=404
+  in addition to the ongoing recovery in tourism, the uptrend in exports of goods is envisaged to contribute further to the current account balance.
+[ 89/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=414
+  moreover, at its december meeting, the committee decided to increase the lon lending rate from 12.25 to 12.75 percent.
+[ 90/200] DOĞRU gerçek=dovish     tahmin=dovish     id=422
+  accordingly, while a partial recovery is observed in economic activity compared to the previous quarter, the contribution of aggregate demand conditions to disinflation continues.
+[ 91/200] DOĞRU gerçek=dovish     tahmin=dovish     id=424
+  moreover, the public sector is likely to provide an increased investment support for growth in the fourth quarter.
+[ 92/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=425
+  prices of durable goods rose by 4.92% in this period triggered by automobiles, furniture and white goods.
+[ 93/200] DOĞRU gerçek=neutral    tahmin=neutral    id=431
+  the bts data on production over the last three months and the pmi indicators point to a moderate monthly growth for october.
+[ 94/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=432
+  seasonally adjusted monthly increases in the b and c indices rose significantly compared to the previous month, which is also confirmed by alternative core inflation indicators.
+[ 95/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=433
+  in this regard, inflation expectations, the pricing behavior and other factors that affect inflation will be further closely monitored and the tight monetary policy stance will be maintained by keeping the yield curve flat until there is a significant improvement in the inflation outlook.
+[ 96/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=435
+  the strong course of domestic demand, cost pressures stemming from wages and exchange rates, stickiness of services inflation and tax regulations have been the main drivers of this development.
+[ 97/200] DOĞRU gerçek=dovish     tahmin=dovish     id=438
+  in addition, in order to be able to sustain price stability in the long-term, the cbrt will continue to support strategic investments that will improve the current account balance.
+[ 98/200] DOĞRU gerçek=neutral    tahmin=neutral    id=441
+  the surge in prices of cheese and other dairy products in recent months turned flat due to the muted rise in raw milk prices.
+[ 99/200] YANLIŞ gerçek=dovish     tahmin=neutral    id=442
+  the slower-than-expected economic recovery remains a downside risk to inflation, while exchange rate movements driven by heightened global uncertainty and volatility pose an upside risk to the inflation outlook.
+[100/200] YANLIŞ gerçek=dovish     tahmin=neutral    id=462
+  the negative impact of cumulative exchange rate developments since the beginning of the year on the inflation outlook is partly offset by lower oil prices.
+[101/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=474
+  policy measures taken to accelerate the unwinding process of fx-protected deposit accounts (kkm) have led to a rapid decline in these accounts and accordingly, the demand for turkish lira deposits continues.
+[102/200] YANLIŞ gerçek=dovish     tahmin=neutral    id=478
+  despite successive decreases in june and july, consumption goods imports remain elevated in seasonally adjusted terms.
+[103/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=479
+  the upward trend in card expenditures also continued in the first quarter.
+[104/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=482
+  similarly, the number of foreign visitors increased by 29.2% year-on-year to 9.5 million in the first four months of the year.
+[105/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=484
+  as a result, the underlying trend of services recorded an increase in july.
+[106/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=485
+  the committee noted that the rebound in tourism and transportation revenues remains rather brisk, and under these circumstances, net exports will provide positive contribution to quarterly growth in the second quarter as well.
+[107/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=491
+  according to provisional foreign trade data for july, gold imports increased by usd 12.5 billion year-on-year to usd 19.4 billion in the first seven months of the year.
+[108/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=496
+  due to the minimum wage hike and exchange rate developments, prices in the other services subgroup were up by 10.27%.
+[109/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=500
+  having weakened after the first quarter of 2014, nonfarm employment posted notable gains during august-october period.
+[110/200] DOĞRU gerçek=dovish     tahmin=dovish     id=509
+  the group’s annual inflation plummeted by 4.22 points to -1.54 percent, hitting the lowest level of the index history.
+[111/200] DOĞRU gerçek=neutral    tahmin=neutral    id=511
+  accordingly, the effects of liquidity and distribution developments of the turkish lira on deposits and loan pricing, the effects of exchange rate developments on inflation, and the impact of the developments regarding fx-protected deposit products on reverse currency substitution, the depth and stability of the foreign exchange market, and price stability are being analyzed, and necessary policy measures are being taken.
+[112/200] YANLIŞ gerçek=hawkish    tahmin=neutral    id=521
+  however, given the waning effects of the july turmoil, the significant rise in october’s pmi employment index boding well for industrial employment gains and the subsiding repercussions of the tourism slump, the climb in unemployment might come to a standstill.
+[113/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=526
+  it should be noted that the remaining impact of the mid-february increase of 15 percent in medicine prices caused by the reference exchange rate will also be felt in march.
+[114/200] YANLIŞ gerçek=neutral    tahmin=dovish     id=535
+  in order to support the effectiveness of monetary policy and minimize a likely inflation-growth trade-off, it will be crucial that macro-financial policies are determined with a focus on reducing financial volatility and risk premium, and that the predictability of fiscal policy continues to be reinforced.
+[115/200] YANLIŞ gerçek=hawkish    tahmin=neutral    id=538
+  the committee emphasized that the steps toward tighter monetary policy should be accompanied by an enhanced macro policy coordination to ensure a modest rebalancing of the economy.
+[116/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=546
+  data for the second quarter indicate that external demand maintains its strength.
+[117/200] DOĞRU gerçek=dovish     tahmin=dovish     id=547
+  both global energy prices and non-energy commodity prices fell in this period.
+[118/200] DOĞRU gerçek=neutral    tahmin=neutral    id=556
+  while annual inflation fell by 11.49 points to 79.51% in unprocessed food, it increased by 2.36 points to 100.38% in processed food.
+[119/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=568
+  leading indicators suggest that the significant monthly price increases coming through the channels of demand, wages, exchange rates, taxes and deteriorating pricing behavior will also continue in august.
+[120/200] YANLIŞ gerçek=hawkish    tahmin=neutral    id=570
+  in the same period, although its growth slowed down to 7%, personal credit cards maintained its strong trend, and its annual growth remained flat at 184.2%.
+[121/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=574
+  in the first quarter, the maintained strength of economic activity supported the increase in employment and the decline in unemployment.
+[122/200] DOĞRU gerçek=dovish     tahmin=dovish     id=578
+  in line with red meat prices, processed meat products recorded a decline.
+[123/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=582
+  although aggregate demand conditions are likely to have a steadily waning effect on inflation, the significant cost pressures from the recent turkish lira depreciation and their potential second-round effects weigh on the inflation outlook.
+[124/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=598
+  nevertheless, the current elevated levels of inflation and inflation expectations continue to pose risks on pricing behavior.
+[125/200] DOĞRU gerçek=neutral    tahmin=neutral    id=604
+  by sectors, employment picked up slightly in services and construction but declined in the industrial sector for the third period in a row.
+[126/200] DOĞRU gerçek=neutral    tahmin=neutral    id=608
+  in this period, as the three-month average increases in core indicators b and c remain flat, the underlying trend of inflation is not expected to display a significant change.
+[127/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=612
+  moreover, the import volume index for non-gold intermediate goods grew strongly during october-november, while non-gold exports increased only modestly.
+[128/200] DOĞRU gerçek=dovish     tahmin=dovish     id=613
+  on the other hand, the pace of recovery in tourism revenues, uncertainties regarding monetary policies of advanced economies, the course of capital flows and geopolitical developments constitute a downside risk to growth also in 2017, as it has recently.
+[129/200] DOĞRU gerçek=dovish     tahmin=dovish     id=615
+  accordingly, the committee decided to provide repayment flexibility for export rediscount credits and to reduce the quantity of foreign-exchange required reserves.
+[130/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=623
+  february discounts lagged well behind historical averages in the clothing industry despite weaker output and external demand, whereas temporary tax cuts put a lid on price hikes in durable goods.
+[131/200] YANLIŞ gerçek=neutral    tahmin=dovish     id=628
+  the gloomy tourism industry continues to have a negative impact on the current account balance, which, however, is alleviated by the lagged pass-through of terms-of-trade developments and the moderate course of loans.
+[132/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=632
+  in addition to soaring house prices and the backward-indexation behavior, imbalances between supply and demand in the real estate market affect consumer inflation negatively by pushing rent increases upwards.
+[133/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=639
+  contributions of subgroups to annual inflation rose from 15.00 points to 17.85 points in the services group (2.86 points of increase), from 10.49 points to 12.95 points in the core goods group (2.46 points of increase), from -2.64 points to -0.39 points in the energy group (2.25 points of increase), from 13.56 points to 15.27 points in the food and non-alcoholic beverages group (1.71 points of increase), and from 1.81 points to 2.15 points in the total of alcohol, tobacco and gold groups (0.34 points of increase).
+[134/200] YANLIŞ gerçek=neutral    tahmin=dovish     id=640
+  a similar outlook is also evident in demand indicators.
+[135/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=642
+  in this period, the labor force participation rate went up by 0.3 percentage points, while the unemployment rate remained flat at 8.8% in quarterly terms.
+[136/200] DOĞRU gerçek=dovish     tahmin=dovish     id=668
+  being more pronounced as of the third quarter, the slump in tourism revenues was a key driver of the slowing underlying output growth through its direct and indirect effects.
+[137/200] YANLIŞ gerçek=neutral    tahmin=dovish     id=670
+  on the other hand, high-frequency data for august imply that imports remained relatively flat as against the recovery in exports in seasonally adjusted terms.
+[138/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=683
+  annual food inflation continued to climb while exchange rate changes seemed to be passed through to all items, especially to core goods and energy.
+[139/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=684
+  nevertheless, tightening steps through liquidity management have been taken since august in order to contain the adverse effects of the rapid rebound in domestic demand, led by strong credit impulse, on external balance and inflation.
+[140/200] DOĞRU gerçek=neutral    tahmin=neutral    id=688
+  prices in the alcoholic beverages and tobacco products group increased by 11.19% in january, while annual inflation of the group decreased by 14.51 points to 50.60%.
+[141/200] YANLIŞ gerçek=irrelevant tahmin=dovish     id=690
+  the composition of loans also continues to evolve in the desired direction.
+[142/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=697
+  on the retail loans side, general-purpose loan rates (excluding overdraft accounts) increased by 26 basis points to 74.59%, while housing loan rates remained flat at 43.48%.
+[143/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=704
+  in september, inflation expectations continued to increase.
+[144/200] DOĞRU gerçek=irrelevant tahmin=irrelevant id=705
+  (1) advanced countries: australia, canada, czechia, denmark, euro area, japan, new zealand, norway, south korea, sweden, the united kingdom, the united states of america.
+[145/200] DOĞRU gerçek=dovish     tahmin=dovish     id=709
+  in short, economic activity is expected to post a quarterly fall in the third quarter.
+[146/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=710
+  in this category, prices of cheese and other dairy goods, fats and processed meat recorded sharp gains.
+[147/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=713
+  in this period, nonfarm employment was up on account of services.
+[148/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=714
+  the rise in transport prices was mainly led by price hikes in urban passenger transport by bus due to school bus fares as well as in passenger transport by air and railway, despite the decline in the fares of intercity passenger transport by road.
+[149/200] DOĞRU gerçek=dovish     tahmin=dovish     id=722
+  in this period, non-farm employment growth posted a slowdown, pushing unemployment rates upwards.
+[150/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=755
+  gross domestic product (gdp) grew annually 5.1 percent and quarterly 2.1 percent in the second quarter of 2017.
+[151/200] DOĞRU gerçek=dovish     tahmin=dovish     id=758
+  leading indicators for the second half of the year continue pointing to a slowdown in growth due to the weakening foreign demand.
+[152/200] YANLIŞ gerçek=dovish     tahmin=hawkish    id=765
+  in addition, due to the perceptions for a milder monetary tightening by the fed, global risk appetite hit historically high levels, and emerging economies saw accelerated portfolio inflows as of march 2017.
+[153/200] DOĞRU gerçek=neutral    tahmin=neutral    id=767
+  overall, economic activity remains on a moderate growth path.
+[154/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=771
+  in august, annual inflation in this subgroup edged up by 1.81 points and reached 80.95%.
+[155/200] DOĞRU gerçek=dovish     tahmin=dovish     id=778
+  adjustments in risk weights and minimum wages are considered to support loan growth in the forthcoming period through the loan supply and household income channels.
+[156/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=781
+  the pass-through from these factors to consumer prices is particularly strong in times of deteriorating inflation expectations.
+[157/200] YANLIŞ gerçek=hawkish    tahmin=dovish     id=787
+  all subcategories were influenced by the spillovers from the depreciating turkish lira.
+[158/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=791
+  the current monetary policy stance continues to be tight against the inflation outlook, stabilizing for the fx liquidity, and supportive of financial stability.
+[159/200] DOĞRU gerçek=dovish     tahmin=dovish     id=793
+  annual core goods inflation dropped by 0.31 points to 9.71 percent in may, mainly due to the temporary impact of the methodology change to weight system of the clothing category.
+[160/200] DOĞRU gerçek=dovish     tahmin=dovish     id=800
+  similarly, the quarterly increase in credit card spending lost momentum in the third quarter.
+[161/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=812
+  annual inflation in other core goods lost pace but still remained high.
+[162/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=814
+  in november, annual inflation in food and nonalcoholic beverages increased by 3.04 points to 15.78 percent in november.
+[163/200] YANLIŞ gerçek=neutral    tahmin=dovish     id=818
+  this change in the growth composition might lead to a widening in the non-energy current account deficit to some extent but the overall current account deficit is expected to narrow further down thanks to the improvement in the energy trade balance.
+[164/200] DOĞRU gerçek=dovish     tahmin=dovish     id=819
+  in june, the industrial production index decreased by 2.1% month-on-month when adjusted for seasonal and calendar effects, and declined by 4.7% year-on-year when adjusted for calendar effects.
+[165/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=837
+  annual inflation in core indicators recorded a slight increase, while the underlying trend continued to improve to a limited extent.
+[166/200] YANLIŞ gerçek=hawkish    tahmin=dovish     id=838
+  having lost some momentum after mid-september, portfolio investments to turkey have been picking up again recently amid reduced geopolitical risks.
+[167/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=841
+  in short, recently released data indicate that the recovery in economic activity has gained strength.
+[168/200] DOĞRU gerçek=neutral    tahmin=neutral    id=845
+  accordingly, the fall in industrial employment is likely to be temporary.
+[169/200] DOĞRU gerçek=neutral    tahmin=neutral    id=852
+  while global inflation has decreased, it is still above the long-term averages.
+[170/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=855
+  recently-released indicators confirm that downside risks to economic activity have abated and the economic rebound will prove more robust as of the second quarter of the year.
+[171/200] DOĞRU gerçek=neutral    tahmin=neutral    id=861
+  vehicle loan interest rates, which have followed a fluctuating course in the recent period due to sales campaigns, were 55.06% as of august 9.
+[172/200] DOĞRU gerçek=neutral    tahmin=neutral    id=862
+  the processed food group posted moderate price increases while annual inflation in this group declined.
+[173/200] DOĞRU gerçek=dovish     tahmin=dovish     id=865
+  meanwhile, the monthly rate of increase in rents, which had been high for a while, slowed somewhat in july.
+[174/200] YANLIŞ gerçek=hawkish    tahmin=neutral    id=870
+  contributions of subgroups to annual inflation rose from 14.62 points to 15.17 points in the services group (0.55 points of increase); rose from 9.80 points to 10.17 points in the core goods group (0.37 points of increase); dropped from 1.81 points to 1.50 points in the total of alcohol, tobacco and gold groups (0.31 points of decrease); dropped from 14.22 points to 13.64 points in the food and non-alcoholic beverages group (0.58 points of decrease); dropped from 3.24 points to -0.88 points in the energy group (4.12 points of decrease).
+[175/200] YANLIŞ gerçek=irrelevant tahmin=dovish     id=871
+  on the other hand, the central banks of brazil and chile, which initiated their rate hike cycles with early and strong steps and implemented them decisively in a period when inflation started to rise, began to cut rates on the back of the decline in consumer inflation.
+[176/200] DOĞRU gerçek=neutral    tahmin=neutral    id=872
+  after a robust first quarter, economic activity started to converge to its underlying trend in the second quarter.
+[177/200] YANLIŞ gerçek=neutral    tahmin=dovish     id=883
+  given the demand and supply-side factors no noticeable rebound is envisaged in loan growth rates in the short term.
+[178/200] DOĞRU gerçek=neutral    tahmin=neutral    id=891
+  in sum, recently released data indicate that economic activity remains strong in the first quarter, while it is converging to its underlying trend in the second quarter amid the balancing in domestic demand.
+[179/200] DOĞRU gerçek=dovish     tahmin=dovish     id=906
+  annual food inflation decreased by 1.64 points to 12.73 percent and stood close to the assumptions made in the october inflation report.
+[180/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=909
+  the focus of this process will be on developing policy instruments to support the improvement of turkish lira deposits, to increase turkish lira-denominated assets in the collateral structure of open market operations funding, to reduce the weight of swaps in the composition of funding, and to strengthen foreign exchange reserves.
+[181/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=911
+  the committee drew attention to the risks that a deterioration in price stability may pose to macroeconomic stability and especially to financial stability.
+[182/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=913
+  indicators of inflation and the underlying inflation trend will be closely monitored and the cbrt will continue to decisively use all the tools at its disposal in line with its main objective of price stability.
+[183/200] YANLIŞ gerçek=neutral    tahmin=dovish     id=918
+  when the provisional foreign trade data for august is evaluated together with the high frequency data for september, it is observed that uptrend in the first half of the year in seasonally adjusted exports is replaced by a limited decline in the third quarter.
+[184/200] YANLIŞ gerçek=irrelevant tahmin=hawkish    id=924
+  while the composite pmi indicator in china was 55.6 with an increase of 2 points compared to april, the index was above the 50-threshold level in both the manufacturing and services sectors in may.
+[185/200] DOĞRU gerçek=neutral    tahmin=neutral    id=925
+  prices of services inched up by 0.35 percent, and annual services inflation fell by 0.39 points to 7.80 percent in october.
+[186/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=935
+  this rise is mainly attributed to the rising fuel and bottled gas prices in tandem with exchange rates and the outlook for international oil prices.
+[187/200] YANLIŞ gerçek=dovish     tahmin=neutral    id=948
+  turnover indices showed that sectoral diffusion of the recovery continues to widen, while economic activity remains relatively weak in some sectors restrained by tourism and export outlook.
+[188/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=951
+  accordingly, the committee decided to maintain the tight stance of monetary policy at the june meeting, and kept the lending rate at 12.25 percent under the late liquidity window.
+[189/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=953
+  in july, inflation in the energy group was notable due to the rise in residential electricity tariffs and the automatic tax arrangements in fuel and bottled gas.
+[190/200] DOĞRU gerçek=dovish     tahmin=dovish     id=956
+  to sum up, the moderate course of core goods inflation is attributed to weak domestic demand.
+[191/200] YANLIŞ gerçek=neutral    tahmin=hawkish    id=965
+  the impact of free natural gas use on the group’s prices was the main driver of this development.
+[192/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=966
+  data for the second quarter of the year confirm that economic activity remained robust, particularly driven by domestic demand.
+[193/200] DOĞRU gerçek=neutral    tahmin=neutral    id=970
+  the recovery in european economy affects external demand positively, whereas geopolitical tensions pose a downside risk to external demand.
+[194/200] DOĞRU gerçek=neutral    tahmin=neutral    id=974
+  in other unprocessed food, price hikes were notable for rice, eggs and nuts, while potato and red meat prices decreased.
+[195/200] YANLIŞ gerçek=hawkish    tahmin=dovish     id=978
+  the rise in exports of goods slows the deterioration in the current account deficit and improves the core current account deficit indicators.
+[196/200] DOĞRU gerçek=dovish     tahmin=dovish     id=981
+  when the provisional foreign trade data for july is considered along with the high frequency data for august, the three-month average trends imply a moderate fall in exports and a rise in imports.
+[197/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=985
+  thus, economic activity is likely to grow modestly over the upcoming period.
+[198/200] DOĞRU gerçek=hawkish    tahmin=hawkish    id=988
+  at the march meeting, the late liquidity window lending rate was raised from 11 percent to 11.75 percent, while the other cbrt rates were kept unchanged.
+[199/200] DOĞRU gerçek=dovish     tahmin=dovish     id=993
+  thus, annual producer inflation continued to decline.
+[200/200] DOĞRU gerçek=neutral    tahmin=neutral    id=998
+  prices of services crept up by 0.18 percent and the group’s annual inflation receded by 0.22 points to 8.59 percent in the last month of the year.
+
+Accuracy:    0.7550 (75.50%)
+Macro-F1:    0.6582
+Weighted-F1: 0.7442
+
+              precision    recall  f1-score   support
+
+     hawkish     0.7961    0.9011    0.8454        91
+      dovish     0.7069    0.7885    0.7455        52
+     neutral     0.7222    0.5098    0.5977        51
+  irrelevant     0.6667    0.3333    0.4444         6
+
+    accuracy                         0.7550       200
+   macro avg     0.7230    0.6332    0.6582       200
+weighted avg     0.7502    0.7550    0.7442       200
+

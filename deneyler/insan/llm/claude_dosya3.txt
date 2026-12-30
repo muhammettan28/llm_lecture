@@ -1,0 +1,201 @@
+kod,etiket,not
+D001,hawkish,cari fazla beklentisi ve güçlü ihracat
+D002,neutral,akaryakıt artışı doğalgaz düşüşüyle dengeleniyor
+D003,dovish,enflasyon beklentileri aşağı revize
+D004,dovish,iktisadi faaliyette çeyreklik düşüş
+D005,neutral,alt grup katkılarında karışık seyir
+D006,hawkish,Çin PMI artışı ve eşik üstü; küresel büyüme güçlü
+D007,hawkish,hizmet fazlası arttı
+D008,hawkish,aşılamayla güçlenen iktisadi faaliyet
+D009,hawkish,güçlü iç talep ve net ihracat katkısı
+D010,hawkish,enerji enflasyonunda yükseliş beklentisi
+D011,hawkish,güçlü iç talep ve büyüme eğiliminde artış
+D012,hawkish,gelişmekte olan ülkelere portföy girişi
+D013,hawkish,vergi artışı enflasyondaki iyileşmeyi sınırladı
+D014,dovish,gıda fiyat artışlarında yavaşlama beklentisi
+D015,dovish,portföy akımlarına aşağı yönlü risk
+D016,hawkish,dış talep güçlü
+D017,neutral,enflasyonu sınırlıyor ama cari dengeyi iyileştiriyor; karışık
+D018,hawkish,dayanıklı mallarda fiyat artışı sürüyor
+D019,hawkish,yönetilen fiyat ayarlamalarının enflasyona katkısı
+D020,hawkish,işsizlik düştü (rehber örneği)
+D021,dovish,genişleyici para politikası adımları
+D022,neutral,enflasyon düşüşü dovish ama cari düzelme hawkish
+D023,hawkish,enflasyon görünümünde bozulma ve faiz artışı
+D024,hawkish,enflasyon tahmini yukarı revize
+D025,hawkish,ana eğilimdeki iyileşmeyi sınırlayan faktörler
+D026,dovish,tablo para arzı satırı: kredi talebi yüksek -> dovish; ekonomik sezgi hawkish
+D027,dovish,iç talep ılımlılaşıyor
+D028,dovish,altın ithalatı cari açığı genişletiyor
+D029,hawkish,likidite olanaklarının azaltılması sıkılaşma
+D030,dovish,ithalat güçlü ihracat zayıf; dış açık genişliyor
+D031,hawkish,büyük merkez bankalarında normalleşme (sıkılaşma)
+D032,neutral,yön belirtmeyen enerji bileşen açıklaması
+D033,neutral,sadeleşme süreci; yön yok
+D034,hawkish,yıllık enflasyon yükseldi
+D035,hawkish,gıdada aylık fiyat artışları
+D036,hawkish,sanayi üretiminde güçlü büyüme
+D037,hawkish,fiyat istikrarı vurgusu ve kararlı araç kullanımı
+D038,neutral,ılımlı büyüme ('moderate')
+D039,hawkish,yıllık enflasyon yükseldi
+D040,neutral,ılımlı toparlanma ('moderate')
+D041,dovish,KDV indirimleri enflasyonu olumlu etkiledi
+D042,hawkish,sıkı duruş ve fiyat istikrarı vurgusu
+D043,hawkish,üretimde yaygın artış
+D044,dovish,giyim enflasyonu düştü
+D045,neutral,istihdam düşüşü geçici; yön zayıf
+D046,neutral,politika koordinasyonu üzerine genel değerlendirme
+D047,hawkish,tüm alt kalemlerde artış
+D048,hawkish,çoğu grupta yıllık enflasyon arttı
+D049,dovish,işlenmiş et fiyatlarında düşüş
+D050,dovish,dezenflasyon destekleniyor
+D051,hawkish,sıkı duruş sürdürülecek
+D052,neutral,gelişmişlerde düşüş gelişmekte olanlarda artış; karışık
+D053,neutral,hizmet fiyatlarında görece ılımlı artış
+D054,hawkish,ana eğilimde geçici yükseliş
+D055,dovish,turizmdeki durgunluk büyüme ve cari dengeye risk
+D056,neutral,yatay ama yüksek seviyede; kararsız
+D057,dovish,tüketim malı ithalatı yüksek; dış ticaret baskısı
+D058,hawkish,gelişmekte olan piyasalara güçlü portföy girişi
+D059,hawkish,hizmetlerde fiyat artışları yaygınlaştı
+D060,hawkish,tüm alt kalemlerde yıllık enflasyon arttı
+D061,dovish,ana eğilim göstergeleri düşüyor
+D062,neutral,bağlamsız; yön belirsiz
+D063,hawkish,enflasyon düşene kadar kararlı araç kullanımı
+D064,hawkish,toparlanma beklenenden güçlü olabilir
+D065,hawkish,finansal koşullar sıkı; büyümeye etkisi açısından dovish de okunabilir
+D066,dovish,olumlu petrol ve kur etkisi ile zayıf iç talep
+D067,dovish,genişleyici maliye politikası
+D068,dovish,tüm gruplarda yıllık enflasyon düştü
+D069,hawkish,eğitim hizmetlerinde sert artış
+D070,hawkish,enerji kalemlerinde fiyat artışları
+D071,hawkish,gıda yıllık enflasyonu yükseldi
+D072,neutral,yıllık yatay ama eğilimde hafif artış
+D073,hawkish,TL mevduata yönelim ve döviz mevduatında düşüş
+D074,hawkish,hizmet enflasyonu ana eğilimi yükseldi
+D075,hawkish,dayanıklı mal fiyatlarında artış
+D076,neutral,aylık artış önceki aya yakın
+D077,dovish,portföy akımları yavaşladı
+D078,hawkish,TL mevduat faizleri yükseldi
+D079,hawkish,politika faizi enflasyonun üzerinde tutulacak
+D080,dovish,vergi indirimi TL değerlenmesi petrol düşüşü ve zayıf talep
+D081,neutral,dış ticaret açığı arttı ama hizmet gelirleri destekliyor; karışık
+D082,neutral,katılım oranı yatay
+D083,dovish,küresel iktisadi faaliyet zayıf
+D084,hawkish,cari denge iyileşmesi ve fiyat istikrarı vurgusu
+D085,neutral,ulaştırmada artışlar ama yıllık enflasyon hafif düştü; karışık
+D086,irrelevant,analiz süreci anlatımı (rehberdeki irrelevant örneğine benzer)
+D087,hawkish,tarım dışı istihdam artıyor
+D088,dovish,sanayi üretimi düştü
+D089,hawkish,çekirdek mal ana eğiliminde artış
+D090,neutral,aylık yavaşlama ama yıllık artış; karışık
+D091,dovish,tüketici fiyatları ve yıllık enflasyon düştü
+D092,hawkish,dönemsel yüksek fiyat artışları
+D093,dovish,kur etkileri zayıfladı ve çekirdek mal enflasyonu iyileşti
+D094,dovish,kredi büyümesini destekleyen gevşetici adımlar; tablo kredi talebi yüksek -> dovish
+D095,dovish,küresel arz koşulları enflasyon açısından olumlu
+D096,hawkish,ek sıkılaştırma adımları
+D097,hawkish,gıda yıllık enflasyonu yükseldi
+D098,dovish,iç talebin büyümeye katkısı sınırlı
+D099,hawkish,çekirdek mal enflasyonu yükseldi
+D100,dovish,dezenflasyon süreci beklentisi
+E001,neutral,kısmi toparlanma ama talep koşulları dezenflasyonu destekliyor; karışık
+E002,hawkish,kırmızı et fiyat artışları
+E003,hawkish,yönetilen fiyat ayarlamalarının enflasyona doğrudan etkisi
+E004,hawkish,tarım dışı istihdam arttı
+E005,neutral,yapısal reformlar ve potansiyel büyüme; yön zayıf
+E006,hawkish,lokanta-otel fiyatlarında sert artış
+E007,neutral,işsizlik oranı değişmedi
+E008,dovish,enflasyonun düşeceği öngörülüyor
+E009,hawkish,tarım dışı istihdam arttı
+E010,hawkish,küresel enflasyon baskısı ve erken sıkılaşma riski
+E011,irrelevant,ülke listesi dipnotu
+E012,hawkish,fiyat istikrarındaki bozulmanın riskleri vurgusu
+E013,hawkish,KKM çözülüyor ve TL mevduat talebi sürüyor
+E014,hawkish,iç talep ile artan ithalat ve iyileşen ihracat; güçlü faaliyet
+E015,hawkish,yumurta ve kanatlıda belirgin fiyat artışı
+E016,dovish,süt ürünlerinde fiyat artışı durdu
+E017,neutral,yatırım zayıf ama toparlanıyor; karışık
+E018,neutral,genel kurumsal değerlendirme; yön zayıf
+E019,dovish,dezenflasyon süreci beklentisi
+E020,hawkish,net ihracatın büyümeye katkısı
+E021,hawkish,gelişmekte olan ülkelere hızlanan portföy girişi
+E022,hawkish,cari açık daraldı
+E023,dovish,fiyat artışlarındaki yavaşlama grup enflasyonunu sınırladı
+E024,hawkish,sıkı duruş sürdürülmeli
+E025,dovish,küresel büyüme tahminleri aşağı ve resesyon riski
+E026,hawkish,istihdamda artış eğilimi sürüyor
+E027,hawkish,2018 enflasyon tahmini yukarı revize
+E028,dovish,aylık fiyat artışlarında yavaşlama beklentisi
+E029,hawkish,ihracat artışı cari dengeyi iyileştiriyor
+E030,neutral,çekirdek enflasyon yüksek ama ithalat fiyatları sınırlıyor; karışık
+E031,hawkish,işsizlik oranları düştü
+E032,neutral,kredi kompozisyonu istenen yönde; yön zayıf
+E033,hawkish,portföy yatırımları yeniden artıyor
+E034,dovish,enerji dışı emtia fiyatları düştü
+E035,hawkish,hizmet enflasyonu arttı
+E036,dovish,küresel belirsizlik ve büyümeye aşağı yönlü riskler
+E037,hawkish,yukarı yönlü riskler karşısında para politikasının güçlendirilmesi
+E038,dovish,gıda fiyat artışı ılımlılaştı
+E039,dovish,dayanıklı mallarda fiyatlama davranışı yumuşuyor
+E040,dovish,tablo kur satırı: TL değer kaybı -> dovish; ekonomik sezgi hawkish
+E041,neutral,sadeleşme sürecinde ilerleme; yön yok
+E042,hawkish,yıllık enflasyon yükselmeye devam etti (TL değer kaybı kaynaklı)
+E043,hawkish,risk primi düştü ve portföy girişi
+E044,hawkish,çoğu alt kalemde yıllık enflasyon yükseldi
+E045,hawkish,hizmet enflasyonu yükseldi
+E046,dovish,olumlu gıda fiyatlarıyla düşüş
+E047,neutral,enerji dışı açık genişleyebilir ama toplam cari açık daralıyor; karışık
+E048,neutral,faizler sabit tutuldu
+E049,dovish,pandemiden etkilenen hizmetlerde zayıf seyir
+E050,hawkish,tedbirler büyümeyi destekliyor
+E051,dovish,enflasyonun orta vadede hedefe ulaşacağı değerlendirmesi
+E052,hawkish,yıllık enflasyon yükseldi
+E053,dovish,sanayi üretimi depremle düştü
+E054,hawkish,yıllık enflasyon yükseldi
+E055,hawkish,cari dengede iyileşme
+E056,dovish,küresel enflasyon düştü
+E057,neutral,yeme-içmede artış konaklamada düşüş; karışık
+E058,hawkish,cari dengenin iyileşmesi bekleniyor
+E059,neutral,ilk çeyrek güçlü ikinci çeyrek eğilime yakınsıyor; karışık
+E060,dovish,enflasyonun ardından düşmesi bekleniyor
+E061,hawkish,emtia fiyatları kaynaklı enflasyon baskısı ve yukarı yönlü riskler
+E062,dovish,fiyat artışlarının yavaşlaması bekleniyor
+E063,dovish,gelişmiş ülkelerde genişleyici adım olasılığı
+E064,hawkish,temkinli duruşun sürdürülmesi
+E065,neutral,politika faizi sabit
+E066,dovish,hizmet PMI düştü ve eşik altında
+E067,hawkish,yıllık enflasyon yükseldi
+E068,hawkish,gıda yıllık enflasyonu yükseldi
+E069,neutral,beklenti düzeyi bildirimi; yön yok
+E070,hawkish,sanayi ve inşaat istihdamında artış
+E071,dovish,küresel büyümeye aşağı yönlü riskler
+E072,dovish,hizmet yıllık enflasyonu düştü
+E073,dovish,taze meyve-sebze enflasyonunda düşüş
+E074,dovish,iktisadi faaliyet yavaşlayarak eğilimine yakınsıyor
+E075,neutral,faizler sabit (rehber örneği)
+E076,hawkish,maliyet baskıları sürüyor
+E077,hawkish,otomobil fiyatlarında sert artış
+E078,neutral,yatırım zayıf ama eğilim toparlanıyor; karışık
+E079,dovish,yıllık enflasyon düştü
+E080,neutral,iki alt grupta artış diğerlerinde düşüş; karışık
+E081,neutral,hizmet ve inşaatta artış sanayide düşüş; karışık
+E082,hawkish,CDS primi düştü
+E083,hawkish,hizmetlerde güçlü fiyat artışı
+E084,hawkish,kur ve maliyet faktörleri enflasyondaki iyileşmeyi sınırlıyor
+E085,hawkish,TL ticari kredi faizleri yükseldi
+E086,hawkish,döviz talebi azalıyor ve cari denge iyileşiyor
+E087,dovish,iç gelişmeler piyasa dalgalanması ve kur baskısı riski
+E088,hawkish,gıda yıllık enflasyonu yükseldi
+E089,dovish,çekirdek mal enflasyonu düştü
+E090,neutral,yıllık enflasyon yatay
+E091,hawkish,dayanıklı mal enflasyonu yükseldi
+E092,hawkish,istihdam arttı
+E093,neutral,enflasyonu sınırlıyor ama cari dengeyi iyileştiriyor; karışık
+E094,neutral,grup katkılarında karışık değişim
+E095,dovish,tablo para arzı satırı: kredi talebi yüksek -> dovish; bağlam enflasyon riski diyor
+E096,hawkish,enerji fiyatlarında yeniden artış riski
+E097,neutral,hizmet enflasyonu yatay ama yüksek seviyede; kararsız
+E098,hawkish,enflasyon baskıları canlı
+E099,neutral,enerji olumlu ama kur hareketleri iyileşmeyi geciktiriyor; karışık
+E100,hawkish,imalatta güçlü ve yaygın ivme
